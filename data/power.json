@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T14:45:30+00:00",
+  "generated": "2026-11-30T14:51:47+00:00",
   "season": 2026,
   "week": 7,
   "status": "in_season",
@@ -12,105 +12,6 @@
   "as_of": "Hashtag Basketball 2026-27 points-league projections (updated 5 Sep 2026)",
   "model": "Lock-In win-now: each player valued at his weekly ceiling (mu + optimal-stopping premium x sigma), roster = best 16 of those, blended with manager track record and this season's results",
   "board": [
-    {
-      "roster_id": 1,
-      "name": "Peter",
-      "handle": "plund3342",
-      "record": "10-2",
-      "career": "77-43",
-      "titles": 0,
-      "runner_ups": 1,
-      "lineup": [
-        {
-          "slot": "C",
-          "name": "Giannis Antetokounmpo",
-          "rank": 2,
-          "value": 75.14,
-          "mu": 65.3
-        },
-        {
-          "slot": "PG",
-          "name": "Jamal Murray",
-          "rank": 20,
-          "value": 54.8,
-          "mu": 44.3
-        },
-        {
-          "slot": "SG",
-          "name": "Dyson Daniels",
-          "rank": 56,
-          "value": 45.1,
-          "mu": 36.5
-        },
-        {
-          "slot": "SF",
-          "name": "Kon Knueppel",
-          "rank": 63,
-          "value": 44.08,
-          "mu": 34.5
-        },
-        {
-          "slot": "PF",
-          "name": "Alperen Şengün",
-          "rank": 9,
-          "value": 58.32,
-          "mu": 48.8
-        },
-        {
-          "slot": "G",
-          "name": "Brandon Miller",
-          "rank": 69,
-          "value": 43.24,
-          "mu": 35.5
-        },
-        {
-          "slot": "F",
-          "name": "Naz Reid",
-          "rank": 62,
-          "value": 44.29,
-          "mu": 35.3
-        },
-        {
-          "slot": "UTIL",
-          "name": "Zach Edey",
-          "rank": 79,
-          "value": 41.9,
-          "mu": 37.0
-        },
-        {
-          "slot": "UTIL",
-          "name": "Ja Morant",
-          "rank": 90,
-          "value": 40.36,
-          "mu": 35.8
-        },
-        {
-          "slot": "UTIL",
-          "name": "Quentin Grimes",
-          "rank": 106,
-          "value": 38.08,
-          "mu": 29.5
-        }
-      ],
-      "bench_top": [
-        "Ajay Mitchell",
-        "Collin Gillespie",
-        "Reed Sheppard",
-        "DeMar DeRozan"
-      ],
-      "gaps": [],
-      "roster_score": 65.8,
-      "history_score": 95.0,
-      "results_score": 74.0,
-      "weights": {
-        "roster": 0.28,
-        "history": 0.07,
-        "results": 0.65
-      },
-      "score": 73.2,
-      "rank": 1,
-      "movement": 0
-    },
     {
       "roster_id": 6,
       "name": "Nolan",
@@ -198,7 +99,7 @@
         "Cason Wallace"
       ],
       "gaps": [],
-      "roster_score": 67.5,
+      "roster_score": 67.7,
       "history_score": 44.1,
       "results_score": 78.6,
       "weights": {
@@ -207,8 +108,113 @@
         "results": 0.65
       },
       "score": 73.1,
+      "rank": 1,
+      "movement": 1,
+      "blurb": "10-2 with Wemby, Haliburton, and Bane humming, an 80% all-play clip that says this isn't luck, it's a buzzsaw roster finally clicking.",
+      "writeup": "Nolan sits at the top of the league despite a walking wounded starting five — Haliburton, Jackson Jr., and Markkanen are all out, with Avdija questionable on top of it. That's three stars sidelined and Nolan is still 10-2 with the week's best score, which says more about the margin he's built than anything else. The front office is still working the angles too, flipping picks with Schu in June to add Jaquez and future capital. Watch whether this injury wave catches up to him before the trending-up stretch runs out.",
+      "headline": "Carrying a Depleted Roster Anyway"
+    },
+    {
+      "roster_id": 1,
+      "name": "Peter",
+      "handle": "plund3342",
+      "record": "10-2",
+      "career": "77-43",
+      "titles": 0,
+      "runner_ups": 1,
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Giannis Antetokounmpo",
+          "rank": 2,
+          "value": 75.14,
+          "mu": 65.3
+        },
+        {
+          "slot": "PG",
+          "name": "Jamal Murray",
+          "rank": 20,
+          "value": 54.8,
+          "mu": 44.3
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels",
+          "rank": 56,
+          "value": 45.1,
+          "mu": 36.5
+        },
+        {
+          "slot": "SF",
+          "name": "Kon Knueppel",
+          "rank": 63,
+          "value": 44.08,
+          "mu": 34.5
+        },
+        {
+          "slot": "PF",
+          "name": "Alperen Şengün",
+          "rank": 9,
+          "value": 58.32,
+          "mu": 48.8
+        },
+        {
+          "slot": "G",
+          "name": "Brandon Miller",
+          "rank": 69,
+          "value": 43.24,
+          "mu": 35.5
+        },
+        {
+          "slot": "F",
+          "name": "Naz Reid",
+          "rank": 62,
+          "value": 44.29,
+          "mu": 35.3
+        },
+        {
+          "slot": "UTIL",
+          "name": "Zach Edey",
+          "rank": 79,
+          "value": 41.9,
+          "mu": 37.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Ja Morant",
+          "rank": 90,
+          "value": 40.36,
+          "mu": 35.8
+        },
+        {
+          "slot": "UTIL",
+          "name": "Quentin Grimes",
+          "rank": 106,
+          "value": 38.08,
+          "mu": 29.5
+        }
+      ],
+      "bench_top": [
+        "Ajay Mitchell",
+        "Collin Gillespie",
+        "Reed Sheppard",
+        "Kristaps Porziņģis"
+      ],
+      "gaps": [],
+      "roster_score": 64.4,
+      "history_score": 95.0,
+      "results_score": 74.0,
+      "weights": {
+        "roster": 0.28,
+        "history": 0.07,
+        "results": 0.65
+      },
+      "score": 72.8,
       "rank": 2,
-      "movement": 0
+      "movement": -1,
+      "blurb": "Giannis and Morant carrying a 10-2 record, but a 70% all-play mark says the schedule's been kinder than the stat sheet lets on.",
+      "writeup": "Peter is breathing down Nolan's neck at 10-2, and the gap between #1 and #2 is razor thin right now. Knueppel is out and Edey is day-to-day, but a deep roster fronted by Giannis and a surging Morant is absorbing the hits. The November trade that shipped out Brown and VanVleet for DeRozan, Daniels, Maluach and a 2028 first already looks like a heist. The case against him: he dropped a spot this week — the first crack in an otherwise spotless run.",
+      "headline": "The Closest Thing to an Equal"
     },
     {
       "roster_id": 5,
@@ -299,7 +305,7 @@
       "gaps": [
         "forward"
       ],
-      "roster_score": 54.7,
+      "roster_score": 54.8,
       "history_score": 86.5,
       "results_score": 60.2,
       "weights": {
@@ -309,7 +315,10 @@
       },
       "score": 60.5,
       "rank": 3,
-      "movement": 0
+      "movement": 0,
+      "blurb": "7-5 with Zubac anchoring and Mitchell/Booker scoring, but one lonely finals runner-up banner and a \"forward\" hole that's haunting the lineup.",
+      "writeup": "Noah's 7-5 and trending up, but that record is being built with a roster held together by tape — Giddey, Leonard, and Barrett are all banged up, and \"forward\" is a listed hole, not a hypothetical. Ironic, since Barrett himself came over in the deal that shipped out LeBron James. Two finals losses on his ledger say he knows how to get there and not finish it. If Leonard's \"Out\" turns into something longer, this climb stalls fast.",
+      "headline": "Winning Through the Injury Report"
     },
     {
       "roster_id": 9,
@@ -398,7 +407,7 @@
         "Bobby Portis Jr."
       ],
       "gaps": [],
-      "roster_score": 76.2,
+      "roster_score": 76.4,
       "history_score": 58.7,
       "results_score": 52.9,
       "weights": {
@@ -406,9 +415,12 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 59.8,
+      "score": 59.9,
       "rank": 4,
-      "movement": 0
+      "movement": 0,
+      "blurb": "Two titles in the trophy case, but 6-6 with Curry and Harden looking more like name recognition than production right now.",
+      "writeup": "Christian/Mitch is treading water at 6-6 with a starting lineup that reads like an injury report — McCollum, Wilson, and Curry are all sidelined. That he's still trending up with half his engine in street clothes speaks to the depth around Davis and Gilgeous-Alexander. Two championship pedigree doesn't mean much if Curry's absence drags into next week. Watch whether this roster can bank wins before the health bill comes due.",
+      "headline": "Stars Can't Suit Up"
     },
     {
       "roster_id": 8,
@@ -497,7 +509,7 @@
         "Gui Santos"
       ],
       "gaps": [],
-      "roster_score": 77.2,
+      "roster_score": 77.4,
       "history_score": 98.0,
       "results_score": 44.4,
       "weights": {
@@ -505,9 +517,12 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 57.3,
+      "score": 57.4,
       "rank": 5,
-      "movement": 0
+      "movement": 0,
+      "blurb": "85-35 all-time says dynasty royalty, but 5-7 with Luka and Cunningham says this year's roster hasn't caught up to the résumé.",
+      "writeup": "Kaleb is 5-7 and trending down, a rough look for a manager who's made three straight finals-caliber runs. Mobley's day-to-day, Banchero's out, and Cunningham's game-time-decision — that's the top of the roster compromised all at once. The Mikal Bridges-Paolo Banchero deal that sent out Siakam and two picks is looking worse by the week with Banchero now hurt. The warning sign: this isn't bad luck, it's a trend, and it's been going three weeks deep.",
+      "headline": "The Fall Has a Name"
     },
     {
       "roster_id": 3,
@@ -596,7 +611,7 @@
         "Devin Vassell"
       ],
       "gaps": [],
-      "roster_score": 71.5,
+      "roster_score": 71.7,
       "history_score": 40.3,
       "results_score": 50.1,
       "weights": {
@@ -604,9 +619,12 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 55.4,
+      "score": 55.5,
       "rank": 6,
-      "movement": 0
+      "movement": 0,
+      "blurb": "Jokić alone should be buying more than 5-7, and a career record south of .500 says the burden's been his to carry solo for a while.",
+      "writeup": "Schommer is 5-7 but trending up, with Jokić anchoring a roster that's starting to click despite Hart and LaVine both banged up. There's no flashy trade here, no title in the rearview — just a 44-76 career mark trying to find its footing with a top-five overall talent in the fold. The next three weeks will tell if this uptick is real or a blip before the Hart/LaVine situations resolve.",
+      "headline": "Quietly Building Momentum"
     },
     {
       "roster_id": 2,
@@ -695,7 +713,7 @@
         "Norman Powell"
       ],
       "gaps": [],
-      "roster_score": 39.0,
+      "roster_score": 39.1,
       "history_score": 35.3,
       "results_score": 59.0,
       "weights": {
@@ -703,9 +721,12 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 51.7,
+      "score": 51.8,
       "rank": 7,
-      "movement": 0
+      "movement": 0,
+      "blurb": "7-5 and quietly building off Zion and White, proof a 41-79 career mark doesn't have to define this group forever.",
+      "writeup": "CJ's clawed to 7-5 and climbing, a solid return on a roster that doesn't have a single marquee name outside Zion Williamson, who's himself game-time-decision. The 2025 trade that landed Zion and a stash of future picks for Jalen Williams and a 2027 second is paying dividends now. A 41-79 career record says this franchise hasn't had a roster like this in a while. Keep an eye on Zion's health — this whole thing tilts on him staying on the floor.",
+      "headline": "Doing More With Less"
     },
     {
       "roster_id": 10,
@@ -794,7 +815,7 @@
         "Daniss Jenkins"
       ],
       "gaps": [],
-      "roster_score": 68.7,
+      "roster_score": 68.8,
       "history_score": 29.1,
       "results_score": 40.6,
       "weights": {
@@ -804,7 +825,10 @@
       },
       "score": 47.7,
       "rank": 8,
-      "movement": 0
+      "movement": 0,
+      "blurb": "Tatum and Sabonis should be a playoff engine, not a 5-7 team scraping a 40% all-play floor.",
+      "writeup": "Austin's 5-7 and trending down, and the injuries are piling up in the backcourt — Dejounte Murray and Cameron Boozer are both out. A roster with Tatum and Sabonis at the top should be doing more than a .500 pace with a negative trajectory. The 2025 pick-swap with CJ hasn't moved the needle either way yet. Worth watching: whether this is a minor dip or the start of a real slide.",
+      "headline": "Treading Water, Sinking Slowly"
     },
     {
       "roster_id": 7,
@@ -895,7 +919,7 @@
       "gaps": [
         "flex"
       ],
-      "roster_score": 60.0,
+      "roster_score": 60.2,
       "history_score": 98.0,
       "results_score": 28.5,
       "weights": {
@@ -905,7 +929,10 @@
       },
       "score": 42.2,
       "rank": 9,
-      "movement": 0
+      "movement": 0,
+      "blurb": "A title banner means nothing when you're 3-9 with a \"flex\" hole and a 28% all-play rate that's basically a cry for help.",
+      "writeup": "Logan's 3-9 with a flex hole and trending down hard, a brutal stretch for a manager with a championship and an 80-40 career mark to his name. Edwards and Jalen Williams — two of his best — are both out, and LaMelo's day-to-day on top of it. The 2025 trade that sent Zion and a loaded pick package to CJ for Williams and a single second now looks like the beginning of the unraveling. This is a roster waiting on health, not talent — the question is whether it waits long enough to matter.",
+      "headline": "A Title Team Unraveling"
     },
     {
       "roster_id": 4,
@@ -996,7 +1023,7 @@
       "gaps": [
         "flex"
       ],
-      "roster_score": 29.4,
+      "roster_score": 29.5,
       "history_score": 10.0,
       "results_score": 29.3,
       "weights": {
@@ -1006,7 +1033,10 @@
       },
       "score": 28.0,
       "rank": 10,
-      "movement": 0
+      "movement": 0,
+      "blurb": "2-10, a flex hole, and a 19-101 career record — Schu isn't rebuilding, he's just losing with better jersey numbers.",
+      "writeup": "Schu is 2-10, dead last, and trending down, with a flex hole and four starters — Brown, Holmgren, James, and Duren — all flagged with injuries. The November trade sent DeRozan, Daniels, Maluach and a 2028 first to Peter for Brown and VanVleet, and on paper Peter's side of that deal is running away with it. A 19-101 career record isn't a slump, it's an identity. The only thing to watch here is which young piece — Flagg, Fears, Duren — looks like a building block when the dust settles.",
+      "headline": "Last Place, Longest Rebuild"
     }
   ]
 }
