@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T14:22:55+00:00",
+  "generated": "2026-11-30T14:40:08+00:00",
   "season": 2026,
   "week": 7,
   "status": "in_season",
@@ -315,7 +315,7 @@
       },
       "score": 60.5,
       "rank": 3,
-      "movement": 1,
+      "movement": 0,
       "blurb": "Built around Donovan Mitchell, Trae Young. Playing a replacement-level starter at forward. 7-5, 59% all-play.",
       "writeup": "Noah holds at #3 this week. The lineup is playing a replacement-level starter at forward, and that's the hole to watch. Injury concern right now: Josh Giddey (DTD), Kawhi Leonard (Out), RJ Barrett (Out). This season: 7-5, 59% all-play.",
       "headline": "A Hole to Fill"
@@ -417,7 +417,7 @@
       },
       "score": 59.8,
       "rank": 4,
-      "movement": 1,
+      "movement": 0,
       "blurb": "Built around Shai Gilgeous-Alexander, Anthony Davis. Balanced from top to bottom of the starting nine. 6-6, 48% all-play.",
       "writeup": "Christian/Mitch holds at #4 this week. Built around Shai Gilgeous-Alexander, Anthony Davis, Jalen Brunson, with a career record of 71-49. Injury concern right now: CJ McCollum (Out), Caleb Wilson (Out), Stephen Curry (Out). This season: 6-6, 48% all-play.",
       "headline": "Holding Steady"
@@ -519,7 +519,7 @@
       },
       "score": 57.3,
       "rank": 5,
-      "movement": -2,
+      "movement": 0,
       "blurb": "Built around Luka Dončić, Cade Cunningham. Balanced from top to bottom of the starting nine. 5-7, 46% all-play.",
       "writeup": "Kaleb holds at #5 this week. Built around Luka Dončić, Cade Cunningham, Evan Mobley, with a career record of 85-35. Injury concern right now: Evan Mobley (DTD), Paolo Banchero (Out), Cade Cunningham (GTD). This season: 5-7, 46% all-play.",
       "headline": "Holding Steady"
@@ -723,7 +723,7 @@
       },
       "score": 51.7,
       "rank": 7,
-      "movement": 2,
+      "movement": 0,
       "blurb": "Built around Derrick White, Kel'el Ware. Top-heavy — the back of the lineup is where it thins out. 7-5, 57% all-play.",
       "writeup": "CJ holds at #7 this week. Built around Derrick White, Kel'el Ware, Zion Williamson, with a career record of 41-79. Injury concern right now: Zion Williamson (GTD). This season: 7-5, 57% all-play.",
       "headline": "Holding Steady"
@@ -825,7 +825,7 @@
       },
       "score": 47.7,
       "rank": 8,
-      "movement": -1,
+      "movement": 0,
       "blurb": "Built around Jayson Tatum, Domantas Sabonis. Balanced from top to bottom of the starting nine. 5-7, 40% all-play.",
       "writeup": "Austin holds at #8 this week. Built around Jayson Tatum, Domantas Sabonis, Amen Thompson, with a career record of 51-69. Injury concern right now: Dejounte Murray (Out), Cameron Boozer (Out). This season: 5-7, 40% all-play.",
       "headline": "Holding Steady"
@@ -929,7 +929,7 @@
       },
       "score": 42.2,
       "rank": 9,
-      "movement": -1,
+      "movement": 0,
       "blurb": "Built around Anthony Edwards, Scottie Barnes. Playing a replacement-level starter at flex. 3-9, 28% all-play.",
       "writeup": "Logan holds at #9 this week. The lineup is playing a replacement-level starter at flex, and that's the hole to watch. Injury concern right now: Anthony Edwards (Out), Jalen Williams (Out), LaMelo Ball (DTD). This season: 3-9, 28% all-play.",
       "headline": "A Hole to Fill"
