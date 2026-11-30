@@ -11,101 +11,101 @@
           "roster_id": 6,
           "name": "Nolan",
           "handle": "nmalo",
-          "wins": 8,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
-          "pf": 2571.5,
-          "pa": 2446.0
+          "pf": 3086.5,
+          "pa": 2903.0
         },
         {
           "roster_id": 1,
           "name": "Peter",
           "handle": "plund3342",
-          "wins": 8,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
-          "pf": 2565.0,
-          "pa": 2382.0
+          "pf": 3041.5,
+          "pa": 2774.5
         },
         {
           "roster_id": 5,
           "name": "Noah",
           "handle": "NAThesing",
-          "wins": 6,
-          "losses": 4,
+          "wins": 7,
+          "losses": 5,
           "ties": 0,
-          "pf": 2474.0,
-          "pa": 2538.5
+          "pf": 2931.0,
+          "pa": 3053.5
+        },
+        {
+          "roster_id": 2,
+          "name": "CJ",
+          "handle": "cjwoda",
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pf": 2904.0,
+          "pa": 2647.5
+        },
+        {
+          "roster_id": 9,
+          "name": "Christian/Mitch",
+          "handle": "massett2",
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "pf": 2858.0,
+          "pa": 2768.0
         },
         {
           "roster_id": 3,
           "name": "Schommer",
           "handle": "Jschomm",
           "wins": 5,
-          "losses": 5,
+          "losses": 7,
           "ties": 0,
-          "pf": 2403.0,
-          "pa": 2527.5
+          "pf": 2855.0,
+          "pa": 3058.5
         },
         {
           "roster_id": 8,
           "name": "Kaleb",
           "handle": "SnoopsHoops",
           "wins": 5,
-          "losses": 5,
+          "losses": 7,
           "ties": 0,
-          "pf": 2382.5,
-          "pa": 2385.0
-        },
-        {
-          "roster_id": 2,
-          "name": "CJ",
-          "handle": "cjwoda",
-          "wins": 5,
-          "losses": 5,
-          "ties": 0,
-          "pf": 2373.0,
-          "pa": 2195.5
+          "pf": 2775.0,
+          "pa": 2861.5
         },
         {
           "roster_id": 10,
           "name": "Austin",
           "handle": "AustinCarter5",
           "wins": 5,
-          "losses": 5,
+          "losses": 7,
           "ties": 0,
-          "pf": 2264.5,
-          "pa": 2244.0
-        },
-        {
-          "roster_id": 9,
-          "name": "Christian/Mitch",
-          "handle": "massett2",
-          "wins": 4,
-          "losses": 6,
-          "ties": 0,
-          "pf": 2356.0,
-          "pa": 2320.5
+          "pf": 2712.0,
+          "pa": 2746.0
         },
         {
           "roster_id": 7,
           "name": "Logan",
           "handle": "slipperynoodle69",
           "wins": 3,
-          "losses": 7,
+          "losses": 9,
           "ties": 0,
-          "pf": 2198.0,
-          "pa": 2172.0
+          "pf": 2604.0,
+          "pa": 2619.5
         },
         {
           "roster_id": 4,
           "name": "Schu",
           "handle": "schuadam",
-          "wins": 1,
-          "losses": 9,
+          "wins": 2,
+          "losses": 10,
           "ties": 0,
-          "pf": 2238.0,
-          "pa": 2614.5
+          "pf": 2685.5,
+          "pa": 3020.5
         }
       ]
     },
