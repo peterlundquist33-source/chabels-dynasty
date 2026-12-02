@@ -12,6 +12,7 @@
 
   var DATA = null;          // data/roulette-rosters.json
   var MANAGERS = [];
+  var SEASON_ITEMS = [];    // eligible season strings, e.g. ["2023","2024","2025"]
   var state = null;         // current game state, see newState()
 
   function esc(s) {
@@ -46,10 +47,95 @@
     return SLOTS.filter(function (s) { return !state.lineup[s]; });
   }
 
-  /* ---------------------------------------------------------- spin panel */
+  /* ---------------------------------------------------------- spin wheels */
 
-  function renderSpin() {
+  function seasonLabel(s) { return s + "–" + (parseInt(s, 10) + 1); }
+
+  function wheelConicGradient(n) {
+    var seg = 360 / n, colors = ["#1b2029", "#232935"], stops = [];
+    for (var i = 0; i < n; i++) {
+      stops.push(colors[i % 2] + " " + (i * seg) + "deg " + ((i + 1) * seg) + "deg");
+    }
+    return "conic-gradient(" + stops.join(", ") + ")";
+  }
+
+  function wheelLabelsHTML(items) {
+    var n = items.length, seg = 360 / n;
+    return items.map(function (name, i) {
+      var mid = i * seg + seg / 2;
+      return '<div class="dr-wheel-label" style="transform: rotate(' + mid + 'deg) translate(0, -78px);">' +
+        '<span style="transform: rotate(' + (-mid) + 'deg);">' + esc(name) + '</span></div>';
+    }).join("");
+  }
+
+  function buildWheelHTML(wheelId, items) {
+    return '<div class="dr-wheel-outer">' +
+      '<div class="dr-wheel-pointer">&#9660;</div>' +
+      '<div class="dr-wheel" id="' + wheelId + '" style="background: ' + wheelConicGradient(items.length) + ';">' +
+        '<div class="dr-wheel-labels">' + wheelLabelsHTML(items) + '</div>' +
+        '<div class="dr-wheel-hub"></div>' +
+      '</div></div>';
+  }
+
+  /* Spins the wheel element to land chosenIndex under the top pointer,
+     always resetting to 0deg first so repeat spins behave the same way. */
+  function spinWheelTo(wheelId, n, chosenIndex, durationMs, cb) {
+    var el = document.getElementById(wheelId);
+    if (!el) { cb(); return; }
+    var seg = 360 / n;
+    var center = chosenIndex * seg + seg / 2;
+    var jitter = (Math.random() - 0.5) * (seg * 0.6);
+    var spins = 4 + Math.floor(Math.random() * 2);
+    var target = spins * 360 + (360 - center) + jitter;
+    el.style.transition = "none";
+    el.style.transform = "rotate(0deg)";
+    void el.offsetWidth; /* force reflow before re-enabling the transition */
+    el.style.transition = "transform " + durationMs + "ms cubic-bezier(0.12, 0.67, 0.16, 1)";
+    requestAnimationFrame(function () { el.style.transform = "rotate(" + target + "deg)"; });
+    var finished = false;
+    function onEnd(e) {
+      if (e.target !== el || finished) return;
+      finished = true;
+      el.removeEventListener("transitionend", onEnd);
+      cb();
+    }
+    el.addEventListener("transitionend", onEnd);
+    setTimeout(function () { if (!finished) { finished = true; cb(); } }, durationMs + 500);
+  }
+
+  function renderStart() {
     var el = document.getElementById("dr-spin");
+    el.innerHTML = '<div class="dr-start-wrap"><button class="dr-btn dr-btn-primary" id="dr-start-btn">Spin The Wheels</button></div>';
+    document.getElementById("dr-start-btn").onclick = function () {
+      document.getElementById("dr-start-btn").disabled = true;
+      doFullSpin();
+    };
+  }
+
+  function doFullSpin() {
+    state = newState(rand(MANAGERS), String(rand(DATA.eligible_seasons)));
+    document.getElementById("dr-draft-section").style.display = "none";
+    document.getElementById("dr-grade-section").style.display = "none";
+    var el = document.getElementById("dr-spin");
+    el.innerHTML =
+      '<div class="dr-wheels-row">' +
+        '<div class="dr-wheel-col"><span class="dr-wheel-caption">Manager</span>' +
+          buildWheelHTML("dr-wheel-manager", MANAGERS) + '</div>' +
+        '<div class="dr-wheel-col"><span class="dr-wheel-caption">Season</span>' +
+          buildWheelHTML("dr-wheel-season", SEASON_ITEMS.map(seasonLabel)) + '</div>' +
+      '</div>' +
+      '<div id="dr-spin-result"></div>';
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    var remaining = 2;
+    function doneOne() { remaining--; if (remaining === 0) renderSpinResult(); }
+    spinWheelTo("dr-wheel-manager", MANAGERS.length, MANAGERS.indexOf(state.manager), 3200, doneOne);
+    spinWheelTo("dr-wheel-season", SEASON_ITEMS.length, SEASON_ITEMS.indexOf(state.season), 3600, doneOne);
+  }
+
+  /* Result panel + reroll/lock-in controls, written only into
+     #dr-spin-result so re-rendering it never disturbs the settled wheels. */
+  function renderSpinResult() {
+    var el = document.getElementById("dr-spin-result");
     var m = state.manager, s = state.season;
     var handle = (DATA.handles || {})[m] || "";
     var snap = DATA.seasons[s];
@@ -72,33 +158,35 @@
           (state.locked ? "Drafting this roster" : "Draft This Roster") + '</button>' +
       '</div>';
 
+    function lockControls() {
+      ["dr-reroll-manager", "dr-reroll-season", "dr-lock-in"].forEach(function (id) {
+        var b = document.getElementById(id);
+        if (b) b.disabled = true;
+      });
+    }
+
     document.getElementById("dr-reroll-manager").onclick = function () {
       if (state.locked || state.rerollsManager <= 0) return;
+      lockControls();
       state.rerollsManager--;
       var others = MANAGERS.filter(function (x) { return x !== state.manager; });
       state.manager = rand(others.length ? others : MANAGERS);
-      renderSpin();
+      spinWheelTo("dr-wheel-manager", MANAGERS.length, MANAGERS.indexOf(state.manager), 2600, renderSpinResult);
     };
     document.getElementById("dr-reroll-season").onclick = function () {
       if (state.locked || state.rerollsSeason <= 0) return;
+      lockControls();
       state.rerollsSeason--;
       var others = DATA.eligible_seasons.map(String).filter(function (x) { return x !== state.season; });
       state.season = rand(others.length ? others : DATA.eligible_seasons.map(String));
-      renderSpin();
+      spinWheelTo("dr-wheel-season", SEASON_ITEMS.length, SEASON_ITEMS.indexOf(state.season), 2600, renderSpinResult);
     };
     document.getElementById("dr-lock-in").onclick = function () {
       if (state.locked) return;
       state.locked = true;
-      renderSpin();
+      renderSpinResult();
       startDraft();
     };
-  }
-
-  function spinFresh() {
-    state = newState(rand(MANAGERS), String(rand(DATA.eligible_seasons)));
-    document.getElementById("dr-draft-section").style.display = "none";
-    document.getElementById("dr-grade-section").style.display = "none";
-    renderSpin();
   }
 
   /* --------------------------------------------------------- draft board */
@@ -181,7 +269,7 @@
         renderDraft();
       };
     });
-    document.getElementById("dr-new-spin").onclick = function () { spinFresh(); };
+    document.getElementById("dr-new-spin").onclick = function () { doFullSpin(); };
     var gradeBtn = document.getElementById("dr-grade-btn");
     if (gradeBtn) gradeBtn.onclick = function () { if (allFilled) renderGrade(); };
   }
@@ -259,7 +347,7 @@
       document.getElementById("dr-grade-section").style.display = "none";
       document.getElementById("dr-draft-section").scrollIntoView({ behavior: "smooth", block: "start" });
     };
-    document.getElementById("dr-again").onclick = function () { spinFresh(); };
+    document.getElementById("dr-again").onclick = function () { doFullSpin(); };
     el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
@@ -274,9 +362,10 @@
     }
     var first = DATA.seasons[String(DATA.eligible_seasons[0])];
     MANAGERS = Object.keys(first.managers);
+    SEASON_ITEMS = DATA.eligible_seasons.map(String);
     var owners = window.CD ? await CD.handles() : {};
     DATA.handles = owners;
-    spinFresh();
+    renderStart();
   }
 
   boot();

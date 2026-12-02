@@ -930,3 +930,39 @@ body, table, input, select, [class*="score"], [class*="rank"], [class*="stat"], 
   .prospect-grade { margin-left: 0; }
   .data-table th, .data-table td, .overall-table th, .overall-table td { padding: 0.6rem 0.7rem; font-size: 0.82rem; }
 }
+
+/* --- Dynasty Roulette: spin wheels --- */
+.dr-start-wrap { display: flex; justify-content: center; padding: 1.4rem 0; }
+.dr-wheels-row { display: flex; align-items: flex-start; justify-content: center; gap: 2.4rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.dr-wheel-col { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; }
+.dr-wheel-caption { color: var(--text-3); font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.dr-wheel-outer { position: relative; width: 200px; height: 200px; }
+.dr-wheel-pointer {
+  position: absolute; top: -6px; left: 50%; transform: translateX(-50%);
+  color: var(--accent); font-size: 1.1rem; z-index: 2; filter: drop-shadow(0 1px 2px rgba(0,0,0,.6));
+}
+.dr-wheel {
+  width: 200px; height: 200px; border-radius: 50%;
+  border: 3px solid var(--line-2); box-shadow: var(--shadow);
+  position: relative; overflow: hidden;
+}
+.dr-wheel-labels { position: absolute; inset: 0; }
+.dr-wheel-label {
+  position: absolute; top: 50%; left: 50%; width: 0; height: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.dr-wheel-label span {
+  display: inline-block; color: var(--text); font-family: var(--font-display);
+  font-size: 0.68rem; font-weight: 600; white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0,0,0,.7);
+}
+.dr-wheel-hub {
+  position: absolute; top: 50%; left: 50%; width: 22px; height: 22px;
+  margin: -11px; border-radius: 50%; background: var(--accent);
+  border: 2px solid var(--bg); z-index: 1;
+}
+@media (max-width: 560px) {
+  .dr-wheel-outer, .dr-wheel { width: 150px; height: 150px; }
+  .dr-wheel-pointer { font-size: 0.9rem; }
+  .dr-wheel-label span { font-size: 0.58rem; }
+}
