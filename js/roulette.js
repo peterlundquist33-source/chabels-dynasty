@@ -341,29 +341,30 @@
     '</div>';
   }
 
-  function playerCard(p, labels) {
+  /* Pre-pick pool rows deliberately carry NO value/stat of any kind — per
+     Peter, the whole point of this revamp is that you can't just grab the
+     biggest number. Name + real position(s) (needed so the "fits this
+     slot" buttons make sense) is all that's shown. The actual value lives
+     on `p` the whole time and is used as always for eligibility/grading —
+     it's just never rendered here. It reappears, as it always has, once
+     the player lands in a lineup slot (see lineupGridHTML). */
+  function playerRow(p, labels) {
     var fits = eligibleLabelsFor(p, labels);
-    var gpNote = p.gp ? (p.gp + " GP") : "did not play";
-    var actions, cardClass = "dr-card";
+    var actions, rowClass = "dr-row";
     if (!fits.length) {
       actions = '<span class="dr-no-slot">no open slot</span>';
-      cardClass += " dr-card-dead";
+      rowClass += " dr-row-dead";
     } else {
       actions = fits.map(function (label) {
         return '<button class="dr-btn dr-btn-pick" data-id="' + esc(p.id) + '" data-slot="' + label + '">Draft at ' + label + '</button>';
       }).join("");
     }
-    return '<div class="' + cardClass + '">' +
-      '<div class="dr-card-top">' +
-        '<span class="dr-card-name">' + esc(p.name) + '</span>' +
-        '<span class="dr-card-pos">' + p.classic_positions.map(esc).join(" / ") + '</span>' +
+    return '<div class="' + rowClass + '">' +
+      '<div class="dr-row-main">' +
+        '<span class="dr-row-name">' + esc(p.name) + '</span>' +
+        '<span class="dr-row-pos">' + p.classic_positions.map(esc).join(" / ") + '</span>' +
       '</div>' +
-      '<div class="dr-card-stats">' +
-        '<span><b>' + p.value.toFixed(1) + '</b> weekly</span>' +
-        '<span>' + p.mu.toFixed(1) + ' avg</span>' +
-        '<span class="dr-card-gp">' + gpNote + '</span>' +
-      '</div>' +
-      '<div class="dr-card-actions">' + actions + '</div>' +
+      '<div class="dr-row-actions">' + actions + '</div>' +
     '</div>';
   }
 
@@ -371,7 +372,9 @@
     var el = document.getElementById("dr-pool-wrap");
     if (!el) return;
     var labels = openLabels();
-    var pool = game.current.pool.slice().sort(function (a, b) { return b.value - a.value; });
+    // Alphabetical by name, not value-descending — no stat-based ordering
+    // may leak rank info before a pick is made.
+    var pool = game.current.pool.slice().sort(function (a, b) { return a.name.localeCompare(b.name); });
     var viable = pool.filter(function (p) {
       return eligibleLabelsFor(p, labels).length > 0;
     });
@@ -413,7 +416,7 @@
       banner +
       (stuck ? '<p class="dr-pool-banner dr-pool-banner-stuck">Both rerolls used and nothing here is eligible for an open slot &mdash; this round comes up empty.</p>' : '') +
       actionsHTML +
-      '<div class="dr-pool">' + pool.map(function (p) { return playerCard(p, labels); }).join("") + '</div>';
+      '<div class="dr-pool-list">' + pool.map(function (p) { return playerRow(p, labels); }).join("") + '</div>';
 
     el.querySelectorAll(".dr-btn-pick").forEach(function (btn) {
       btn.onclick = function () { draftPick(btn.getAttribute("data-id"), btn.getAttribute("data-slot")); };
