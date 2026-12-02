@@ -36,6 +36,7 @@
     { href: "index.html", label: "Home" },
     { href: "teams.html", label: "Teams" },
     { href: "draft.html", label: "Draft" },
+    { href: "roulette.html", label: "Dynasty Roulette" },
     { label: "Analytics", menu: [
       { href: "rankings.html",               label: "Power Rankings" },
       { href: "preview.html",                label: "Season Preview" },
