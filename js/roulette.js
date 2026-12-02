@@ -1,5 +1,5 @@
-/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.
-   Ten rounds. Every round drops a lottery ball on a FRESH random manager +
+/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.1.
+   Ten rounds. Every round drops a bingo ball on a FRESH random manager +
    a fresh random past completed season (2023/2024/2025) — both independently
    re-rolled each round, never a fixed pool for the whole draft. You see that
    manager's real roster at that season's end-of-regular-season snapshot and
@@ -8,19 +8,35 @@
    roster_positions, same slots tools/power.py's best_lineup() uses), on a
    $500 total salary cap. Ten independent spins, one franken-roster.
 
+   REROLLS: v1/v2 had a "Skip This Round" escape hatch. Per Peter's request,
+   that's gone — instead every round grants 1 reroll of the manager and 1
+   reroll of the season, independently, reset fresh at the start of every
+   round (not a once-per-game resource). Use them for anything, any round;
+   they're not gated to the unaffordable case. If both get burned and the
+   round is STILL genuinely unplayable (nothing affordable/eligible), that's
+   fine — the existing incomplete-roster/capped-grade handling at the end
+   already covers any round that ends without a pick, same as it always has.
+   No second fallback is layered on top of that.
+
+   REVEAL: the manager and season each get their own bingo-cage draw — a
+   round orb with a jumble of filler balls tumbling inside it, plus one
+   labeled winner ball that separates from the pack and drops out through a
+   chute into a resting slot where the real manager name / season label
+   settles and reads clearly. See the "bingo cage" section below.
+
    SALARY: each player's price is derived client-side from the `value` field
    already computed by tools/roulette_data.py (that's his real Lock-In weekly
    value for that season — no valuation is recomputed here). See salary()
    below for the scale and the reasoning; it does not touch the data file.
 
    GRADING: at the end, every player revealed across all 10 rounds (drafted
-   or not) is pooled and run through a budget-aware greedy fill — scarcest
-   slot first, same ordering spirit as tools/power.py's SLOT_ORDER/
-   best_lineup() — to find the best COMPLETE 10-man lineup that still fits
-   under $500. That's the ceiling you're graded against: the best $500 team
-   buildable from exactly what you saw this game, same spirit as v1's
-   bestPossible() but using the real multi-slot format and respecting the
-   budget that is now the whole point of the game.
+   or not, including anything revealed by a reroll) is pooled and run through
+   a budget-aware greedy fill — scarcest slot first, same ordering spirit as
+   tools/power.py's SLOT_ORDER/best_lineup() — to find the best COMPLETE
+   10-man lineup that still fits under $500. That's the ceiling you're graded
+   against: the best $500 team buildable from exactly what you saw this game,
+   same spirit as v1's bestPossible() but using the real multi-slot format and
+   respecting the budget that is now the whole point of the game.
 
    This page is a standalone toy — it only reads its own data file. */
 (function () {
@@ -95,8 +111,8 @@
       lineup: ROSTER_SLOTS.map(function (slot) { return { slot: slot, player: null, salary: 0 }; }),
       takenIds: {},             // playerId -> true, once drafted never reappears
       seen: {},                 // "id|season" -> player row, every card ever revealed
-      phase: "idle",            // idle (ready to drop) | revealed (pool shown) | done
-      current: null             // {manager, season, pool} for the live round
+      phase: "idle",            // idle (ready to drop) | dropping | revealed (pool shown) | done
+      current: null             // {manager, season, pool, rerollManagerLeft, rerollSeasonLeft} for the live round
     };
   }
 
@@ -139,67 +155,159 @@
     });
   }
 
-  /* --------------------------------------------------------- lottery balls */
+  function seasonLabel(s) { return s + "–" + (parseInt(s, 10) + 1); }
 
-  var ROW_H = 34;
+  /* ----------------------------------------------------------- bingo cage
 
-  function tubeHTML(tubeId, items, caption) {
-    var rows = items.map(function (it, i) {
-      return '<div class="dr-tube-row" data-i="' + i + '"><span>' + esc(it) + '</span></div>';
-    }).join("");
-    return '<div class="dr-tube-col"><span class="dr-tube-caption">' + esc(caption) + '</span>' +
-      '<div class="dr-tube-outer"><div class="dr-tube" id="' + tubeId + '">' + rows +
-      '<div class="dr-ball" id="' + tubeId + '-ball"></div></div></div></div>';
+     Each of the two draws (manager, season) gets its own cage: a round orb
+     (.dr-cage-orb, purely decorative) holding a jumble of small filler balls
+     plus one labeled winner ball, all positioned by percentage inside a
+     fixed-size .dr-cage-wrap and jittered with a small randomized CSS
+     "jiggle" animation (no physics, just a few keyframe wobbles + randomized
+     duration/delay per ball so they don't move in lockstep — "moving around
+     an orb just like bingo does"). After a tumble phase the winner ball's
+     animation is cleared and a CSS transition carries it from its last
+     jittered spot down through the .dr-cage-chute into the .dr-cage-slot
+     below, where it settles into a bigger, clearly-readable pill showing the
+     real manager name or season label — that's the only ball that ever
+     carries real text; the fillers are plain numbered placeholders. */
+
+  var CAGE_FILLERS = 9;     // plus the 1 winner ball = 10 balls tumbling, "reads as bingo" without clutter
+  var CAGE_EXIT_MS = 700;   // winner's travel time from the orb, through the chute, into the slot
+
+  // Random point inside the orb's visual footprint, as % of the cage wrap
+  // (wrap origin = orb origin). Biased away from dead-center and the rim.
+  function cageBallPos() {
+    var a = Math.random() * Math.PI * 2;
+    var k = Math.sqrt(0.15 + Math.random() * 0.7);
+    return { left: 50 + Math.cos(a) * 32 * k, top: 30 + Math.sin(a) * 23 * k };
   }
 
-  /* Drops the ball in `tubeId` to rest beside row `chosenIndex`. Always
-     resets to above the tube first so repeat drops behave the same way.
-     Falls back to firing `cb` on a timeout if transitionend never arrives
-     (e.g. no real layout engine, as in a jsdom test). */
-  function dropBallTo(tubeId, chosenIndex, durationMs, cb) {
-    var ball = document.getElementById(tubeId + "-ball");
-    var rows = document.querySelectorAll("#" + tubeId + " .dr-tube-row");
-    if (!ball || !rows.length) { cb(); return; }
-    var rowH = rows[0].offsetHeight || ROW_H;
-    var target = chosenIndex * rowH + (rowH - 20) / 2;
-    ball.style.transition = "none";
-    ball.style.top = "-30px";
-    void ball.offsetWidth; /* force reflow before re-enabling the transition */
-    ball.style.transition = "top " + durationMs + "ms cubic-bezier(0.34, 1.56, 0.64, 1)";
-    var raf = window.requestAnimationFrame || function (f) { setTimeout(f, 0); };
-    raf(function () { ball.style.top = target + "px"; });
-    var finished = false;
-    function land() {
-      if (finished) return;
-      finished = true;
-      if (rows[chosenIndex]) rows[chosenIndex].classList.add("dr-tube-row-hit");
-      cb();
+  function cageHTML(cageId, caption) {
+    return '<div class="dr-cage-col"><span class="dr-cage-caption">' + esc(caption) + '</span>' +
+      '<div class="dr-cage-wrap" id="' + cageId + '-wrap">' +
+        '<div class="dr-cage-orb" id="' + cageId + '-orb"></div>' +
+        '<div class="dr-cage-chute"></div>' +
+        '<div class="dr-cage-slot" id="' + cageId + '-slot"><span class="dr-cage-slot-hint">?</span></div>' +
+      '</div></div>';
+  }
+
+  /* Spins `cageId`'s orb with filler balls + one labeled winner ball for
+     `spinMs`, then separates the winner and drops it through the chute into
+     the slot, where it settles under a clearly-readable label. Always
+     rebuilds the ball set fresh (so repeat draws — including a solo reroll
+     of just this cage — look the same way every time). Falls back to firing
+     `cb` on a timeout if transitionend never arrives (e.g. no real layout
+     engine, as in a jsdom test). */
+  function spinCage(cageId, label, spinMs, cb) {
+    var wrap = document.getElementById(cageId + "-wrap");
+    var slot = document.getElementById(cageId + "-slot");
+    if (!wrap || !slot) { cb(); return; }
+
+    wrap.querySelectorAll(".dr-cage-ball").forEach(function (b) { b.remove(); });
+    slot.innerHTML = '<span class="dr-cage-slot-hint">?</span>';
+
+    var fillers = [];
+    for (var i = 0; i < CAGE_FILLERS; i++) {
+      var pos = cageBallPos();
+      var b = document.createElement("div");
+      b.className = "dr-cage-ball dr-cage-ball-filler dr-cage-jig-" + (1 + (i % 3));
+      b.style.left = pos.left + "%";
+      b.style.top = pos.top + "%";
+      b.style.animationDuration = (0.85 + Math.random() * 0.55) + "s";
+      b.style.animationDelay = "-" + (Math.random() * 1.2).toFixed(2) + "s";
+      b.textContent = String(i + 1);
+      wrap.appendChild(b);
+      fillers.push(b);
     }
-    function onEnd(e) { if (e.target !== ball || e.propertyName !== "top") return; ball.removeEventListener("transitionend", onEnd); land(); }
-    ball.addEventListener("transitionend", onEnd);
-    setTimeout(land, durationMs + 400);
+
+    var winPos = cageBallPos();
+    var winner = document.createElement("div");
+    winner.className = "dr-cage-ball dr-cage-ball-winner dr-cage-jig-2";
+    winner.style.left = winPos.left + "%";
+    winner.style.top = winPos.top + "%";
+    winner.style.animationDuration = "1.05s";
+    winner.style.animationDelay = "-0.4s";
+    winner.textContent = label;
+    wrap.appendChild(winner);
+
+    setTimeout(function () {
+      fillers.forEach(function (f) { f.style.animation = "none"; f.classList.add("dr-cage-ball-idle"); });
+      winner.style.animation = "none";
+      void winner.offsetWidth; /* force reflow before the transition takes over */
+      winner.style.transition = "left " + CAGE_EXIT_MS + "ms cubic-bezier(0.34,1.1,0.64,1), top " + CAGE_EXIT_MS + "ms cubic-bezier(0.34,1.1,0.64,1)";
+      winner.classList.add("dr-cage-ball-exit");
+      var raf = window.requestAnimationFrame || function (f) { setTimeout(f, 0); };
+      raf(function () {
+        winner.style.left = "50%";
+        winner.style.top = "85%";
+      });
+      var finished = false;
+      function land() {
+        if (finished) return;
+        finished = true;
+        winner.classList.add("dr-cage-ball-settled");
+        cb();
+      }
+      function onEnd(e) { if (e.target !== winner || e.propertyName !== "top") return; winner.removeEventListener("transitionend", onEnd); land(); }
+      winner.addEventListener("transitionend", onEnd);
+      setTimeout(land, CAGE_EXIT_MS + 400);
+    }, spinMs);
   }
 
   /* -------------------------------------------------------------- rounds */
-
-  function seasonLabel(s) { return s + "–" + (parseInt(s, 10) + 1); }
 
   function startRound() {
     var manager = rand(MANAGERS), season = rand(SEASON_ITEMS);
     var pool = poolFor(manager, season);
     recordSeen(pool, season);
-    game.current = { manager: manager, season: season, pool: pool };
+    game.current = { manager: manager, season: season, pool: pool, rerollManagerLeft: 1, rerollSeasonLeft: 1 };
     game.phase = "dropping";
-    renderBoard(); // paints the tubes (empty pool pane) so dropBallTo has DOM to animate
+    renderBoard(); // paints the cages (empty orbs) + pool pane so spinCage has DOM to animate
 
     var el = document.getElementById("dr-round-stage");
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
 
-    var mIdx = MANAGERS.indexOf(manager), sIdx = SEASON_ITEMS.indexOf(season);
     var remaining = 2;
     function doneOne() { remaining--; if (remaining === 0) { game.phase = "revealed"; renderRevealedPool(); } }
-    dropBallTo("dr-tube-manager", mIdx, 560, doneOne);
-    dropBallTo("dr-tube-season", sIdx, 460, doneOne);
+    // Longer, more dramatic tumble than the old instant-feeling lottery drop
+    // (that was ~0.5s; this is ~2.6s per cage) — it fires every round now,
+    // potentially more than once with rerolls, so it needs to read as a real
+    // moment of suspense rather than a blip.
+    spinCage("dr-cage-manager", manager, 1950, doneOne);
+    spinCage("dr-cage-season", seasonLabel(season), 1700, doneOne);
+  }
+
+  /* Rerolls just the manager or just the season (`which`), keeping the other
+     half of the pair fixed, consumes that round's single reroll of that
+     type, and re-spins only that one cage — the other cage's already-
+     settled ball is left untouched. */
+  function rerollField(which) {
+    if (!game.current) return;
+    if (which === "manager" && !game.current.rerollManagerLeft) return;
+    if (which === "season" && !game.current.rerollSeasonLeft) return;
+
+    if (which === "manager") {
+      game.current.rerollManagerLeft = 0;
+      game.current.manager = rand(MANAGERS);
+    } else {
+      game.current.rerollSeasonLeft = 0;
+      game.current.season = rand(SEASON_ITEMS);
+    }
+    var pool = poolFor(game.current.manager, game.current.season);
+    recordSeen(pool, game.current.season);
+    game.current.pool = pool;
+    game.phase = "dropping";
+
+    var poolWrap = document.getElementById("dr-pool-wrap");
+    if (poolWrap) poolWrap.innerHTML = '<p class="dr-pool-banner dr-pool-banner-spin">Re-drawing the ' + (which === "manager" ? "manager" : "season") + '&hellip;</p>';
+
+    var cageId = which === "manager" ? "dr-cage-manager" : "dr-cage-season";
+    var label = which === "manager" ? game.current.manager : seasonLabel(game.current.season);
+    spinCage(cageId, label, 1850, function () {
+      game.phase = "revealed";
+      renderRevealedPool();
+    });
   }
 
   function draftPick(playerId, label) {
@@ -214,11 +322,6 @@
     game.lineup[idx].salary = sal;
     game.budget -= sal;
     game.takenIds[p.id] = true;
-    advanceRound();
-  }
-
-  function skipRound() {
-    if (!game.current) return;
     advanceRound();
   }
 
@@ -299,23 +402,50 @@
       banner = '<p class="dr-pool-banner">Nothing in this round fits an open slot within your ' + money(game.budget) + ' budget &mdash; every option below is either the wrong position for what’s open or too expensive.</p>';
     }
 
+    // No more "Skip This Round" — every round gets 1 reroll of the manager
+    // and 1 of the season, usable for anything, any time this round. Only
+    // in the rare case both are already spent AND nothing here is viable is
+    // there truly nothing left to do but move on; the lineup just ends this
+    // round with one fewer pick, same as the existing incomplete-roster
+    // handling already expects.
+    var rerollsLeft = (game.current.rerollManagerLeft ? 1 : 0) + (game.current.rerollSeasonLeft ? 1 : 0);
+    var stuck = !viable.length && rerollsLeft === 0;
+
+    var actionsHTML;
+    if (stuck) {
+      actionsHTML = '<div class="dr-draft-actions">' +
+        '<button class="dr-btn dr-btn-primary" id="dr-force-advance">Move To Next Round</button>' +
+      '</div>';
+    } else {
+      actionsHTML = '<div class="dr-draft-actions">' +
+        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-manager"' + (game.current.rerollManagerLeft ? '' : ' disabled') + '>Reroll Manager <span>' + (game.current.rerollManagerLeft ? '1 left' : 'used') + '</span></button>' +
+        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-season"' + (game.current.rerollSeasonLeft ? '' : ' disabled') + '>Reroll Season <span>' + (game.current.rerollSeasonLeft ? '1 left' : 'used') + '</span></button>' +
+      '</div>';
+    }
+
     el.innerHTML =
       '<div class="dr-reveal-banner">' +
         '<span class="dr-reveal-who">' + esc(game.current.manager) + '</span>' +
         '<span class="dr-reveal-plus">+</span>' +
-        '<span class="dr-reveal-who">' + game.current.season + '&ndash;' + (parseInt(game.current.season, 10) + 1) + '</span>' +
+        '<span class="dr-reveal-who">' + seasonLabel(game.current.season) + '</span>' +
       '</div>' +
       banner +
-      '<div class="dr-draft-actions">' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-skip-round">Skip This Round</button>' +
-      '</div>' +
+      (stuck ? '<p class="dr-pool-banner dr-pool-banner-stuck">Both rerolls used and nothing here is affordable or eligible &mdash; this round comes up empty.</p>' : '') +
+      actionsHTML +
       '<div class="dr-pool">' + pool.map(function (p) { return playerCard(p, labels); }).join("") + '</div>';
 
     el.querySelectorAll(".dr-btn-pick").forEach(function (btn) {
       btn.onclick = function () { draftPick(btn.getAttribute("data-id"), btn.getAttribute("data-slot")); };
     });
-    var skipBtn = document.getElementById("dr-skip-round");
-    if (skipBtn) skipBtn.onclick = function () { skipRound(); };
+    if (stuck) {
+      var fa = document.getElementById("dr-force-advance");
+      if (fa) fa.onclick = function () { advanceRound(); };
+    } else {
+      var rm = document.getElementById("dr-reroll-manager");
+      if (rm) rm.onclick = function () { rerollField("manager"); };
+      var rs = document.getElementById("dr-reroll-season");
+      if (rs) rs.onclick = function () { rerollField("season"); };
+    }
   }
 
   function renderBoard() {
@@ -336,9 +466,9 @@
       el.innerHTML =
         statusBarHTML() + lineupGridHTML() +
         '<div id="dr-round-stage">' +
-          '<div class="dr-tubes-row">' +
-            tubeHTML("dr-tube-manager", MANAGERS, "Manager") +
-            tubeHTML("dr-tube-season", SEASON_ITEMS.map(seasonLabel), "Season") +
+          '<div class="dr-cages-row">' +
+            cageHTML("dr-cage-manager", "Manager") +
+            cageHTML("dr-cage-season", "Season") +
           '</div>' +
           '<div id="dr-pool-wrap"></div>' +
         '</div>';
@@ -355,6 +485,7 @@
             (game.round === 0 ? "Drop The First Ball" : "Drop Round " + (game.round + 1) + "’s Ball") +
           '</button>' +
         '</div>' +
+        '<p class="dr-reroll-hint">Each round you get 1 reroll of the manager and 1 reroll of the season, if the draw doesn’t go your way.</p>' +
       '</div>';
     var btn = document.getElementById("dr-drop-btn");
     if (btn) btn.onclick = function () { btn.disabled = true; startRound(); };
@@ -500,7 +631,7 @@
       ROSTER_SLOTS: ROSTER_SLOTS, BUDGET: BUDGET, ROUNDS: ROUNDS,
       computeCeiling: computeCeiling, letterGrade: letterGrade, capGrade: capGrade,
       getGame: function () { return game; }, newGame: function () { return (game = newGame()); },
-      startRound: startRound, draftPick: draftPick, skipRound: skipRound,
+      startRound: startRound, draftPick: draftPick, rerollField: rerollField, advanceRound: advanceRound,
       eligibleLabelsFor: eligibleLabelsFor, openLabels: openLabels, renderBoard: renderBoard,
       setTestData: function (data, managers, seasons) { DATA = data; MANAGERS = managers; SEASON_ITEMS = seasons; }
     };
