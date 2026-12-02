@@ -832,7 +832,8 @@ body, table, input, select, [class*="score"], [class*="rank"], [class*="stat"], 
 }
 .dr-btn-pick:hover { background: var(--accent); color: var(--on-accent); }
 
-.dr-status-bar { display: flex; gap: 0.7rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.dr-status-bar { display: flex; gap: 0.7rem; flex-wrap: wrap; align-items: center; margin-bottom: 1rem; }
+.dr-btn-restart { margin-left: auto; padding: 0.5rem 0.8rem; font-size: 0.64rem; }
 .dr-status-pill {
   background: var(--surface); border: var(--hair); border-radius: var(--r-sm);
   padding: 0.5rem 0.9rem; display: flex; align-items: center; gap: 0.5rem;

@@ -372,7 +372,35 @@
     return '<div class="dr-status-bar">' +
       '<div class="dr-status-pill"><span>Round</span><b>' + Math.min(game.round + (game.phase === "done" ? 0 : 1), ROUNDS) + ' / ' + ROUNDS + '</b></div>' +
       '<div class="dr-status-pill"><span>Filled</span><b>' + filled + ' / ' + ROSTER_SLOTS.length + '</b></div>' +
+      '<button class="dr-btn dr-btn-ghost dr-btn-restart" id="dr-restart-btn" type="button">Restart Game</button>' +
     '</div>';
+  }
+
+  // Wires the "Restart Game" button rendered by statusBarHTML(), present in
+  // every mid-game phase (idle/dropping/revealed/done-before-grade). Unlike
+  // the confirmation-less "Play Again" after grading (resetGame(), called
+  // directly with nothing at risk), this one is bailing out of a draft that
+  // may already have picks in it, so it confirms first. Both buttons share
+  // the exact same reset — resetGame() — there's no second parallel path.
+  function wireRestartButton() {
+    var btn = document.getElementById("dr-restart-btn");
+    if (btn) btn.onclick = function () {
+      if (!window.confirm("Restart the game? This throws away your current draft.")) return;
+      resetGame();
+    };
+  }
+
+  // Shared reset logic: brand-new game state (round back to 1, lineup
+  // cleared, all three once-per-game rerolls fresh again). Used by the
+  // post-grade "Play Again" button and by the mid-draft "Restart Game"
+  // button — one reset path, two entry points.
+  function resetGame() {
+    var gradeSection = document.getElementById("dr-grade-section");
+    if (gradeSection) gradeSection.style.display = "none";
+    game = newGame();
+    renderBoard();
+    var stage = document.getElementById("dr-game");
+    if (stage) stage.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   /* Pre-pick pool rows deliberately carry NO value/stat of any kind — per
@@ -487,6 +515,7 @@
           '<button class="dr-btn dr-btn-primary" id="dr-finish">Finish &amp; Grade</button>' +
         '</div>';
       document.getElementById("dr-finish").onclick = function () { renderGrade(); };
+      wireRestartButton();
       return;
     }
 
@@ -501,6 +530,7 @@
           '</div>' +
           '<div id="dr-pool-wrap"></div>' +
         '</div>';
+      wireRestartButton();
       if (game.phase === "revealed") renderRevealedPool();
       return;
     }
@@ -518,6 +548,7 @@
       '</div>';
     var btn = document.getElementById("dr-drop-btn");
     if (btn) btn.onclick = function () { btn.disabled = true; startRound(); };
+    wireRestartButton();
   }
 
   /* -------------------------------------------------------------- grading */
@@ -613,13 +644,7 @@
         '<button class="dr-btn dr-btn-primary" id="dr-again">Play Again</button>' +
       '</div>';
 
-    document.getElementById("dr-again").onclick = function () {
-      document.getElementById("dr-grade-section").style.display = "none";
-      game = newGame();
-      renderBoard();
-      var stage = document.getElementById("dr-game");
-      if (stage) stage.scrollIntoView({ behavior: "smooth", block: "start" });
-    };
+    document.getElementById("dr-again").onclick = resetGame;
     el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
@@ -653,6 +678,7 @@
       getGame: function () { return game; }, newGame: function () { return (game = newGame()); },
       startRound: startRound, draftPick: draftPick, rerollField: rerollField, advanceRound: advanceRound,
       eligibleLabelsFor: eligibleLabelsFor, openLabels: openLabels, renderBoard: renderBoard,
+      resetGame: resetGame,
       setTestData: function (data, managers, seasons, positions) {
         DATA = data; MANAGERS = managers; SEASON_ITEMS = seasons;
         POSITIONS = positions || (data && data.classic_slots) || POSITIONS;
