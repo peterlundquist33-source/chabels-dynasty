@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dynasty Roulette — Chabels Dynasty</title>
-  <meta name="description" content="Drop the ball 10 times, each on a fresh random manager + past season, and draft a franken-roster into the league's real 10-slot Lock-In format under a $500 cap.">
+  <meta name="description" content="Drop the ball 10 times, each on a fresh random manager + past season, and draft a franken-roster into the league's real 10-slot Lock-In format.">
   <meta name="theme-color" content="#0b0d12">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css?v=20261202c">
@@ -16,21 +16,20 @@
   <!-- Header -->
   <section class="page-header">
     <h1><span class="gold">DYNASTY</span> ROULETTE</h1>
-    <p>Ten rounds. Ten drops of the ball — a new random manager and a new random past season every time. Draft one real player per round into the league's real 10-slot Lock-In lineup, on a $500 budget, and build the best franken-team you can.</p>
+    <p>Ten rounds. Ten drops of the ball — a new random manager and a new random past season every time. Draft one real player per round into the league's real 10-slot Lock-In lineup and build the best franken-team you can.</p>
   </section>
 
   <!-- How it works -->
   <section class="section">
     <h2 class="section-title">How It Works</h2>
     <div class="gold-line"></div>
-    <p class="section-sub">Each round drops the ball on a random <strong>manager</strong> and a random completed <strong>season</strong> (2023, 2024 or 2025 — never the current one). You see that manager's exact real roster as it stood at the end of that season's fantasy regular season, reconstructed player-by-player from every trade and waiver move on record. Draft one player from it into any open slot in the league's real 10-man Lock-In format (PG / SG / G / SF / PF / F / C / UTIL / UTIL / UTIL) — each player's salary is set by his real Lock-In weekly value, and your whole 10-man team has to fit under a <strong>$500 cap</strong>. Ten rounds, ten totally independent spins, one roster. Then get graded against the best $500 team that could have been built from everything you saw.</p>
+    <p class="section-sub">Each round drops the ball on a random <strong>manager</strong> and a random completed <strong>season</strong> (2023, 2024 or 2025 — never the current one). You see that manager's exact real roster as it stood at the end of that season's fantasy regular season, reconstructed player-by-player from every trade and waiver move on record. Draft one player from it into any open slot in the league's real 10-man Lock-In format (PG / SG / G / SF / PF / F / C / UTIL / UTIL / UTIL). Ten rounds, ten totally independent spins, one roster. Then get graded against the best team that could have been built from everything you saw.</p>
     <button class="method-toggle" type="button" onclick="var d=document.getElementById('dr-method-detail');d.style.display=d.style.display==='none'?'grid':'none';this.textContent=d.style.display==='none'?'Show the details':'Hide the details';">Show the details</button>
     <div id="dr-method-detail" class="method-detail" style="display:none;">
       <div><span>Snapshot</span><strong>End of the regular season</strong><p>Leg 20, the last week before playoffs — the same cutoff every year across 2023/2024/2025, confirmed identical in that season's own league settings.</p></div>
       <div><span>Roster</span><strong>Reconstructed, not approximated</strong><p>Replayed from the 2023 startup draft forward through every trade, waiver add/drop and supplemental draft pick on record, in order — not the hand-curated trade list, which only tracks trades.</p></div>
       <div><span>Format</span><strong>The league's real 10 Lock-In slots</strong><p>PG, SG, G, SF, PF, F, C, UTIL, UTIL, UTIL — the same roster_positions this league actually starts, not a simplified classic five.</p></div>
-      <div><span>Salary</span><strong>Set by real Lock-In value</strong><p>Each player's price scales with his real weekly Lock-In value for that season (mu + an optimal-stopping premium), the same model the Power Rankings use — stars cost real money, replacement-level players are cheap.</p></div>
-      <div><span>Grading</span><strong>Best $500 team from what you saw</strong><p>Every player revealed across all 10 rounds — not just the ones you took — is pooled, and we compute the best possible complete 10-man lineup that still fits under $500. You're graded on how close your actual build got to that ceiling.</p></div>
+      <div><span>Grading</span><strong>Best team from what you saw</strong><p>Every player revealed across all 10 rounds — not just the ones you took — is pooled, and we compute the best possible complete 10-man lineup from that pool. You're graded on how close your actual build got to that ceiling.</p></div>
     </div>
   </section>
 

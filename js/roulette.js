@@ -1,22 +1,23 @@
-/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.1.
+/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.2.
    Ten rounds. Every round drops a bingo ball on a FRESH random manager +
    a fresh random past completed season (2023/2024/2025) — both independently
    re-rolled each round, never a fixed pool for the whole draft. You see that
    manager's real roster at that season's end-of-regular-season snapshot and
    draft ONE player from it into any open slot of the league's real 10-man
    Lock-In format (PG/SG/G/SF/PF/F/C/UTIL/UTIL/UTIL — data/league.json's own
-   roster_positions, same slots tools/power.py's best_lineup() uses), on a
-   $500 total salary cap. Ten independent spins, one franken-roster.
+   roster_positions, same slots tools/power.py's best_lineup() uses). Ten
+   independent spins, one franken-roster. No salary cap — the only
+   restriction on a pick is real position-slot eligibility.
 
    REROLLS: v1/v2 had a "Skip This Round" escape hatch. Per Peter's request,
    that's gone — instead every round grants 1 reroll of the manager and 1
    reroll of the season, independently, reset fresh at the start of every
-   round (not a once-per-game resource). Use them for anything, any round;
-   they're not gated to the unaffordable case. If both get burned and the
-   round is STILL genuinely unplayable (nothing affordable/eligible), that's
-   fine — the existing incomplete-roster/capped-grade handling at the end
-   already covers any round that ends without a pick, same as it always has.
-   No second fallback is layered on top of that.
+   round (not a once-per-game resource). Use them for anything, any round.
+   If both get burned and the round is STILL genuinely unplayable (nothing
+   eligible for any open slot), that's fine — the existing incomplete-
+   roster/capped-grade handling at the end already covers any round that
+   ends without a pick, same as it always has. No second fallback is layered
+   on top of that.
 
    REVEAL: the manager and season each get their own bingo-cage draw — a
    round orb with a jumble of filler balls tumbling inside it, plus one
@@ -24,19 +25,22 @@
    chute into a resting slot where the real manager name / season label
    settles and reads clearly. See the "bingo cage" section below.
 
-   SALARY: each player's price is derived client-side from the `value` field
-   already computed by tools/roulette_data.py (that's his real Lock-In weekly
-   value for that season — no valuation is recomputed here). See salary()
-   below for the scale and the reasoning; it does not touch the data file.
+   SALARY CAP REMOVED (v2.2): v2 priced every player off the same `value`
+   field used for grading, which made salary a pure monotonic function of
+   value — "most valuable affordable player" was always identical to "most
+   expensive affordable player," so there was no real bargain-spotting
+   tension, just budget pacing. Rather than reprice off something else
+   (e.g. historical draft position), Peter decided to scrap the cap
+   entirely for now. There is no salary/budget anywhere in this file.
 
    GRADING: at the end, every player revealed across all 10 rounds (drafted
-   or not, including anything revealed by a reroll) is pooled and run through
-   a budget-aware greedy fill — scarcest slot first, same ordering spirit as
-   tools/power.py's SLOT_ORDER/best_lineup() — to find the best COMPLETE
-   10-man lineup that still fits under $500. That's the ceiling you're graded
-   against: the best $500 team buildable from exactly what you saw this game,
-   same spirit as v1's bestPossible() but using the real multi-slot format and
-   respecting the budget that is now the whole point of the game.
+   or not, including anything revealed by a reroll) is pooled and run
+   through a greedy fill — scarcest slot first, same ordering spirit as
+   tools/power.py's SLOT_ORDER/best_lineup() — taking the best remaining
+   eligible player for each slot, to find the best COMPLETE 10-man lineup
+   buildable from that pool. That's the ceiling you're graded against: the
+   best team buildable from exactly what you saw this game, same spirit as
+   v1's bestPossible() but using the real multi-slot format.
 
    This page is a standalone toy — it only reads its own data file. */
 (function () {
@@ -58,33 +62,12 @@
     UTIL: ["PG", "SG", "SF", "PF", "C"]
   };
 
-  // Scarcest-slot-first fill order for the budget-aware ceiling calc, same
-  // spirit as tools/power.py's SLOT_ORDER (fill the slot fewest players can
-  // cover before burning a scarce fit on a flex spot).
+  // Scarcest-slot-first fill order for the ceiling calc, same spirit as
+  // tools/power.py's SLOT_ORDER (fill the slot fewest players can cover
+  // before burning a scarce fit on a flex spot).
   var FILL_ORDER = ["C", "PG", "SG", "SF", "PF", "G", "F", "UTIL", "UTIL", "UTIL"];
 
   var ROUNDS = 10;
-  var BUDGET = 500;
-
-  /* ------------------------------------------------------------- salary
-     salary(value): $500 / 10 picks = $50/pick average. Values in this data
-     run roughly 0-91 (median ~31, top end ~85-91). A flat/linear scale makes
-     every pick cheap relative to budget and creates no real tension — you
-     could just always take the best value on the board every round and
-     still have money left. A convex scale (base + linear + quadratic term)
-     keeps replacement-level/bench players cheap (floor $5) so a complete
-     roster is always realistically affordable, while making elite value
-     (80-90) cost 40%+ of the ENTIRE budget on its own — so grabbing 2-3
-     studs early genuinely forces cheap/replacement picks the rest of the
-     draft. Tuned + sanity-checked against simulated playthroughs (see the
-     report this shipped with); "always take the best value in the pool"
-     reliably BUSTS the budget before filling 10 slots, while a
-     budget-aware strategy reliably finishes near $500 with a complete
-     lineup. That's the intended tension. */
-  function salary(value) {
-    var v = Math.max(0, value || 0);
-    return Math.max(5, Math.round(5 + 0.5 * v + 0.02 * v * v));
-  }
 
   /* ---------------------------------------------------------------- misc */
 
@@ -95,7 +78,6 @@
   }
 
   function rand(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
-  function money(n) { return "$" + Math.round(n); }
 
   var DATA = null;        // data/roulette-rosters.json
   var MANAGERS = [];
@@ -107,8 +89,7 @@
   function newGame() {
     return {
       round: 0,                // rounds completed (balls dropped), 0..ROUNDS
-      budget: BUDGET,
-      lineup: ROSTER_SLOTS.map(function (slot) { return { slot: slot, player: null, salary: 0 }; }),
+      lineup: ROSTER_SLOTS.map(function (slot) { return { slot: slot, player: null }; }),
       takenIds: {},             // playerId -> true, once drafted never reappears
       seen: {},                 // "id|season" -> player row, every card ever revealed
       phase: "idle",            // idle (ready to drop) | dropping | revealed (pool shown) | done
@@ -327,11 +308,7 @@
     if (!p) return;
     var idx = firstOpenIndexForLabel(label);
     if (idx === -1) return;
-    var sal = salary(p.value);
-    if (sal > game.budget) return;
     game.lineup[idx].player = p;
-    game.lineup[idx].salary = sal;
-    game.budget -= sal;
     game.takenIds[p.id] = true;
     advanceRound();
   }
@@ -351,7 +328,7 @@
       return '<div class="dr-lineup-slot">' +
         '<span class="dr-lineup-slot-label">' + e.slot + '</span>' +
         '<span class="dr-lineup-name">' + esc(e.player.name) + '</span>' +
-        '<span class="dr-lineup-val">' + e.player.value.toFixed(1) + ' val &middot; ' + money(e.salary) + '</span>' +
+        '<span class="dr-lineup-val">' + e.player.value.toFixed(1) + ' val</span>' +
       '</div>';
     }).join("") + '</div>';
   }
@@ -361,22 +338,16 @@
     return '<div class="dr-status-bar">' +
       '<div class="dr-status-pill"><span>Round</span><b>' + Math.min(game.round + (game.phase === "done" ? 0 : 1), ROUNDS) + ' / ' + ROUNDS + '</b></div>' +
       '<div class="dr-status-pill"><span>Filled</span><b>' + filled + ' / ' + ROSTER_SLOTS.length + '</b></div>' +
-      '<div class="dr-status-pill dr-status-budget"><span>Budget left</span><b>' + money(game.budget) + '</b></div>' +
     '</div>';
   }
 
   function playerCard(p, labels) {
-    var sal = salary(p.value);
     var fits = eligibleLabelsFor(p, labels);
     var gpNote = p.gp ? (p.gp + " GP") : "did not play";
     var actions, cardClass = "dr-card";
     if (!fits.length) {
       actions = '<span class="dr-no-slot">no open slot</span>';
       cardClass += " dr-card-dead";
-    } else if (sal > game.budget) {
-      var short = sal - game.budget;
-      actions = '<span class="dr-card-unafford">' + money(short) + ' over budget &mdash; costs ' + money(sal) + ', you have ' + money(game.budget) + '</span>';
-      cardClass += " dr-card-unafford-card";
     } else {
       actions = fits.map(function (label) {
         return '<button class="dr-btn dr-btn-pick" data-id="' + esc(p.id) + '" data-slot="' + label + '">Draft at ' + label + '</button>';
@@ -388,7 +359,6 @@
         '<span class="dr-card-pos">' + p.classic_positions.map(esc).join(" / ") + '</span>' +
       '</div>' +
       '<div class="dr-card-stats">' +
-        '<span class="dr-card-salary">' + money(sal) + '</span>' +
         '<span><b>' + p.value.toFixed(1) + '</b> weekly</span>' +
         '<span>' + p.mu.toFixed(1) + ' avg</span>' +
         '<span class="dr-card-gp">' + gpNote + '</span>' +
@@ -403,14 +373,14 @@
     var labels = openLabels();
     var pool = game.current.pool.slice().sort(function (a, b) { return b.value - a.value; });
     var viable = pool.filter(function (p) {
-      return eligibleLabelsFor(p, labels).length > 0 && salary(p.value) <= game.budget;
+      return eligibleLabelsFor(p, labels).length > 0;
     });
 
     var banner = "";
     if (!pool.length) {
       banner = '<p class="dr-pool-banner">Nothing usable left in this exact roster snapshot.</p>';
     } else if (!viable.length) {
-      banner = '<p class="dr-pool-banner">Nothing in this round fits an open slot within your ' + money(game.budget) + ' budget &mdash; every option below is either the wrong position for what’s open or too expensive.</p>';
+      banner = '<p class="dr-pool-banner">Nothing in this round fits an open slot &mdash; every option below is the wrong position for what’s still open.</p>';
     }
 
     // No more "Skip This Round" — every round gets 1 reroll of the manager
@@ -441,7 +411,7 @@
         '<span class="dr-reveal-who">' + seasonLabel(game.current.season) + '</span>' +
       '</div>' +
       banner +
-      (stuck ? '<p class="dr-pool-banner dr-pool-banner-stuck">Both rerolls used and nothing here is affordable or eligible &mdash; this round comes up empty.</p>' : '') +
+      (stuck ? '<p class="dr-pool-banner dr-pool-banner-stuck">Both rerolls used and nothing here is eligible for an open slot &mdash; this round comes up empty.</p>' : '') +
       actionsHTML +
       '<div class="dr-pool">' + pool.map(function (p) { return playerCard(p, labels); }).join("") + '</div>';
 
@@ -504,39 +474,30 @@
 
   /* -------------------------------------------------------------- grading */
 
-  /* Budget-aware greedy fill over every player revealed this game (drafted
-     or not) — the best COMPLETE 10-man lineup obtainable under the $500 cap
-     from exactly what you saw. Scarcest slot first (FILL_ORDER), and within
-     a slot prefer value but penalize eating into the average budget left
-     per remaining slot, so the fill reliably finishes all 10 rather than
-     blowing the budget on the first few slots the way pure greedy-by-value
-     would (see tools/roulette_data.py-adjacent sanity sim in the ship report). */
-  function computeCeiling(seenMap, budget) {
+  /* Greedy fill over every player revealed this game (drafted or not) — the
+     best COMPLETE 10-man lineup obtainable from exactly what you saw.
+     Scarcest slot first (FILL_ORDER), taking the highest-value remaining
+     eligible player for each slot in turn. No budget involved — the only
+     constraint is position-slot eligibility, same as the live draft. */
+  function computeCeiling(seenMap) {
     var cands = Object.keys(seenMap).map(function (k) { return seenMap[k]; });
-    var used = {}, remaining = budget, total = 0, filled = 0;
-    var n = FILL_ORDER.length;
-    FILL_ORDER.forEach(function (slot, i) {
-      var remainingSlots = n - i;
-      var avgLeft = remaining / Math.max(1, remainingSlots);
+    var used = {}, total = 0, filled = 0;
+    FILL_ORDER.forEach(function (slot) {
       var elig = SLOT_ELIGIBLE[slot];
-      var best = null, bestScore = -Infinity;
+      var best = null, bestVal = -Infinity;
       cands.forEach(function (p) {
         if (used[p._key]) return;
         var fits = p.classic_positions.some(function (cp) { return elig.indexOf(cp) !== -1; });
         if (!fits) return;
-        var sal = salary(p.value);
-        if (sal > remaining) return;
-        var score = p.value - 1.4 * Math.max(0, sal - avgLeft);
-        if (score > bestScore) { bestScore = score; best = p; }
+        if (p.value > bestVal) { bestVal = p.value; best = p; }
       });
       if (best) {
         used[best._key] = true;
-        remaining -= salary(best.value);
         total += best.value;
         filled++;
       }
     });
-    return { total: total, filled: filled, remaining: remaining };
+    return { total: total, filled: filled };
   }
 
   var GRADE_RANK = ["F", "D", "C", "B", "A", "S"];
@@ -554,12 +515,12 @@
   }
 
   var GRADE_FLAVOR = {
-    S: "That is the best $500 team that could have come out of this exact game. Nothing left on the table.",
+    S: "That is the best team that could have come out of this exact game. Nothing left on the table.",
     A: "A real, honest build — you got almost everything of value out of what the ten rounds gave you.",
     B: "Solid. There was more sitting in those ten reveals than you walked away with, but nothing to be ashamed of.",
-    C: "Playable, but you left real value on the board. A sharper budget plan gets more out of the same ten spins.",
-    D: "These ten rounds had more than this. Somewhere in them is a better $500 team hiding in plain sight.",
-    F: "Rough. The best $500 team buildable from what you saw was well clear of what just got drafted."
+    C: "Playable, but you left real value on the board. A sharper read of the slots gets more out of the same ten spins.",
+    D: "These ten rounds had more than this. Somewhere in them is a better team hiding in plain sight.",
+    F: "Rough. The best team buildable from what you saw was well clear of what just got drafted."
   };
 
   function renderGrade() {
@@ -569,22 +530,21 @@
     var filled = game.lineup.filter(function (e) { return e.player; });
     var emptyCount = game.lineup.length - filled.length;
     var actualTotal = filled.reduce(function (sum, e) { return sum + e.player.value; }, 0);
-    var spent = BUDGET - game.budget;
 
-    var ceil = computeCeiling(game.seen, BUDGET);
+    var ceil = computeCeiling(game.seen);
     var pct = ceil.total > 0 ? Math.min(1, actualTotal / ceil.total) : 0;
     var grade = letterGrade(pct);
     if (emptyCount > 0) grade = capGrade(grade, "C");
 
     var rows = game.lineup.map(function (e) {
-      if (!e.player) return '<tr><td class="lu-slot">' + e.slot + '</td><td class="lu-name dr-grade-empty-row">&mdash; empty &mdash;</td><td></td><td></td></tr>';
+      if (!e.player) return '<tr><td class="lu-slot">' + e.slot + '</td><td class="lu-name dr-grade-empty-row">&mdash; empty &mdash;</td><td></td></tr>';
       return '<tr><td class="lu-slot">' + e.slot + '</td><td class="lu-name">' + esc(e.player.name) + '</td>' +
-        '<td class="lu-mu">' + e.player.value.toFixed(1) + '</td><td class="lu-val">' + money(e.salary) + '</td></tr>';
+        '<td class="lu-mu">' + e.player.value.toFixed(1) + '</td></tr>';
     }).join("");
 
     var emptyWarning = emptyCount > 0
       ? '<p class="dr-grade-warning">' + emptyCount + ' slot' + (emptyCount === 1 ? "" : "s") +
-        ' never got filled — nothing on the board fit both an open slot and your remaining budget. Grade is capped at C.</p>'
+        ' never got filled &mdash; both rerolls got burned in a round with nothing eligible for an open slot. Grade is capped at C.</p>'
       : "";
 
     el.innerHTML =
@@ -592,15 +552,14 @@
         '<div class="dr-grade-letter dr-grade-' + grade + '">' + grade + '</div>' +
         '<div class="dr-grade-meta">' +
           '<div class="dr-grade-score">' + actualTotal.toFixed(1) + ' <span>total weekly value</span></div>' +
-          '<div class="dr-grade-pct">' + Math.round(pct * 100) + '% of the best $500 team buildable from these 10 spins (' + ceil.total.toFixed(1) + ')</div>' +
-          '<div class="dr-grade-pct">Spent ' + money(spent) + ' of ' + money(BUDGET) + '</div>' +
+          '<div class="dr-grade-pct">' + Math.round(pct * 100) + '% of the best team buildable from these 10 spins (' + ceil.total.toFixed(1) + ')</div>' +
         '</div>' +
       '</div>' +
       emptyWarning +
       '<p class="dr-grade-flavor">' + GRADE_FLAVOR[grade] + '</p>' +
-      '<table class="pw-lineup"><thead><tr><th>Slot</th><th>Player</th><th title="Lock-In weekly value">Weekly</th><th>Salary</th></tr></thead><tbody>' +
+      '<table class="pw-lineup"><thead><tr><th>Slot</th><th>Player</th><th title="Lock-In weekly value">Weekly</th></tr></thead><tbody>' +
       rows +
-      '<tr class="pw-lineup-total"><td></td><td>Your ten</td><td>' + actualTotal.toFixed(1) + '</td><td>' + money(spent) + '</td></tr>' +
+      '<tr class="pw-lineup-total"><td></td><td>Your ten</td><td>' + actualTotal.toFixed(1) + '</td></tr>' +
       '</tbody></table>' +
       '<div class="dr-draft-actions" style="margin-top:1rem;">' +
         '<button class="dr-btn dr-btn-primary" id="dr-again">Play Again</button>' +
@@ -638,8 +597,8 @@
   // (see the ship-report simulation). Not used by the page itself.
   if (typeof window !== "undefined") {
     window.__dynastyRoulette = {
-      salary: salary, SLOT_ELIGIBLE: SLOT_ELIGIBLE, FILL_ORDER: FILL_ORDER,
-      ROSTER_SLOTS: ROSTER_SLOTS, BUDGET: BUDGET, ROUNDS: ROUNDS,
+      SLOT_ELIGIBLE: SLOT_ELIGIBLE, FILL_ORDER: FILL_ORDER,
+      ROSTER_SLOTS: ROSTER_SLOTS, ROUNDS: ROUNDS,
       computeCeiling: computeCeiling, letterGrade: letterGrade, capGrade: capGrade,
       getGame: function () { return game; }, newGame: function () { return (game = newGame()); },
       startRound: startRound, draftPick: draftPick, rerollField: rerollField, advanceRound: advanceRound,
