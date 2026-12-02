@@ -221,14 +221,19 @@
       fillers.push(b);
     }
 
+    // During the tumble the winner ball must read exactly like a filler —
+    // same class, same numbered-placeholder look, no manager/season text —
+    // so there's nothing to spot before it drops. It only gets labeled the
+    // instant it breaks away below (see the "reveal" comment in the
+    // setTimeout), right as the drop-out transition begins.
     var winPos = cageBallPos();
     var winner = document.createElement("div");
-    winner.className = "dr-cage-ball dr-cage-ball-winner dr-cage-jig-2";
+    winner.className = "dr-cage-ball dr-cage-ball-filler dr-cage-jig-2";
     winner.style.left = winPos.left + "%";
     winner.style.top = winPos.top + "%";
     winner.style.animationDuration = "1.05s";
     winner.style.animationDelay = "-0.4s";
-    winner.textContent = label;
+    winner.textContent = String(CAGE_FILLERS + 1);
     wrap.appendChild(winner);
 
     setTimeout(function () {
@@ -236,6 +241,12 @@
       winner.style.animation = "none";
       void winner.offsetWidth; /* force reflow before the transition takes over */
       winner.style.transition = "left " + CAGE_EXIT_MS + "ms cubic-bezier(0.34,1.1,0.64,1), top " + CAGE_EXIT_MS + "ms cubic-bezier(0.34,1.1,0.64,1)";
+      // Reveal: swap from the blank filler look to the real labeled winner
+      // look right as it breaks away and starts moving toward the chute —
+      // not a moment before.
+      winner.classList.remove("dr-cage-ball-filler");
+      winner.classList.add("dr-cage-ball-winner");
+      winner.textContent = label;
       winner.classList.add("dr-cage-ball-exit");
       var raf = window.requestAnimationFrame || function (f) { setTimeout(f, 0); };
       raf(function () {
