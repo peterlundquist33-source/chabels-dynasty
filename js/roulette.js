@@ -397,6 +397,8 @@
   function resetGame() {
     var gradeSection = document.getElementById("dr-grade-section");
     if (gradeSection) gradeSection.style.display = "none";
+    var grade = document.getElementById("dr-grade");
+    if (grade) grade.innerHTML = "";
     game = newGame();
     renderBoard();
     var stage = document.getElementById("dr-game");
@@ -579,6 +581,97 @@
     return { total: total, filled: filled };
   }
 
+  /* ------------------------------------------------------------ leaderboard */
+  // Shared top-5, same no-accounts Firestore pattern as the pick'em and Beat
+  // the Board (rizzlers-pickems project). Every finished game writes one doc
+  // to roulette-leaderboard (auto-id, create-only — see firestore.rules in
+  // the wolves-ticket-draft repo, the canonical combined ruleset for all 5
+  // sites sharing this project). name is free text the player typed, score is
+  // the same "total weekly value" number used for grading, grade is the
+  // letter shown alongside it. A failed write only breaks this box — it never
+  // touches the game itself.
+  var lbDb = null;
+
+  function leaderboardInit() {
+    try {
+      if (window.firebase && window.FIREBASE_CONFIG) {
+        if (!firebase.apps || !firebase.apps.length) firebase.initializeApp(window.FIREBASE_CONFIG);
+        lbDb = firebase.firestore();
+      }
+    } catch (e) { lbDb = null; }
+    var el = document.getElementById("dr-leaderboard");
+    if (!lbDb) {
+      if (el) el.innerHTML = '<p class="dr-leaderboard-empty">Leaderboard unavailable right now.</p>';
+      return;
+    }
+    var LB = window.ROULETTE_LEADERBOARD || { collection: "roulette-leaderboard" };
+    lbDb.collection(LB.collection).orderBy("score", "desc").limit(5)
+      .onSnapshot(function (snap) {
+        renderLeaderboard(snap.docs.map(function (d) { return d.data(); }));
+      }, function () {
+        if (el) el.innerHTML = '<p class="dr-leaderboard-empty">Lost the live connection to the leaderboard.</p>';
+      });
+  }
+
+  function renderLeaderboard(rows) {
+    var el = document.getElementById("dr-leaderboard");
+    if (!el) return;
+    if (!rows.length) {
+      el.innerHTML = '<p class="dr-leaderboard-empty">Nobody has posted a score yet &mdash; be the first.</p>';
+      return;
+    }
+    var trs = rows.map(function (r, i) {
+      var grade = esc(String(r.grade || ""));
+      var score = typeof r.score === "number" ? r.score.toFixed(1) : "";
+      return '<tr><td class="lu-slot">' + (i + 1) + '</td>' +
+        '<td class="lu-name">' + esc(String(r.name || "")) + '</td>' +
+        '<td class="dr-lb-grade dr-grade-' + grade + '">' + grade + '</td>' +
+        '<td class="lu-mu">' + score + '</td></tr>';
+    }).join("");
+    el.innerHTML = '<table class="pw-lineup"><thead><tr><th>#</th><th>Name</th><th>Grade</th><th title="Total weekly value">Score</th></tr></thead><tbody>' + trs + '</tbody></table>';
+  }
+
+  // Called from the grade screen with the exact score/grade just computed.
+  // Wires up the name input + submit button already in the DOM from renderGrade().
+  function wireLeaderboardSubmit(score, grade) {
+    var btn = document.getElementById("dr-lb-submit");
+    var input = document.getElementById("dr-lb-name");
+    var msg = document.getElementById("dr-lb-msg");
+    if (!btn || !input || !msg) return;
+    btn.onclick = function () {
+      var name = (input.value || "").replace(/\s+/g, " ").trim();
+      if (name.length > 24) name = name.slice(0, 24).trim();
+      if (!name) {
+        msg.textContent = "Enter a name first.";
+        msg.className = "dr-lb-msg bad";
+        return;
+      }
+      if (!lbDb) {
+        msg.textContent = "Can't reach the database right now.";
+        msg.className = "dr-lb-msg bad";
+        return;
+      }
+      var LB = window.ROULETTE_LEADERBOARD || { collection: "roulette-leaderboard" };
+      btn.disabled = true;
+      msg.textContent = "Saving…";
+      msg.className = "dr-lb-msg";
+      lbDb.collection(LB.collection).add({
+        name: name,
+        score: score,
+        grade: grade,
+        ts: firebase.firestore.FieldValue.serverTimestamp()
+      }).then(function () {
+        msg.textContent = "Submitted — check the Top 5 above.";
+        msg.className = "dr-lb-msg good";
+        input.disabled = true;
+      }).catch(function (e) {
+        msg.textContent = "Couldn't save that score. Try again.";
+        msg.className = "dr-lb-msg bad";
+        btn.disabled = false;
+      });
+    };
+  }
+
   var GRADE_RANK = ["F", "D", "C", "B", "A", "S"];
   function capGrade(g, maxG) {
     return GRADE_RANK.indexOf(g) > GRADE_RANK.indexOf(maxG) ? maxG : g;
@@ -642,15 +735,27 @@
       '</tbody></table>' +
       '<div class="dr-draft-actions" style="margin-top:1rem;">' +
         '<button class="dr-btn dr-btn-primary" id="dr-again">Play Again</button>' +
+      '</div>' +
+      '<div class="dr-lb-submit">' +
+        '<span class="dr-lb-submit-label">Post this run to the Top 5</span>' +
+        '<div class="dr-lb-form">' +
+          '<input class="dr-lb-input" id="dr-lb-name" type="text" maxlength="24" autocomplete="nickname" placeholder="Your name">' +
+          '<button class="dr-btn dr-btn-primary" id="dr-lb-submit">Submit Score</button>' +
+        '</div>' +
+        '<p class="dr-lb-msg" id="dr-lb-msg"></p>' +
       '</div>';
 
     document.getElementById("dr-again").onclick = resetGame;
+    wireLeaderboardSubmit(actualTotal, grade);
     el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   /* ----------------------------------------------------------------- boot */
 
   async function boot() {
+    // The leaderboard is independent of the roster data file — it should
+    // still load and work even if the game pool below fails to.
+    leaderboardInit();
     DATA = window.CD ? await CD.load("roulette-rosters") : null;
     var el = document.getElementById("dr-game");
     if (!DATA || !DATA.seasons) {
@@ -674,11 +779,11 @@
       SLOT_ELIGIBLE: SLOT_ELIGIBLE, FILL_ORDER: FILL_ORDER,
       ROSTER_SLOTS: ROSTER_SLOTS, ROUNDS: ROUNDS,
       computeCeiling: computeCeiling, letterGrade: letterGrade, capGrade: capGrade,
-      filterByPosition: filterByPosition,
+      filterByPosition: filterByPosition, renderLeaderboard: renderLeaderboard,
       getGame: function () { return game; }, newGame: function () { return (game = newGame()); },
       startRound: startRound, draftPick: draftPick, rerollField: rerollField, advanceRound: advanceRound,
       eligibleLabelsFor: eligibleLabelsFor, openLabels: openLabels, renderBoard: renderBoard,
-      resetGame: resetGame,
+      resetGame: resetGame, renderGrade: renderGrade,
       setTestData: function (data, managers, seasons, positions) {
         DATA = data; MANAGERS = managers; SEASON_ITEMS = seasons;
         POSITIONS = positions || (data && data.classic_slots) || POSITIONS;

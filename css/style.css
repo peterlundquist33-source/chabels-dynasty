@@ -881,6 +881,24 @@ body, table, input, select, [class*="score"], [class*="rank"], [class*="stat"], 
 .dr-grade-pct { color: var(--text-2); font-size: 0.86rem; margin-top: 0.25rem; }
 .dr-grade-flavor { color: var(--text-2); font-size: 0.92rem; line-height: 1.55; max-width: 70ch; margin-bottom: 1rem; }
 
+.dr-lb-submit { margin-top: 1.2rem; padding-top: 1rem; border-top: var(--hair); }
+.dr-lb-submit-label { color: var(--text-3); font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.06em; text-transform: uppercase; display: block; margin-bottom: 0.5rem; }
+.dr-lb-form { display: flex; gap: 0.6rem; flex-wrap: wrap; align-items: center; }
+.dr-lb-input {
+  background: var(--surface-2); border: 1px solid var(--line-2); border-radius: var(--r-sm);
+  color: var(--text); font-family: var(--font-body); font-size: 0.86rem;
+  padding: 0.6rem 0.8rem; flex: 1 1 14rem; min-width: 0;
+}
+.dr-lb-input:focus { outline: none; border-color: var(--accent-line); }
+.dr-lb-msg { font-size: 0.82rem; margin-top: 0.6rem; }
+.dr-lb-msg.good { color: var(--pos); }
+.dr-lb-msg.bad { color: var(--neg); }
+.dr-leaderboard-empty { color: var(--text-3); font-style: italic; font-size: 0.86rem; }
+.dr-lb-grade { font-family: var(--font-mono); font-weight: 600; }
+.dr-lb-grade.dr-grade-S, .dr-lb-grade.dr-grade-A { color: var(--pos); }
+.dr-lb-grade.dr-grade-B, .dr-lb-grade.dr-grade-C { color: var(--accent); }
+.dr-lb-grade.dr-grade-D, .dr-lb-grade.dr-grade-F { color: var(--neg); }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .signal-bars, .driver-grid, .method-detail { grid-template-columns: 1fr; }

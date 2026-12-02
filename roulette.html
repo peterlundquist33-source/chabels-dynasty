@@ -48,10 +48,24 @@
     <div id="dr-grade"></div>
   </section>
 
+  <!-- Leaderboard -->
+  <section class="section">
+    <h2 class="section-title">Top 5</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Every finished game can post its score here &mdash; ranked by total weekly value, not just the letter grade, since plenty of games tie on a grade.</p>
+    <div id="dr-leaderboard"><p class="loading">Loading the leaderboard</p></div>
+  </section>
+
   <div id="site-footer"></div>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/10.14.1/firebase-app-compat.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/10.14.1/firebase-firestore-compat.min.js"></script>
+  <script>
+    window.FIREBASE_CONFIG = {"apiKey":"AIzaSyCtUp7DYEjdE5i_Vt9oTqzpmNAgHP32xy8","authDomain":"rizzlers-pickems.firebaseapp.com","projectId":"rizzlers-pickems","storageBucket":"rizzlers-pickems.firebasestorage.app","messagingSenderId":"401907218298","appId":"1:401907218298:web:795ef076067ee1926b88c3"};
+    window.ROULETTE_LEADERBOARD = {"project":"rizzlers-pickems","collection":"roulette-leaderboard"};
+  </script>
   <script src="js/data.js?v=20260908c"></script>
-  <script src="js/roulette.js?v=20261202f"></script>
+  <script src="js/roulette.js?v=20261202g"></script>
   <script src="js/site.js?v=20261202b"></script>
 </body>
 </html>
