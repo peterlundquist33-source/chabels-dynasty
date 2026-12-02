@@ -1,29 +1,46 @@
-/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.2.
-   Ten rounds. Every round drops a bingo ball on a FRESH random manager +
-   a fresh random past completed season (2023/2024/2025) — both independently
-   re-rolled each round, never a fixed pool for the whole draft. You see that
-   manager's real roster at that season's end-of-regular-season snapshot and
-   draft ONE player from it into any open slot of the league's real 10-man
-   Lock-In format (PG/SG/G/SF/PF/F/C/UTIL/UTIL/UTIL — data/league.json's own
-   roster_positions, same slots tools/power.py's best_lineup() uses). Ten
-   independent spins, one franken-roster. No salary cap — the only
-   restriction on a pick is real position-slot eligibility.
+/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.3.
+   Ten rounds. Every round drops THREE bingo balls: a FRESH random manager,
+   a fresh random past completed season (2023/2024/2025), and (v2.3) a fresh
+   random real position (PG/SG/SF/PF/C) — all three independently re-rolled
+   each round, never a fixed pool for the whole draft. The manager+season
+   draw reveals that manager's real roster at that season's end-of-regular-
+   season snapshot; the position draw then FILTERS that roster down to only
+   players who actually play that position (data's own `classic_positions`
+   field — the 5 real positions a player IS, not the composite Lock-In slot
+   types like G/F/UTIL a player can merely fill). You draft ONE player from
+   that filtered pool into any open slot of the league's real 10-man Lock-In
+   format (PG/SG/G/SF/PF/F/C/UTIL/UTIL/UTIL — data/league.json's own
+   roster_positions, same slots tools/power.py's best_lineup() uses) that
+   player's actual position(s) make them eligible for — the position draw
+   only filters what's SHOWN that round, it never forces the pick into one
+   specific slot. Ten independent spins, one franken-roster. No salary cap —
+   the only restriction on a pick is real position-slot eligibility.
 
-   REROLLS: v1/v2 had a "Skip This Round" escape hatch. Per Peter's request,
-   that's gone — instead every round grants 1 reroll of the manager and 1
-   reroll of the season, independently, reset fresh at the start of every
-   round (not a once-per-game resource). Use them for anything, any round.
-   If both get burned and the round is STILL genuinely unplayable (nothing
-   eligible for any open slot), that's fine — the existing incomplete-
-   roster/capped-grade handling at the end already covers any round that
-   ends without a pick, same as it always has. No second fallback is layered
-   on top of that.
+   Per Peter: if a real position never comes up across all 10 position
+   spins, a slot needing it can legitimately end the game empty — "If
+   someone gets to the end and they need a position but they don't spin it,
+   tough luck." That flows into the exact same incomplete-roster/capped-
+   grade handling described below; there's no separate path for it.
 
-   REVEAL: the manager and season each get their own bingo-cage draw — a
-   round orb with a jumble of filler balls tumbling inside it, plus one
-   labeled winner ball that separates from the pack and drops out through a
-   chute into a resting slot where the real manager name / season label
-   settles and reads clearly. See the "bingo cage" section below.
+   REROLLS (v2.3 fix): v1/v2 had a "Skip This Round" escape hatch, replaced
+   in v2.2 by a reroll of the manager and a reroll of the season that reset
+   fresh every round. That reset-per-round behavior was a bug per Peter:
+   "I don't want that, you should only get 1 respin of each throughout
+   filling out your whole team." Fixed in v2.3 — `game.rerolls` now lives on
+   the top-level game object (1 manager + 1 season + 1 position reroll) and
+   is set ONCE in newGame(), never touched by startRound(). Once a reroll
+   type is used, it's gone for the rest of that game, and every subsequent
+   round's render reads the same top-level flag so the button stays
+   disabled. If a round is still genuinely unplayable after whatever
+   rerolls remain (nothing eligible for any open slot), that's fine — the
+   existing incomplete-roster/capped-grade handling at the end already
+   covers any round that ends without a pick, same as it always has.
+
+   REVEAL: the manager, season and position each get their own bingo-cage
+   draw — a round orb with a jumble of filler balls tumbling inside it, plus
+   one labeled winner ball that separates from the pack and drops out
+   through a chute into a resting slot where the real label settles and
+   reads clearly. See the "bingo cage" section below.
 
    SALARY CAP REMOVED (v2.2): v2 priced every player off the same `value`
    field used for grading, which made salary a pure monotonic function of
@@ -82,6 +99,7 @@
   var DATA = null;        // data/roulette-rosters.json
   var MANAGERS = [];
   var SEASON_ITEMS = [];  // eligible season strings, e.g. ["2023","2024","2025"]
+  var POSITIONS = [];     // the 5 real positions, e.g. ["C","PF","PG","SF","SG"] (data's classic_slots)
   var game = null;
 
   /* ------------------------------------------------------------- game state */
@@ -93,13 +111,25 @@
       takenIds: {},             // playerId -> true, once drafted never reappears
       seen: {},                 // "id|season" -> player row, every card ever revealed
       phase: "idle",            // idle (ready to drop) | dropping | revealed (pool shown) | done
-      current: null             // {manager, season, pool, rerollManagerLeft, rerollSeasonLeft} for the live round
+      // ONCE PER GAME, not per round (v2.3 fix) — set here only, never reset
+      // by startRound(). 1 means still available, 0 means burned for good.
+      rerolls: { manager: 1, season: 1, position: 1 },
+      current: null             // {manager, season, position, pool, rawPoolEmpty} for the live round
     };
   }
 
   function poolFor(manager, season) {
     return (DATA.seasons[season].managers[manager] || []).filter(function (p) {
       return !p.unusable && !game.takenIds[p.id];
+    });
+  }
+
+  // The pool-filter half of Change 1 — only players who actually play
+  // `position` (one of their real classic_positions) survive. Pure/DOM-free
+  // so it's directly unit-testable.
+  function filterByPosition(pool, position) {
+    return pool.filter(function (p) {
+      return p.classic_positions.indexOf(position) !== -1;
     });
   }
 
@@ -140,7 +170,7 @@
 
   /* ----------------------------------------------------------- bingo cage
 
-     Each of the two draws (manager, season) gets its own cage: a round orb
+     Each of the three draws (manager, season, position) gets its own cage: a round orb
      (.dr-cage-orb, purely decorative) holding a jumble of small filler balls
      plus one labeled winner ball, all positioned by percentage inside a
      fixed-size .dr-cage-wrap and jittered with a small randomized CSS
@@ -250,17 +280,18 @@
   /* -------------------------------------------------------------- rounds */
 
   function startRound() {
-    var manager = rand(MANAGERS), season = rand(SEASON_ITEMS);
-    var pool = poolFor(manager, season);
+    var manager = rand(MANAGERS), season = rand(SEASON_ITEMS), position = rand(POSITIONS);
+    var rawPool = poolFor(manager, season);
+    var pool = filterByPosition(rawPool, position);
     recordSeen(pool, season);
-    game.current = { manager: manager, season: season, pool: pool, rerollManagerLeft: 1, rerollSeasonLeft: 1 };
+    game.current = { manager: manager, season: season, position: position, pool: pool, rawPoolEmpty: rawPool.length === 0 };
     game.phase = "dropping";
     renderBoard(); // paints the cages (empty orbs) + pool pane so spinCage has DOM to animate
 
     var el = document.getElementById("dr-round-stage");
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
 
-    var remaining = 2;
+    var remaining = 3;
     function doneOne() { remaining--; if (remaining === 0) { game.phase = "revealed"; renderRevealedPool(); } }
     // Longer, more dramatic tumble than the old instant-feeling lottery drop
     // (that was ~0.5s; this is ~2.6s per cage) — it fires every round now,
@@ -268,34 +299,37 @@
     // moment of suspense rather than a blip.
     spinCage("dr-cage-manager", manager, 1950, doneOne);
     spinCage("dr-cage-season", seasonLabel(season), 1700, doneOne);
+    spinCage("dr-cage-position", position, 1600, doneOne);
   }
 
-  /* Rerolls just the manager or just the season (`which`), keeping the other
-     half of the pair fixed, consumes that round's single reroll of that
-     type, and re-spins only that one cage — the other cage's already-
-     settled ball is left untouched. */
+  /* Rerolls just the manager, season or position (`which`), keeping the
+     other two fixed, consumes that reroll type's single ONCE-PER-GAME
+     charge (game.rerolls — set once in newGame(), never reset by
+     startRound()), and re-spins only that one cage — the other cages'
+     already-settled balls are left untouched. Re-filters the pool by
+     whichever position is currently live (changed or not). */
   function rerollField(which) {
     if (!game.current) return;
-    if (which === "manager" && !game.current.rerollManagerLeft) return;
-    if (which === "season" && !game.current.rerollSeasonLeft) return;
+    if (which !== "manager" && which !== "season" && which !== "position") return;
+    if (!game.rerolls[which]) return;
 
-    if (which === "manager") {
-      game.current.rerollManagerLeft = 0;
-      game.current.manager = rand(MANAGERS);
-    } else {
-      game.current.rerollSeasonLeft = 0;
-      game.current.season = rand(SEASON_ITEMS);
-    }
-    var pool = poolFor(game.current.manager, game.current.season);
+    game.rerolls[which] = 0;
+    if (which === "manager") game.current.manager = rand(MANAGERS);
+    else if (which === "season") game.current.season = rand(SEASON_ITEMS);
+    else game.current.position = rand(POSITIONS);
+
+    var rawPool = poolFor(game.current.manager, game.current.season);
+    var pool = filterByPosition(rawPool, game.current.position);
     recordSeen(pool, game.current.season);
     game.current.pool = pool;
+    game.current.rawPoolEmpty = rawPool.length === 0;
     game.phase = "dropping";
 
     var poolWrap = document.getElementById("dr-pool-wrap");
-    if (poolWrap) poolWrap.innerHTML = '<p class="dr-pool-banner dr-pool-banner-spin">Re-drawing the ' + (which === "manager" ? "manager" : "season") + '&hellip;</p>';
+    if (poolWrap) poolWrap.innerHTML = '<p class="dr-pool-banner dr-pool-banner-spin">Re-drawing the ' + which + '&hellip;</p>';
 
-    var cageId = which === "manager" ? "dr-cage-manager" : "dr-cage-season";
-    var label = which === "manager" ? game.current.manager : seasonLabel(game.current.season);
+    var cageId = "dr-cage-" + which;
+    var label = which === "manager" ? game.current.manager : which === "season" ? seasonLabel(game.current.season) : game.current.position;
     spinCage(cageId, label, 1850, function () {
       game.phase = "revealed";
       renderRevealedPool();
@@ -380,19 +414,24 @@
     });
 
     var banner = "";
-    if (!pool.length) {
+    if (game.current.rawPoolEmpty) {
       banner = '<p class="dr-pool-banner">Nothing usable left in this exact roster snapshot.</p>';
+    } else if (!pool.length) {
+      banner = '<p class="dr-pool-banner">Nobody on this roster is listed at ' + esc(game.current.position) + ' &mdash; this round comes up empty unless you reroll.</p>';
     } else if (!viable.length) {
       banner = '<p class="dr-pool-banner">Nothing in this round fits an open slot &mdash; every option below is the wrong position for what’s still open.</p>';
     }
 
-    // No more "Skip This Round" — every round gets 1 reroll of the manager
-    // and 1 of the season, usable for anything, any time this round. Only
-    // in the rare case both are already spent AND nothing here is viable is
-    // there truly nothing left to do but move on; the lineup just ends this
-    // round with one fewer pick, same as the existing incomplete-roster
-    // handling already expects.
-    var rerollsLeft = (game.current.rerollManagerLeft ? 1 : 0) + (game.current.rerollSeasonLeft ? 1 : 0);
+    // No more "Skip This Round" — each reroll type (manager/season/position)
+    // is a ONCE-PER-GAME resource (game.rerolls, set in newGame(), never
+    // reset by startRound()), usable for anything, in whichever round it's
+    // still available. Only in the rare case all three are already spent
+    // AND nothing here is viable is there truly nothing left to do but move
+    // on; the lineup just ends this round with one fewer pick, same as the
+    // existing incomplete-roster handling already expects (including the
+    // "needed position never spun across all 10 rounds" case — that's not a
+    // separate path, it's the same empty-slot handling).
+    var rerollsLeft = (game.rerolls.manager ? 1 : 0) + (game.rerolls.season ? 1 : 0) + (game.rerolls.position ? 1 : 0);
     var stuck = !viable.length && rerollsLeft === 0;
 
     var actionsHTML;
@@ -402,8 +441,9 @@
       '</div>';
     } else {
       actionsHTML = '<div class="dr-draft-actions">' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-manager"' + (game.current.rerollManagerLeft ? '' : ' disabled') + '>Reroll Manager <span>' + (game.current.rerollManagerLeft ? '1 left' : 'used') + '</span></button>' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-season"' + (game.current.rerollSeasonLeft ? '' : ' disabled') + '>Reroll Season <span>' + (game.current.rerollSeasonLeft ? '1 left' : 'used') + '</span></button>' +
+        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-manager"' + (game.rerolls.manager ? '' : ' disabled') + '>Reroll Manager <span>' + (game.rerolls.manager ? '1 left' : 'used') + '</span></button>' +
+        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-season"' + (game.rerolls.season ? '' : ' disabled') + '>Reroll Season <span>' + (game.rerolls.season ? '1 left' : 'used') + '</span></button>' +
+        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-position"' + (game.rerolls.position ? '' : ' disabled') + '>Reroll Position <span>' + (game.rerolls.position ? '1 left' : 'used') + '</span></button>' +
       '</div>';
     }
 
@@ -412,9 +452,11 @@
         '<span class="dr-reveal-who">' + esc(game.current.manager) + '</span>' +
         '<span class="dr-reveal-plus">+</span>' +
         '<span class="dr-reveal-who">' + seasonLabel(game.current.season) + '</span>' +
+        '<span class="dr-reveal-plus">+</span>' +
+        '<span class="dr-reveal-who">' + esc(game.current.position) + '</span>' +
       '</div>' +
       banner +
-      (stuck ? '<p class="dr-pool-banner dr-pool-banner-stuck">Both rerolls used and nothing here is eligible for an open slot &mdash; this round comes up empty.</p>' : '') +
+      (stuck ? '<p class="dr-pool-banner dr-pool-banner-stuck">No rerolls left for the rest of this game and nothing here is eligible for an open slot &mdash; this round comes up empty.</p>' : '') +
       actionsHTML +
       '<div class="dr-pool-list">' + pool.map(function (p) { return playerRow(p, labels); }).join("") + '</div>';
 
@@ -429,6 +471,8 @@
       if (rm) rm.onclick = function () { rerollField("manager"); };
       var rs = document.getElementById("dr-reroll-season");
       if (rs) rs.onclick = function () { rerollField("season"); };
+      var rp = document.getElementById("dr-reroll-position");
+      if (rp) rp.onclick = function () { rerollField("position"); };
     }
   }
 
@@ -453,6 +497,7 @@
           '<div class="dr-cages-row">' +
             cageHTML("dr-cage-manager", "Manager") +
             cageHTML("dr-cage-season", "Season") +
+            cageHTML("dr-cage-position", "Position") +
           '</div>' +
           '<div id="dr-pool-wrap"></div>' +
         '</div>';
@@ -469,7 +514,7 @@
             (game.round === 0 ? "Drop The First Ball" : "Drop Round " + (game.round + 1) + "’s Ball") +
           '</button>' +
         '</div>' +
-        '<p class="dr-reroll-hint">Each round you get 1 reroll of the manager and 1 reroll of the season, if the draw doesn’t go your way.</p>' +
+        '<p class="dr-reroll-hint">You get 1 reroll each of manager, season and position for your whole game &mdash; once you spend one, it’s gone for good.</p>' +
       '</div>';
     var btn = document.getElementById("dr-drop-btn");
     if (btn) btn.onclick = function () { btn.disabled = true; startRound(); };
@@ -547,7 +592,7 @@
 
     var emptyWarning = emptyCount > 0
       ? '<p class="dr-grade-warning">' + emptyCount + ' slot' + (emptyCount === 1 ? "" : "s") +
-        ' never got filled &mdash; both rerolls got burned in a round with nothing eligible for an open slot. Grade is capped at C.</p>'
+        ' never got filled &mdash; a round came up with nothing eligible for an open slot (rerolls exhausted, or a position that slot needed never spun). Grade is capped at C.</p>'
       : "";
 
     el.innerHTML =
@@ -590,6 +635,7 @@
     var first = DATA.seasons[String(DATA.eligible_seasons[0])];
     MANAGERS = Object.keys(first.managers);
     SEASON_ITEMS = DATA.eligible_seasons.map(String);
+    POSITIONS = (DATA.classic_slots || ["PG", "SG", "SF", "PF", "C"]).slice();
     var owners = window.CD ? await CD.handles() : {};
     DATA.handles = owners;
     game = newGame();
@@ -603,10 +649,14 @@
       SLOT_ELIGIBLE: SLOT_ELIGIBLE, FILL_ORDER: FILL_ORDER,
       ROSTER_SLOTS: ROSTER_SLOTS, ROUNDS: ROUNDS,
       computeCeiling: computeCeiling, letterGrade: letterGrade, capGrade: capGrade,
+      filterByPosition: filterByPosition,
       getGame: function () { return game; }, newGame: function () { return (game = newGame()); },
       startRound: startRound, draftPick: draftPick, rerollField: rerollField, advanceRound: advanceRound,
       eligibleLabelsFor: eligibleLabelsFor, openLabels: openLabels, renderBoard: renderBoard,
-      setTestData: function (data, managers, seasons) { DATA = data; MANAGERS = managers; SEASON_ITEMS = seasons; }
+      setTestData: function (data, managers, seasons, positions) {
+        DATA = data; MANAGERS = managers; SEASON_ITEMS = seasons;
+        POSITIONS = positions || (data && data.classic_slots) || POSITIONS;
+      }
     };
   }
 
