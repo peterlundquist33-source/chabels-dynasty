@@ -1,19 +1,76 @@
-/* Chabels Dynasty — "Dynasty Roulette" mini-game.
-   Spin a manager + a past completed season, draft that manager's REAL
-   roster at that season's end-of-regular-season snapshot into 5 classic
-   NBA slots (PG/SG/SF/PF/C), one player each, then get graded on each
-   player's real average fantasy production that season run through the
-   same Lock-In weekly-value model as the Power Rankings (data was built
-   offline by tools/roulette_data.py -> data/roulette-rosters.json).
+/* Chabels Dynasty — "Dynasty Roulette" mini-game, v2.
+   Ten rounds. Every round drops a lottery ball on a FRESH random manager +
+   a fresh random past completed season (2023/2024/2025) — both independently
+   re-rolled each round, never a fixed pool for the whole draft. You see that
+   manager's real roster at that season's end-of-regular-season snapshot and
+   draft ONE player from it into any open slot of the league's real 10-man
+   Lock-In format (PG/SG/G/SF/PF/F/C/UTIL/UTIL/UTIL — data/league.json's own
+   roster_positions, same slots tools/power.py's best_lineup() uses), on a
+   $500 total salary cap. Ten independent spins, one franken-roster.
+
+   SALARY: each player's price is derived client-side from the `value` field
+   already computed by tools/roulette_data.py (that's his real Lock-In weekly
+   value for that season — no valuation is recomputed here). See salary()
+   below for the scale and the reasoning; it does not touch the data file.
+
+   GRADING: at the end, every player revealed across all 10 rounds (drafted
+   or not) is pooled and run through a budget-aware greedy fill — scarcest
+   slot first, same ordering spirit as tools/power.py's SLOT_ORDER/
+   best_lineup() — to find the best COMPLETE 10-man lineup that still fits
+   under $500. That's the ceiling you're graded against: the best $500 team
+   buildable from exactly what you saw this game, same spirit as v1's
+   bestPossible() but using the real multi-slot format and respecting the
+   budget that is now the whole point of the game.
+
    This page is a standalone toy — it only reads its own data file. */
 (function () {
-  var SLOTS = ["PG", "SG", "SF", "PF", "C"];
-  var MAX_REROLLS = 3;
+  "use strict";
 
-  var DATA = null;          // data/roulette-rosters.json
-  var MANAGERS = [];
-  var SEASON_ITEMS = [];    // eligible season strings, e.g. ["2023","2024","2025"]
-  var state = null;         // current game state, see newState()
+  /* ---------------------------------------------------------------- model */
+
+  // The league's real 10 starting Lock-In slots (data/league.json's
+  // roster_positions minus BN/IR/TAXI — identical to tools/power.py's
+  // STARTER_SLOTS_DEFAULT). Index-based so the three UTILs can coexist.
+  var ROSTER_SLOTS = ["PG", "SG", "G", "SF", "PF", "F", "C", "UTIL", "UTIL", "UTIL"];
+
+  // slot -> which of the 5 classic positions (data's classic_positions) fit it.
+  // Same mapping as tools/power.py's SLOT_ELIGIBLE, trimmed to the slot types
+  // this league's format actually uses (no FC/GF here).
+  var SLOT_ELIGIBLE = {
+    PG: ["PG"], SG: ["SG"], SF: ["SF"], PF: ["PF"], C: ["C"],
+    G: ["PG", "SG"], F: ["SF", "PF"],
+    UTIL: ["PG", "SG", "SF", "PF", "C"]
+  };
+
+  // Scarcest-slot-first fill order for the budget-aware ceiling calc, same
+  // spirit as tools/power.py's SLOT_ORDER (fill the slot fewest players can
+  // cover before burning a scarce fit on a flex spot).
+  var FILL_ORDER = ["C", "PG", "SG", "SF", "PF", "G", "F", "UTIL", "UTIL", "UTIL"];
+
+  var ROUNDS = 10;
+  var BUDGET = 500;
+
+  /* ------------------------------------------------------------- salary
+     salary(value): $500 / 10 picks = $50/pick average. Values in this data
+     run roughly 0-91 (median ~31, top end ~85-91). A flat/linear scale makes
+     every pick cheap relative to budget and creates no real tension — you
+     could just always take the best value on the board every round and
+     still have money left. A convex scale (base + linear + quadratic term)
+     keeps replacement-level/bench players cheap (floor $5) so a complete
+     roster is always realistically affordable, while making elite value
+     (80-90) cost 40%+ of the ENTIRE budget on its own — so grabbing 2-3
+     studs early genuinely forces cheap/replacement picks the rest of the
+     draft. Tuned + sanity-checked against simulated playthroughs (see the
+     report this shipped with); "always take the best value in the pool"
+     reliably BUSTS the budget before filling 10 slots, while a
+     budget-aware strategy reliably finishes near $500 with a complete
+     lineup. That's the intended tension. */
+  function salary(value) {
+    var v = Math.max(0, value || 0);
+    return Math.max(5, Math.round(5 + 0.5 * v + 0.02 * v * v));
+  }
+
+  /* ---------------------------------------------------------------- misc */
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -22,200 +79,202 @@
   }
 
   function rand(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+  function money(n) { return "$" + Math.round(n); }
 
-  function newState(manager, season) {
+  var DATA = null;        // data/roulette-rosters.json
+  var MANAGERS = [];
+  var SEASON_ITEMS = [];  // eligible season strings, e.g. ["2023","2024","2025"]
+  var game = null;
+
+  /* ------------------------------------------------------------- game state */
+
+  function newGame() {
     return {
-      manager: manager, season: season,
-      rerollsManager: MAX_REROLLS, rerollsSeason: MAX_REROLLS,
-      locked: false,                 // true once "Draft This Roster" is clicked
-      lineup: { PG: null, SG: null, SF: null, PF: null, C: null }
+      round: 0,                // rounds completed (balls dropped), 0..ROUNDS
+      budget: BUDGET,
+      lineup: ROSTER_SLOTS.map(function (slot) { return { slot: slot, player: null, salary: 0 }; }),
+      takenIds: {},             // playerId -> true, once drafted never reappears
+      seen: {},                 // "id|season" -> player row, every card ever revealed
+      phase: "idle",            // idle (ready to drop) | revealed (pool shown) | done
+      current: null             // {manager, season, pool} for the live round
     };
   }
 
-  function pool() {
-    if (!state) return [];
-    return (DATA.seasons[state.season].managers[state.manager] || []).slice();
+  function poolFor(manager, season) {
+    return (DATA.seasons[season].managers[manager] || []).filter(function (p) {
+      return !p.unusable && !game.takenIds[p.id];
+    });
   }
 
-  function assignedIds() {
-    var ids = {};
-    SLOTS.forEach(function (s) { if (state.lineup[s]) ids[state.lineup[s].id] = true; });
-    return ids;
+  function openIndices() {
+    var out = [];
+    game.lineup.forEach(function (e, i) { if (!e.player) out.push(i); });
+    return out;
   }
 
-  function openSlots() {
-    return SLOTS.filter(function (s) { return !state.lineup[s]; });
+  function openLabels() {
+    var labels = {};
+    openIndices().forEach(function (i) { labels[game.lineup[i].slot] = true; });
+    return Object.keys(labels);
   }
 
-  /* ---------------------------------------------------------- spin wheels */
+  function firstOpenIndexForLabel(label) {
+    for (var i = 0; i < game.lineup.length; i++) {
+      if (game.lineup[i].slot === label && !game.lineup[i].player) return i;
+    }
+    return -1;
+  }
+
+  function eligibleLabelsFor(player, labels) {
+    return labels.filter(function (label) {
+      var elig = SLOT_ELIGIBLE[label];
+      return player.classic_positions.some(function (cp) { return elig.indexOf(cp) !== -1; });
+    });
+  }
+
+  function recordSeen(pool, season) {
+    pool.forEach(function (p) {
+      var key = p.id + "|" + season;
+      if (!game.seen[key]) game.seen[key] = { id: p.id, name: p.name, classic_positions: p.classic_positions, value: p.value, mu: p.mu, season: season, _key: key };
+    });
+  }
+
+  /* --------------------------------------------------------- lottery balls */
+
+  var ROW_H = 34;
+
+  function tubeHTML(tubeId, items, caption) {
+    var rows = items.map(function (it, i) {
+      return '<div class="dr-tube-row" data-i="' + i + '"><span>' + esc(it) + '</span></div>';
+    }).join("");
+    return '<div class="dr-tube-col"><span class="dr-tube-caption">' + esc(caption) + '</span>' +
+      '<div class="dr-tube-outer"><div class="dr-tube" id="' + tubeId + '">' + rows +
+      '<div class="dr-ball" id="' + tubeId + '-ball"></div></div></div></div>';
+  }
+
+  /* Drops the ball in `tubeId` to rest beside row `chosenIndex`. Always
+     resets to above the tube first so repeat drops behave the same way.
+     Falls back to firing `cb` on a timeout if transitionend never arrives
+     (e.g. no real layout engine, as in a jsdom test). */
+  function dropBallTo(tubeId, chosenIndex, durationMs, cb) {
+    var ball = document.getElementById(tubeId + "-ball");
+    var rows = document.querySelectorAll("#" + tubeId + " .dr-tube-row");
+    if (!ball || !rows.length) { cb(); return; }
+    var rowH = rows[0].offsetHeight || ROW_H;
+    var target = chosenIndex * rowH + (rowH - 20) / 2;
+    ball.style.transition = "none";
+    ball.style.top = "-30px";
+    void ball.offsetWidth; /* force reflow before re-enabling the transition */
+    ball.style.transition = "top " + durationMs + "ms cubic-bezier(0.34, 1.56, 0.64, 1)";
+    var raf = window.requestAnimationFrame || function (f) { setTimeout(f, 0); };
+    raf(function () { ball.style.top = target + "px"; });
+    var finished = false;
+    function land() {
+      if (finished) return;
+      finished = true;
+      if (rows[chosenIndex]) rows[chosenIndex].classList.add("dr-tube-row-hit");
+      cb();
+    }
+    function onEnd(e) { if (e.target !== ball || e.propertyName !== "top") return; ball.removeEventListener("transitionend", onEnd); land(); }
+    ball.addEventListener("transitionend", onEnd);
+    setTimeout(land, durationMs + 400);
+  }
+
+  /* -------------------------------------------------------------- rounds */
 
   function seasonLabel(s) { return s + "–" + (parseInt(s, 10) + 1); }
 
-  function wheelConicGradient(n) {
-    var seg = 360 / n, colors = ["#1b2029", "#232935"], stops = [];
-    for (var i = 0; i < n; i++) {
-      stops.push(colors[i % 2] + " " + (i * seg) + "deg " + ((i + 1) * seg) + "deg");
-    }
-    return "conic-gradient(" + stops.join(", ") + ")";
-  }
+  function startRound() {
+    var manager = rand(MANAGERS), season = rand(SEASON_ITEMS);
+    var pool = poolFor(manager, season);
+    recordSeen(pool, season);
+    game.current = { manager: manager, season: season, pool: pool };
+    game.phase = "dropping";
+    renderBoard(); // paints the tubes (empty pool pane) so dropBallTo has DOM to animate
 
-  function wheelLabelsHTML(items) {
-    var n = items.length, seg = 360 / n;
-    return items.map(function (name, i) {
-      var mid = i * seg + seg / 2;
-      return '<div class="dr-wheel-label" style="transform: rotate(' + mid + 'deg) translate(0, -78px);">' +
-        '<span style="transform: rotate(' + (-mid) + 'deg);">' + esc(name) + '</span></div>';
-    }).join("");
-  }
+    var el = document.getElementById("dr-round-stage");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
 
-  function buildWheelHTML(wheelId, items) {
-    return '<div class="dr-wheel-outer">' +
-      '<div class="dr-wheel-pointer">&#9660;</div>' +
-      '<div class="dr-wheel" id="' + wheelId + '" style="background: ' + wheelConicGradient(items.length) + ';">' +
-        '<div class="dr-wheel-labels">' + wheelLabelsHTML(items) + '</div>' +
-        '<div class="dr-wheel-hub"></div>' +
-      '</div></div>';
-  }
-
-  /* Spins the wheel element to land chosenIndex under the top pointer,
-     always resetting to 0deg first so repeat spins behave the same way. */
-  function spinWheelTo(wheelId, n, chosenIndex, durationMs, cb) {
-    var el = document.getElementById(wheelId);
-    if (!el) { cb(); return; }
-    var seg = 360 / n;
-    var center = chosenIndex * seg + seg / 2;
-    var jitter = (Math.random() - 0.5) * (seg * 0.6);
-    var spins = 4 + Math.floor(Math.random() * 2);
-    var target = spins * 360 + (360 - center) + jitter;
-    el.style.transition = "none";
-    el.style.transform = "rotate(0deg)";
-    void el.offsetWidth; /* force reflow before re-enabling the transition */
-    el.style.transition = "transform " + durationMs + "ms cubic-bezier(0.12, 0.67, 0.16, 1)";
-    requestAnimationFrame(function () { el.style.transform = "rotate(" + target + "deg)"; });
-    var finished = false;
-    function onEnd(e) {
-      if (e.target !== el || finished) return;
-      finished = true;
-      el.removeEventListener("transitionend", onEnd);
-      cb();
-    }
-    el.addEventListener("transitionend", onEnd);
-    setTimeout(function () { if (!finished) { finished = true; cb(); } }, durationMs + 500);
-  }
-
-  function renderStart() {
-    var el = document.getElementById("dr-spin");
-    el.innerHTML = '<div class="dr-start-wrap"><button class="dr-btn dr-btn-primary" id="dr-start-btn">Spin The Wheels</button></div>';
-    document.getElementById("dr-start-btn").onclick = function () {
-      document.getElementById("dr-start-btn").disabled = true;
-      doFullSpin();
-    };
-  }
-
-  function doFullSpin() {
-    state = newState(rand(MANAGERS), String(rand(DATA.eligible_seasons)));
-    document.getElementById("dr-draft-section").style.display = "none";
-    document.getElementById("dr-grade-section").style.display = "none";
-    var el = document.getElementById("dr-spin");
-    el.innerHTML =
-      '<div class="dr-wheels-row">' +
-        '<div class="dr-wheel-col"><span class="dr-wheel-caption">Manager</span>' +
-          buildWheelHTML("dr-wheel-manager", MANAGERS) + '</div>' +
-        '<div class="dr-wheel-col"><span class="dr-wheel-caption">Season</span>' +
-          buildWheelHTML("dr-wheel-season", SEASON_ITEMS.map(seasonLabel)) + '</div>' +
-      '</div>' +
-      '<div id="dr-spin-result"></div>';
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
+    var mIdx = MANAGERS.indexOf(manager), sIdx = SEASON_ITEMS.indexOf(season);
     var remaining = 2;
-    function doneOne() { remaining--; if (remaining === 0) renderSpinResult(); }
-    spinWheelTo("dr-wheel-manager", MANAGERS.length, MANAGERS.indexOf(state.manager), 3200, doneOne);
-    spinWheelTo("dr-wheel-season", SEASON_ITEMS.length, SEASON_ITEMS.indexOf(state.season), 3600, doneOne);
+    function doneOne() { remaining--; if (remaining === 0) { game.phase = "revealed"; renderRevealedPool(); } }
+    dropBallTo("dr-tube-manager", mIdx, 560, doneOne);
+    dropBallTo("dr-tube-season", sIdx, 460, doneOne);
   }
 
-  /* Result panel + reroll/lock-in controls, written only into
-     #dr-spin-result so re-rendering it never disturbs the settled wheels. */
-  function renderSpinResult() {
-    var el = document.getElementById("dr-spin-result");
-    var m = state.manager, s = state.season;
-    var handle = (DATA.handles || {})[m] || "";
-    var snap = DATA.seasons[s];
-    el.innerHTML =
-      '<div class="dr-spin-row">' +
-        '<div class="dr-spin-slot"><span class="dr-spin-label">Manager</span>' +
-          '<div class="dr-spin-value">' + esc(m) + (handle ? ' <span class="profile-pill">@' + esc(handle) + '</span>' : '') + '</div></div>' +
-        '<div class="dr-spin-vs">+</div>' +
-        '<div class="dr-spin-slot"><span class="dr-spin-label">Season</span>' +
-          '<div class="dr-spin-value">' + s + '&ndash;' + (parseInt(s, 10) + 1) + '</div></div>' +
-      '</div>' +
-      '<p class="dr-spin-note">Roster as of leg ' + snap.snapshot_leg + ' of ' + s +
-        ' &mdash; the end of that season’s regular season, just before playoffs.</p>' +
-      '<div class="dr-spin-actions">' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-manager" ' + (state.locked ? "disabled" : "") + '>' +
-          'Reroll Manager <span>(' + state.rerollsManager + ' left)</span></button>' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-reroll-season" ' + (state.locked ? "disabled" : "") + '>' +
-          'Reroll Season <span>(' + state.rerollsSeason + ' left)</span></button>' +
-        '<button class="dr-btn dr-btn-primary" id="dr-lock-in" ' + (state.locked ? "disabled" : "") + '>' +
-          (state.locked ? "Drafting this roster" : "Draft This Roster") + '</button>' +
+  function draftPick(playerId, label) {
+    if (!game.current) return;
+    var p = game.current.pool.filter(function (x) { return x.id === playerId; })[0];
+    if (!p) return;
+    var idx = firstOpenIndexForLabel(label);
+    if (idx === -1) return;
+    var sal = salary(p.value);
+    if (sal > game.budget) return;
+    game.lineup[idx].player = p;
+    game.lineup[idx].salary = sal;
+    game.budget -= sal;
+    game.takenIds[p.id] = true;
+    advanceRound();
+  }
+
+  function skipRound() {
+    if (!game.current) return;
+    advanceRound();
+  }
+
+  function advanceRound() {
+    game.round++;
+    game.current = null;
+    game.phase = (game.round >= ROUNDS || openIndices().length === 0) ? "done" : "idle";
+    renderBoard();
+  }
+
+  /* -------------------------------------------------------------- render */
+
+  function lineupGridHTML() {
+    return '<div class="dr-lineup10">' + game.lineup.map(function (e) {
+      if (!e.player) return '<div class="dr-lineup-slot dr-lineup-empty"><span class="dr-lineup-slot-label">' + e.slot + '</span><span class="dr-lineup-empty-txt">open</span></div>';
+      return '<div class="dr-lineup-slot">' +
+        '<span class="dr-lineup-slot-label">' + e.slot + '</span>' +
+        '<span class="dr-lineup-name">' + esc(e.player.name) + '</span>' +
+        '<span class="dr-lineup-val">' + e.player.value.toFixed(1) + ' val &middot; ' + money(e.salary) + '</span>' +
       '</div>';
-
-    function lockControls() {
-      ["dr-reroll-manager", "dr-reroll-season", "dr-lock-in"].forEach(function (id) {
-        var b = document.getElementById(id);
-        if (b) b.disabled = true;
-      });
-    }
-
-    document.getElementById("dr-reroll-manager").onclick = function () {
-      if (state.locked || state.rerollsManager <= 0) return;
-      lockControls();
-      state.rerollsManager--;
-      var others = MANAGERS.filter(function (x) { return x !== state.manager; });
-      state.manager = rand(others.length ? others : MANAGERS);
-      spinWheelTo("dr-wheel-manager", MANAGERS.length, MANAGERS.indexOf(state.manager), 2600, renderSpinResult);
-    };
-    document.getElementById("dr-reroll-season").onclick = function () {
-      if (state.locked || state.rerollsSeason <= 0) return;
-      lockControls();
-      state.rerollsSeason--;
-      var others = DATA.eligible_seasons.map(String).filter(function (x) { return x !== state.season; });
-      state.season = rand(others.length ? others : DATA.eligible_seasons.map(String));
-      spinWheelTo("dr-wheel-season", SEASON_ITEMS.length, SEASON_ITEMS.indexOf(state.season), 2600, renderSpinResult);
-    };
-    document.getElementById("dr-lock-in").onclick = function () {
-      if (state.locked) return;
-      state.locked = true;
-      renderSpinResult();
-      startDraft();
-    };
+    }).join("") + '</div>';
   }
 
-  /* --------------------------------------------------------- draft board */
-
-  function startDraft() {
-    document.getElementById("dr-draft-section").style.display = "";
-    document.getElementById("dr-grade-section").style.display = "none";
-    renderDraft();
-    document.getElementById("dr-draft-section").scrollIntoView({ behavior: "smooth", block: "start" });
+  function statusBarHTML() {
+    var filled = openIndices().length === 0 ? ROSTER_SLOTS.length : ROSTER_SLOTS.length - openIndices().length;
+    return '<div class="dr-status-bar">' +
+      '<div class="dr-status-pill"><span>Round</span><b>' + Math.min(game.round + (game.phase === "done" ? 0 : 1), ROUNDS) + ' / ' + ROUNDS + '</b></div>' +
+      '<div class="dr-status-pill"><span>Filled</span><b>' + filled + ' / ' + ROSTER_SLOTS.length + '</b></div>' +
+      '<div class="dr-status-pill dr-status-budget"><span>Budget left</span><b>' + money(game.budget) + '</b></div>' +
+    '</div>';
   }
 
-  function playerCard(p) {
-    var open = openSlots();
-    var fits = p.classic_positions.filter(function (pos) { return open.indexOf(pos) !== -1; });
+  function playerCard(p, labels) {
+    var sal = salary(p.value);
+    var fits = eligibleLabelsFor(p, labels);
     var gpNote = p.gp ? (p.gp + " GP") : "did not play";
-    var actions;
+    var actions, cardClass = "dr-card";
     if (!fits.length) {
       actions = '<span class="dr-no-slot">no open slot</span>';
+      cardClass += " dr-card-dead";
+    } else if (sal > game.budget) {
+      var short = sal - game.budget;
+      actions = '<span class="dr-card-unafford">' + money(short) + ' over budget &mdash; costs ' + money(sal) + ', you have ' + money(game.budget) + '</span>';
+      cardClass += " dr-card-unafford-card";
     } else {
-      actions = fits.map(function (slot) {
-        return '<button class="dr-btn dr-btn-pick" data-id="' + esc(p.id) + '" data-slot="' + slot + '">Start at ' + slot + '</button>';
+      actions = fits.map(function (label) {
+        return '<button class="dr-btn dr-btn-pick" data-id="' + esc(p.id) + '" data-slot="' + label + '">Draft at ' + label + '</button>';
       }).join("");
     }
-    return '<div class="dr-card' + (fits.length ? "" : " dr-card-dead") + '">' +
+    return '<div class="' + cardClass + '">' +
       '<div class="dr-card-top">' +
         '<span class="dr-card-name">' + esc(p.name) + '</span>' +
         '<span class="dr-card-pos">' + p.classic_positions.map(esc).join(" / ") + '</span>' +
       '</div>' +
       '<div class="dr-card-stats">' +
+        '<span class="dr-card-salary">' + money(sal) + '</span>' +
         '<span><b>' + p.value.toFixed(1) + '</b> weekly</span>' +
         '<span>' + p.mu.toFixed(1) + ' avg</span>' +
         '<span class="dr-card-gp">' + gpNote + '</span>' +
@@ -224,83 +283,124 @@
     '</div>';
   }
 
-  function renderDraft() {
-    var el = document.getElementById("dr-draft");
-    var taken = assignedIds();
-    var available = pool().filter(function (p) { return !taken[p.id]; });
-    available.sort(function (a, b) { return b.value - a.value; });
+  function renderRevealedPool() {
+    var el = document.getElementById("dr-pool-wrap");
+    if (!el) return;
+    var labels = openLabels();
+    var pool = game.current.pool.slice().sort(function (a, b) { return b.value - a.value; });
+    var viable = pool.filter(function (p) {
+      return eligibleLabelsFor(p, labels).length > 0 && salary(p.value) <= game.budget;
+    });
 
-    var lineupHtml = SLOTS.map(function (slot) {
-      var p = state.lineup[slot];
-      if (!p) return '<div class="dr-lineup-slot dr-lineup-empty"><span class="dr-lineup-slot-label">' + slot + '</span><span class="dr-lineup-empty-txt">open</span></div>';
-      return '<div class="dr-lineup-slot">' +
-        '<span class="dr-lineup-slot-label">' + slot + '</span>' +
-        '<span class="dr-lineup-name">' + esc(p.name) + '</span>' +
-        '<span class="dr-lineup-val">' + p.value.toFixed(1) + '</span>' +
-        '<button class="dr-lineup-remove" data-slot="' + slot + '" title="Bench this player">&times;</button>' +
-      '</div>';
-    }).join("");
-
-    var allFilled = SLOTS.every(function (s) { return state.lineup[s]; });
+    var banner = "";
+    if (!pool.length) {
+      banner = '<p class="dr-pool-banner">Nothing usable left in this exact roster snapshot.</p>';
+    } else if (!viable.length) {
+      banner = '<p class="dr-pool-banner">Nothing in this round fits an open slot within your ' + money(game.budget) + ' budget &mdash; every option below is either the wrong position for what’s open or too expensive.</p>';
+    }
 
     el.innerHTML =
-      '<div class="dr-lineup">' + lineupHtml + '</div>' +
-      '<div class="dr-draft-actions">' +
-        '<button class="dr-btn dr-btn-primary" id="dr-grade-btn" ' + (allFilled ? "" : "disabled") + '>Lock Lineup &amp; Grade</button>' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-new-spin">New Spin</button>' +
+      '<div class="dr-reveal-banner">' +
+        '<span class="dr-reveal-who">' + esc(game.current.manager) + '</span>' +
+        '<span class="dr-reveal-plus">+</span>' +
+        '<span class="dr-reveal-who">' + game.current.season + '&ndash;' + (parseInt(game.current.season, 10) + 1) + '</span>' +
       '</div>' +
-      '<p class="dr-pool-note">' + available.length + ' player' + (available.length === 1 ? "" : "s") +
-        ' left in the pool. Each player can only start where their real position fits — if none of ' +
-        'their spots are open, they’re unavailable, same as the real game.</p>' +
-      '<div class="dr-pool">' + available.map(playerCard).join("") + '</div>';
+      banner +
+      '<div class="dr-draft-actions">' +
+        '<button class="dr-btn dr-btn-ghost" id="dr-skip-round">Skip This Round</button>' +
+      '</div>' +
+      '<div class="dr-pool">' + pool.map(function (p) { return playerCard(p, labels); }).join("") + '</div>';
 
     el.querySelectorAll(".dr-btn-pick").forEach(function (btn) {
-      btn.onclick = function () {
-        var id = btn.getAttribute("data-id"), slot = btn.getAttribute("data-slot");
-        var p = pool().filter(function (x) { return x.id === id; })[0];
-        if (!p || state.lineup[slot]) return;
-        state.lineup[slot] = p;
-        renderDraft();
-      };
+      btn.onclick = function () { draftPick(btn.getAttribute("data-id"), btn.getAttribute("data-slot")); };
     });
-    el.querySelectorAll(".dr-lineup-remove").forEach(function (btn) {
-      btn.onclick = function () {
-        state.lineup[btn.getAttribute("data-slot")] = null;
-        renderDraft();
-      };
-    });
-    document.getElementById("dr-new-spin").onclick = function () { doFullSpin(); };
-    var gradeBtn = document.getElementById("dr-grade-btn");
-    if (gradeBtn) gradeBtn.onclick = function () { if (allFilled) renderGrade(); };
+    var skipBtn = document.getElementById("dr-skip-round");
+    if (skipBtn) skipBtn.onclick = function () { skipRound(); };
+  }
+
+  function renderBoard() {
+    var el = document.getElementById("dr-game");
+    if (!el) return;
+
+    if (game.phase === "done") {
+      el.innerHTML =
+        statusBarHTML() + lineupGridHTML() +
+        '<div class="dr-draft-actions" style="margin-top:1rem;">' +
+          '<button class="dr-btn dr-btn-primary" id="dr-finish">Finish &amp; Grade</button>' +
+        '</div>';
+      document.getElementById("dr-finish").onclick = function () { renderGrade(); };
+      return;
+    }
+
+    if ((game.phase === "dropping" || game.phase === "revealed") && game.current) {
+      el.innerHTML =
+        statusBarHTML() + lineupGridHTML() +
+        '<div id="dr-round-stage">' +
+          '<div class="dr-tubes-row">' +
+            tubeHTML("dr-tube-manager", MANAGERS, "Manager") +
+            tubeHTML("dr-tube-season", SEASON_ITEMS.map(seasonLabel), "Season") +
+          '</div>' +
+          '<div id="dr-pool-wrap"></div>' +
+        '</div>';
+      if (game.phase === "revealed") renderRevealedPool();
+      return;
+    }
+
+    // idle: ready to drop the next ball (or the very first one)
+    el.innerHTML =
+      statusBarHTML() + lineupGridHTML() +
+      '<div id="dr-round-stage">' +
+        '<div class="dr-start-wrap">' +
+          '<button class="dr-btn dr-btn-primary" id="dr-drop-btn">' +
+            (game.round === 0 ? "Drop The First Ball" : "Drop Round " + (game.round + 1) + "’s Ball") +
+          '</button>' +
+        '</div>' +
+      '</div>';
+    var btn = document.getElementById("dr-drop-btn");
+    if (btn) btn.onclick = function () { btn.disabled = true; startRound(); };
   }
 
   /* -------------------------------------------------------------- grading */
 
-  /* Best possible 5-slot lineup from this exact pool (exact classic
-     position match only, no flex) — the ceiling we grade the player's pick
-     against. Greedy, scarcest-fit order, same spirit as tools/power.py's
-     best_lineup(). */
-  function bestPossible() {
-    var players = pool().slice().sort(function (a, b) { return b.value - a.value; });
-    var order = SLOTS.map(function (s) {
-      return { slot: s, n: players.filter(function (p) { return p.classic_positions.indexOf(s) !== -1; }).length };
-    }).sort(function (a, b) { return a.n - b.n; }).map(function (x) { return x.slot; });
-    var used = {}, total = 0;
-    order.forEach(function (slot) {
-      var pick = players.filter(function (p) { return !used[p.id] && p.classic_positions.indexOf(slot) !== -1; })[0];
-      if (pick) { used[pick.id] = true; total += pick.value; }
+  /* Budget-aware greedy fill over every player revealed this game (drafted
+     or not) — the best COMPLETE 10-man lineup obtainable under the $500 cap
+     from exactly what you saw. Scarcest slot first (FILL_ORDER), and within
+     a slot prefer value but penalize eating into the average budget left
+     per remaining slot, so the fill reliably finishes all 10 rather than
+     blowing the budget on the first few slots the way pure greedy-by-value
+     would (see tools/roulette_data.py-adjacent sanity sim in the ship report). */
+  function computeCeiling(seenMap, budget) {
+    var cands = Object.keys(seenMap).map(function (k) { return seenMap[k]; });
+    var used = {}, remaining = budget, total = 0, filled = 0;
+    var n = FILL_ORDER.length;
+    FILL_ORDER.forEach(function (slot, i) {
+      var remainingSlots = n - i;
+      var avgLeft = remaining / Math.max(1, remainingSlots);
+      var elig = SLOT_ELIGIBLE[slot];
+      var best = null, bestScore = -Infinity;
+      cands.forEach(function (p) {
+        if (used[p._key]) return;
+        var fits = p.classic_positions.some(function (cp) { return elig.indexOf(cp) !== -1; });
+        if (!fits) return;
+        var sal = salary(p.value);
+        if (sal > remaining) return;
+        var score = p.value - 1.4 * Math.max(0, sal - avgLeft);
+        if (score > bestScore) { bestScore = score; best = p; }
+      });
+      if (best) {
+        used[best._key] = true;
+        remaining -= salary(best.value);
+        total += best.value;
+        filled++;
+      }
     });
-    return total;
+    return { total: total, filled: filled, remaining: remaining };
   }
 
-  var GRADE_FLAVOR = {
-    S: "That is the five the manager wishes they'd actually started that season. Nothing left on the table.",
-    A: "A real, honest build — you found almost everything of value on this roster.",
-    B: "Solid. There was more in this roster than you got, but nothing to be ashamed of.",
-    C: "Playable, but you left real value on the bench. A sharper draft gets more out of this exact roster.",
-    D: "This roster had more than this. Somewhere there's a better five hiding in that pool.",
-    F: "Rough. The best lineup this roster could field was well clear of what just got drafted."
-  };
+  var GRADE_RANK = ["F", "D", "C", "B", "A", "S"];
+  function capGrade(g, maxG) {
+    return GRADE_RANK.indexOf(g) > GRADE_RANK.indexOf(maxG) ? maxG : g;
+  }
 
   function letterGrade(pct) {
     if (pct >= 0.95) return "S";
@@ -311,43 +411,66 @@
     return "F";
   }
 
+  var GRADE_FLAVOR = {
+    S: "That is the best $500 team that could have come out of this exact game. Nothing left on the table.",
+    A: "A real, honest build — you got almost everything of value out of what the ten rounds gave you.",
+    B: "Solid. There was more sitting in those ten reveals than you walked away with, but nothing to be ashamed of.",
+    C: "Playable, but you left real value on the board. A sharper budget plan gets more out of the same ten spins.",
+    D: "These ten rounds had more than this. Somewhere in them is a better $500 team hiding in plain sight.",
+    F: "Rough. The best $500 team buildable from what you saw was well clear of what just got drafted."
+  };
+
   function renderGrade() {
     document.getElementById("dr-grade-section").style.display = "";
     var el = document.getElementById("dr-grade");
-    var total = SLOTS.reduce(function (sum, s) { return sum + state.lineup[s].value; }, 0);
-    var best = bestPossible();
-    var pct = best > 0 ? Math.min(1, total / best) : 0;
-    var grade = letterGrade(pct);
 
-    var rows = SLOTS.map(function (s) {
-      var p = state.lineup[s];
-      return '<tr><td class="lu-slot">' + s + '</td><td class="lu-name">' + esc(p.name) + '</td>' +
-        '<td class="lu-mu">' + p.mu.toFixed(1) + '</td><td class="lu-val">' + p.value.toFixed(1) + '</td></tr>';
+    var filled = game.lineup.filter(function (e) { return e.player; });
+    var emptyCount = game.lineup.length - filled.length;
+    var actualTotal = filled.reduce(function (sum, e) { return sum + e.player.value; }, 0);
+    var spent = BUDGET - game.budget;
+
+    var ceil = computeCeiling(game.seen, BUDGET);
+    var pct = ceil.total > 0 ? Math.min(1, actualTotal / ceil.total) : 0;
+    var grade = letterGrade(pct);
+    if (emptyCount > 0) grade = capGrade(grade, "C");
+
+    var rows = game.lineup.map(function (e) {
+      if (!e.player) return '<tr><td class="lu-slot">' + e.slot + '</td><td class="lu-name dr-grade-empty-row">&mdash; empty &mdash;</td><td></td><td></td></tr>';
+      return '<tr><td class="lu-slot">' + e.slot + '</td><td class="lu-name">' + esc(e.player.name) + '</td>' +
+        '<td class="lu-mu">' + e.player.value.toFixed(1) + '</td><td class="lu-val">' + money(e.salary) + '</td></tr>';
     }).join("");
+
+    var emptyWarning = emptyCount > 0
+      ? '<p class="dr-grade-warning">' + emptyCount + ' slot' + (emptyCount === 1 ? "" : "s") +
+        ' never got filled — nothing on the board fit both an open slot and your remaining budget. Grade is capped at C.</p>'
+      : "";
 
     el.innerHTML =
       '<div class="dr-grade-top">' +
         '<div class="dr-grade-letter dr-grade-' + grade + '">' + grade + '</div>' +
         '<div class="dr-grade-meta">' +
-          '<div class="dr-grade-score">' + total.toFixed(1) + ' <span>projected weekly value</span></div>' +
-          '<div class="dr-grade-pct">' + Math.round(pct * 100) + '% of the best possible five from ' + esc(state.manager) + '’s ' + state.season + ' roster (' + best.toFixed(1) + ')</div>' +
+          '<div class="dr-grade-score">' + actualTotal.toFixed(1) + ' <span>total weekly value</span></div>' +
+          '<div class="dr-grade-pct">' + Math.round(pct * 100) + '% of the best $500 team buildable from these 10 spins (' + ceil.total.toFixed(1) + ')</div>' +
+          '<div class="dr-grade-pct">Spent ' + money(spent) + ' of ' + money(BUDGET) + '</div>' +
         '</div>' +
       '</div>' +
+      emptyWarning +
       '<p class="dr-grade-flavor">' + GRADE_FLAVOR[grade] + '</p>' +
-      '<table class="pw-lineup"><thead><tr><th>Slot</th><th>Starter</th><th title="real average fantasy points/game that season">Avg</th><th title="Lock-In weekly value">Weekly</th></tr></thead><tbody>' +
+      '<table class="pw-lineup"><thead><tr><th>Slot</th><th>Player</th><th title="Lock-In weekly value">Weekly</th><th>Salary</th></tr></thead><tbody>' +
       rows +
-      '<tr class="pw-lineup-total"><td></td><td>Your five</td><td></td><td>' + total.toFixed(1) + '</td></tr>' +
+      '<tr class="pw-lineup-total"><td></td><td>Your ten</td><td>' + actualTotal.toFixed(1) + '</td><td>' + money(spent) + '</td></tr>' +
       '</tbody></table>' +
       '<div class="dr-draft-actions" style="margin-top:1rem;">' +
-        '<button class="dr-btn dr-btn-ghost" id="dr-rebuild">Rebuild This Lineup</button>' +
-        '<button class="dr-btn dr-btn-primary" id="dr-again">Spin Again</button>' +
+        '<button class="dr-btn dr-btn-primary" id="dr-again">Play Again</button>' +
       '</div>';
 
-    document.getElementById("dr-rebuild").onclick = function () {
+    document.getElementById("dr-again").onclick = function () {
       document.getElementById("dr-grade-section").style.display = "none";
-      document.getElementById("dr-draft-section").scrollIntoView({ behavior: "smooth", block: "start" });
+      game = newGame();
+      renderBoard();
+      var stage = document.getElementById("dr-game");
+      if (stage) stage.scrollIntoView({ behavior: "smooth", block: "start" });
     };
-    document.getElementById("dr-again").onclick = function () { doFullSpin(); };
     el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
@@ -355,7 +478,7 @@
 
   async function boot() {
     DATA = window.CD ? await CD.load("roulette-rosters") : null;
-    var el = document.getElementById("dr-spin");
+    var el = document.getElementById("dr-game");
     if (!DATA || !DATA.seasons) {
       el.innerHTML = '<p class="loading">Dynasty Roulette data unavailable — run tools/roulette_data.py.</p>';
       return;
@@ -365,7 +488,22 @@
     SEASON_ITEMS = DATA.eligible_seasons.map(String);
     var owners = window.CD ? await CD.handles() : {};
     DATA.handles = owners;
-    renderStart();
+    game = newGame();
+    renderBoard();
+  }
+
+  // Test hook: a pure, DOM-free surface for scripted sanity simulations
+  // (see the ship-report simulation). Not used by the page itself.
+  if (typeof window !== "undefined") {
+    window.__dynastyRoulette = {
+      salary: salary, SLOT_ELIGIBLE: SLOT_ELIGIBLE, FILL_ORDER: FILL_ORDER,
+      ROSTER_SLOTS: ROSTER_SLOTS, BUDGET: BUDGET, ROUNDS: ROUNDS,
+      computeCeiling: computeCeiling, letterGrade: letterGrade, capGrade: capGrade,
+      getGame: function () { return game; }, newGame: function () { return (game = newGame()); },
+      startRound: startRound, draftPick: draftPick, skipRound: skipRound,
+      eligibleLabelsFor: eligibleLabelsFor, openLabels: openLabels, renderBoard: renderBoard,
+      setTestData: function (data, managers, seasons) { DATA = data; MANAGERS = managers; SEASON_ITEMS = seasons; }
+    };
   }
 
   boot();
