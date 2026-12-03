@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:26:56+00:00",
+  "generated": "2026-12-03T13:04:41+00:00",
   "season": 2026,
   "week": 7,
   "status": "in_season",
@@ -99,7 +99,7 @@
         "Cason Wallace"
       ],
       "gaps": [],
-      "roster_score": 67.7,
+      "roster_score": 67.9,
       "history_score": 44.1,
       "results_score": 78.6,
       "weights": {
@@ -107,7 +107,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 73.1,
+      "score": 73.2,
       "rank": 1,
       "movement": 0,
       "blurb": "10-2 with Wemby, Haliburton, and Bane humming, an 80% all-play clip that says this isn't luck, it's a buzzsaw roster finally clicking.",
@@ -201,7 +201,7 @@
         "Kristaps Porziņģis"
       ],
       "gaps": [],
-      "roster_score": 64.4,
+      "roster_score": 64.6,
       "history_score": 95.0,
       "results_score": 74.0,
       "weights": {
@@ -305,7 +305,7 @@
       "gaps": [
         "forward"
       ],
-      "roster_score": 54.8,
+      "roster_score": 54.9,
       "history_score": 86.5,
       "results_score": 60.2,
       "weights": {
@@ -313,7 +313,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 60.5,
+      "score": 60.6,
       "rank": 3,
       "movement": 0,
       "blurb": "7-5 with Zubac anchoring and Mitchell/Booker scoring, but one lonely finals runner-up banner and a \"forward\" hole that's haunting the lineup.",
@@ -407,7 +407,7 @@
         "Bobby Portis Jr."
       ],
       "gaps": [],
-      "roster_score": 76.4,
+      "roster_score": 76.7,
       "history_score": 58.7,
       "results_score": 52.9,
       "weights": {
@@ -415,7 +415,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 59.9,
+      "score": 60.0,
       "rank": 4,
       "movement": 0,
       "blurb": "One title in the trophy case, but 6-6 with Curry and Harden looking more like name recognition than production right now.",
@@ -506,10 +506,10 @@
         "Mark Williams",
         "Saddiq Bey",
         "Toumani Camara",
-        "Gui Santos"
+        "Damian Lillard"
       ],
       "gaps": [],
-      "roster_score": 77.4,
+      "roster_score": 76.3,
       "history_score": 98.0,
       "results_score": 44.4,
       "weights": {
@@ -517,7 +517,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 57.4,
+      "score": 57.1,
       "rank": 5,
       "movement": 0,
       "blurb": "85-35 all-time says dynasty royalty, but 5-7 with Luka and Cunningham says this year's roster hasn't caught up to the résumé.",
@@ -611,7 +611,7 @@
         "Devin Vassell"
       ],
       "gaps": [],
-      "roster_score": 71.7,
+      "roster_score": 71.9,
       "history_score": 40.3,
       "results_score": 50.1,
       "weights": {
@@ -713,7 +713,7 @@
         "Norman Powell"
       ],
       "gaps": [],
-      "roster_score": 39.1,
+      "roster_score": 39.0,
       "history_score": 35.3,
       "results_score": 59.0,
       "weights": {
@@ -721,7 +721,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 51.8,
+      "score": 51.7,
       "rank": 7,
       "movement": 0,
       "blurb": "7-5 and quietly building off Zion and White, proof a 41-79 career mark doesn't have to define this group forever.",
@@ -815,7 +815,7 @@
         "Daniss Jenkins"
       ],
       "gaps": [],
-      "roster_score": 68.8,
+      "roster_score": 69.0,
       "history_score": 29.1,
       "results_score": 40.6,
       "weights": {
@@ -919,7 +919,7 @@
       "gaps": [
         "flex"
       ],
-      "roster_score": 60.2,
+      "roster_score": 60.3,
       "history_score": 98.0,
       "results_score": 28.5,
       "weights": {
@@ -927,7 +927,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 42.2,
+      "score": 42.3,
       "rank": 9,
       "movement": 0,
       "blurb": "A title banner means nothing when you're 3-9 with a \"flex\" hole and a 28% all-play rate that's basically a cry for help.",
@@ -1023,7 +1023,7 @@
       "gaps": [
         "flex"
       ],
-      "roster_score": 29.5,
+      "roster_score": 29.3,
       "history_score": 10.0,
       "results_score": 29.3,
       "weights": {
@@ -1031,7 +1031,7 @@
         "history": 0.07,
         "results": 0.65
       },
-      "score": 28.0,
+      "score": 27.9,
       "rank": 10,
       "movement": 0,
       "blurb": "2-10, a flex hole, and a 19-101 career record — Schu isn't rebuilding, he's just losing with better jersey numbers.",
