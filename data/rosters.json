@@ -262,7 +262,7 @@
           "team": "MIL",
           "age": 20,
           "number": 25,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4759"
         },
         {
@@ -305,8 +305,9 @@
         },
         {
           "name": "Allen Graves",
-          "pos": "PF",
+          "pos": "C",
           "positions": [
+            "C",
             "PF",
             "SF"
           ],
@@ -338,7 +339,7 @@
         "2156",
         "1380",
         "2308",
-        "2772",
+        "4876",
         "2422",
         "2040"
       ]
@@ -371,7 +372,7 @@
           "team": "PHI",
           "age": 32,
           "number": 21,
-          "injury": "DTD",
+          "injury": null,
           "id": "1511"
         },
         {
@@ -593,7 +594,7 @@
           "team": "SAS",
           "age": 22,
           "number": 5,
-          "injury": "DTD",
+          "injury": null,
           "id": "2722"
         },
         {
@@ -681,11 +682,11 @@
         "2580",
         "2722",
         "2054",
-        "2055",
+        "2454",
         "2726",
         "4748",
         "1511",
-        "2302"
+        "1660"
       ]
     },
     {
@@ -885,14 +886,15 @@
           ],
           "team": "NOP",
           "age": 24,
-          "number": null,
+          "number": 4,
           "injury": "DTD",
           "id": "2309"
         },
         {
           "name": "Ausar Thompson",
-          "pos": "SF",
+          "pos": "PF",
           "positions": [
+            "PF",
             "SF",
             "SG"
           ],
@@ -960,7 +962,7 @@
             "SG"
           ],
           "team": "DAL",
-          "age": 20,
+          "age": 21,
           "number": 55,
           "injury": "Out",
           "id": "4886"
@@ -1033,7 +1035,7 @@
           "team": "PHI",
           "age": 41,
           "number": 23,
-          "injury": "DTD",
+          "injury": null,
           "id": "1362"
         },
         {
@@ -1060,7 +1062,7 @@
           "team": "PHI",
           "age": 30,
           "number": 7,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1711"
         },
         {
@@ -1175,7 +1177,7 @@
           "team": "CHI",
           "age": 23,
           "number": 11,
-          "injury": "GTD",
+          "injury": null,
           "id": "2621"
         },
         {
@@ -1189,19 +1191,6 @@
           "number": 44,
           "injury": null,
           "id": "2734"
-        },
-        {
-          "name": "Pelle Larsson",
-          "pos": "SF",
-          "positions": [
-            "SF",
-            "SG"
-          ],
-          "team": "MIA",
-          "age": 25,
-          "number": 9,
-          "injury": null,
-          "id": "2768"
         },
         {
           "name": "Jeremiah Fears",
@@ -1261,7 +1250,8 @@
           "pos": "PF",
           "positions": [
             "PF",
-            "SF"
+            "SF",
+            "SG"
           ],
           "team": "WAS",
           "age": 19,
@@ -1343,15 +1333,16 @@
         },
         {
           "name": "Kawhi Leonard",
-          "pos": "SF",
+          "pos": "PF",
           "positions": [
+            "PF",
             "SF",
             "SG"
           ],
           "team": "TOR",
           "age": 35,
           "number": 2,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1308"
         },
         {
@@ -1428,18 +1419,6 @@
           "number": 3,
           "injury": null,
           "id": "1945"
-        },
-        {
-          "name": "Mo Bamba",
-          "pos": "C",
-          "positions": [
-            "C"
-          ],
-          "team": "UTA",
-          "age": 28,
-          "number": 44,
-          "injury": null,
-          "id": "1994"
         },
         {
           "name": "RJ Barrett",
@@ -1659,7 +1638,7 @@
         "2447",
         "1081",
         "2714",
-        "1994",
+        "2159",
         "2313",
         "2461",
         "1845"
@@ -1834,7 +1813,7 @@
           "team": "IND",
           "age": 26,
           "number": 0,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2161"
         },
         {
@@ -2010,13 +1989,13 @@
         "2007",
         "2086",
         "4882",
-        "2143",
+        "2181",
         "2304",
         "1809",
         "2577",
         "1718",
-        "4793",
-        "1801"
+        "1787",
+        "2301"
       ]
     },
     {
@@ -2373,8 +2352,8 @@
         "1433",
         "2128",
         "4758",
-        "2456",
-        "2712"
+        "2581",
+        "2299"
       ]
     },
     {
@@ -2417,7 +2396,7 @@
           "team": "POR",
           "age": 36,
           "number": 0,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1444"
         },
         {
@@ -2699,7 +2678,7 @@
           "team": "POR",
           "age": 21,
           "number": 16,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4763"
         },
         {
@@ -2722,11 +2701,11 @@
         "1054",
         "4754",
         "1975",
-        "1792",
+        "2613",
         "1913",
         "1997",
-        "1350",
-        "2152",
+        "1792",
+        "1983",
         "2285"
       ]
     },
@@ -2756,7 +2735,7 @@
           "team": "CLE",
           "age": 37,
           "number": 1,
-          "injury": "GTD",
+          "injury": null,
           "id": "1240"
         },
         {
@@ -2983,7 +2962,8 @@
           "name": "Moussa Diabat\u00e9",
           "pos": "C",
           "positions": [
-            "C"
+            "C",
+            "PF"
           ],
           "team": "CHA",
           "age": 24,
@@ -3137,8 +3117,8 @@
           ],
           "team": "PHX",
           "age": 30,
-          "number": null,
-          "injury": "Out",
+          "number": 4,
+          "injury": "DTD",
           "id": "1713"
         },
         {
@@ -3260,7 +3240,8 @@
           "name": "Ryan Rollins",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "MIL",
           "age": 24,
