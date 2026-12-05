@@ -4,51 +4,51 @@
     {
       "a": {
         "name": "Peter",
-        "pts": 371.0
+        "pts": 385.5
       },
       "b": {
         "name": "Schu",
-        "pts": 380.5
+        "pts": 422.0
       }
     },
     {
       "a": {
         "name": "CJ",
-        "pts": 340.5
+        "pts": 428.0
       },
       "b": {
         "name": "Christian/Mitch",
-        "pts": 419.5
+        "pts": 380.0
       }
     },
     {
       "a": {
         "name": "Schommer",
-        "pts": 408.0
+        "pts": 440.5
       },
       "b": {
         "name": "Nolan",
-        "pts": 493.0
+        "pts": 461.5
       }
     },
     {
       "a": {
         "name": "Noah",
-        "pts": 387.5
+        "pts": 401.0
       },
       "b": {
         "name": "Austin",
-        "pts": 415.5
+        "pts": 405.0
       }
     },
     {
       "a": {
         "name": "Logan",
-        "pts": 456.0
+        "pts": 465.0
       },
       "b": {
         "name": "Kaleb",
-        "pts": 405.5
+        "pts": 469.5
       }
     }
   ]
