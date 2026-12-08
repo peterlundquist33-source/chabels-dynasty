@@ -1510,7 +1510,7 @@
           "team": "LAL",
           "age": 28,
           "number": 15,
-          "injury": null,
+          "injury": "DTD",
           "id": "2316"
         },
         {
@@ -2463,7 +2463,7 @@
           "team": "LAL",
           "age": 27,
           "number": 77,
-          "injury": null,
+          "injury": "DTD",
           "id": "1970"
         },
         {
