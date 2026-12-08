@@ -2,6 +2,39 @@
   "trades": [
     {
       "season": 2026,
+      "week": 7,
+      "created": 1796591789116,
+      "parties": [
+        "Kaleb",
+        "Schu"
+      ],
+      "receives": {
+        "Schu": {
+          "players": [
+            "1054",
+            "1444",
+            "1913",
+            "1975",
+            "2259"
+          ],
+          "picks": [
+            "2027 R1 (via Kaleb)",
+            "2029 R1 (via Kaleb)"
+          ]
+        },
+        "Kaleb": {
+          "players": [
+            "1711",
+            "2438"
+          ],
+          "picks": [
+            "2027 R2 (via Schu)"
+          ]
+        }
+      }
+    },
+    {
+      "season": 2026,
       "week": 3,
       "created": 1793647417595,
       "parties": [
