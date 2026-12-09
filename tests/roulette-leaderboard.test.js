@@ -100,8 +100,28 @@ async function main() {
   assert.equal(typeof submitted.score, "number");
   assert.equal(submitted.grade, "S");
   assert.deepEqual(submitted.ts, { __serverTimestamp: true });
+  assert.ok(Array.isArray(submitted.lineup), "submission includes the drafted lineup");
+  assert.equal(submitted.lineup.length, 10, "one entry per roster slot");
+  assert.equal(submitted.lineup[0], "PG: Player 0");
   assert.equal(button.disabled, true, "one completed game can only be submitted once in the UI");
   assert.equal(input.disabled, true);
+
+  // A leaderboard row that has a saved lineup expands on click; an older row
+  // saved before this field existed (the `rows` fixture above) stays plain.
+  api.renderLeaderboard([
+    { name: "Logan", score: 123.45, grade: "A" },
+    { name: "Peter", score: 120, grade: "B", lineup: submitted.lineup }
+  ]);
+  const lbRows = window.document.querySelectorAll("#dr-leaderboard tbody tr");
+  assert.equal(lbRows.length, 3, "2 score rows + 1 hidden lineup detail row for Peter");
+  const peterRow = window.document.querySelector('[data-lb-idx="1"]');
+  assert.ok(peterRow, "the row with a saved lineup is clickable");
+  assert.equal(window.document.querySelector('[data-lb-idx="0"]'), null, "the row without a lineup is not clickable");
+  const detail = window.document.getElementById("dr-lb-lineup-1");
+  assert.equal(detail.style.display, "none", "lineup starts collapsed");
+  peterRow.dispatchEvent(new window.Event("click", { bubbles: true }));
+  assert.equal(detail.style.display, "", "clicking the row reveals the lineup");
+  assert.equal(detail.querySelectorAll("li").length, 10);
 
   api.resetGame();
   assert.equal(window.document.getElementById("dr-lb-submit"), null, "starting over removes the stale completed-game form");

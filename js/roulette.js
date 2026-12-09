@@ -588,8 +588,10 @@
   // the wolves-ticket-draft repo, the canonical combined ruleset for all 5
   // sites sharing this project). name is free text the player typed, score is
   // the same "total weekly value" number used for grading, grade is the
-  // letter shown alongside it. A failed write only breaks this box — it never
-  // touches the game itself.
+  // letter shown alongside it. lineup is the ten "SLOT: Player" strings from
+  // that run, shown when a row is clicked — older rows saved before this
+  // field existed just render without the expand option. A failed write only
+  // breaks this box — it never touches the game itself.
   var lbDb = null;
 
   function leaderboardInit() {
@@ -623,17 +625,38 @@
     var trs = rows.map(function (r, i) {
       var grade = esc(String(r.grade || ""));
       var score = typeof r.score === "number" ? r.score.toFixed(1) : "";
-      return '<tr><td class="lu-slot">' + (i + 1) + '</td>' +
-        '<td class="lu-name">' + esc(String(r.name || "")) + '</td>' +
+      var hasLineup = Array.isArray(r.lineup) && r.lineup.length > 0;
+      var mainRow = '<tr class="' + (hasLineup ? "dr-lb-row-clickable" : "") + '"' +
+        (hasLineup ? ' data-lb-idx="' + i + '"' : '') + '>' +
+        '<td class="lu-slot">' + (i + 1) + '</td>' +
+        '<td class="lu-name">' + esc(String(r.name || "")) +
+        (hasLineup ? ' <span class="dr-lb-expand-hint">(view team)</span>' : "") + '</td>' +
         '<td class="dr-lb-grade dr-grade-' + grade + '">' + grade + '</td>' +
         '<td class="lu-mu">' + score + '</td></tr>';
+      var lineupRow = hasLineup
+        ? '<tr class="dr-lb-lineup-row" id="dr-lb-lineup-' + i + '" style="display:none;"><td colspan="4">' +
+          '<ul class="dr-lb-lineup-list">' +
+          r.lineup.map(function (s) { return '<li>' + esc(String(s)) + '</li>'; }).join("") +
+          '</ul></td></tr>'
+        : "";
+      return mainRow + lineupRow;
     }).join("");
     el.innerHTML = '<table class="pw-lineup"><thead><tr><th>#</th><th>Name</th><th>Grade</th><th title="Total weekly value">Score</th></tr></thead><tbody>' + trs + '</tbody></table>';
+
+    rows.forEach(function (r, i) {
+      if (!Array.isArray(r.lineup) || !r.lineup.length) return;
+      var row = el.querySelector('[data-lb-idx="' + i + '"]');
+      var detail = document.getElementById("dr-lb-lineup-" + i);
+      if (!row || !detail) return;
+      row.addEventListener("click", function () {
+        detail.style.display = detail.style.display === "none" ? "" : "none";
+      });
+    });
   }
 
   // Called from the grade screen with the exact score/grade just computed.
   // Wires up the name input + submit button already in the DOM from renderGrade().
-  function wireLeaderboardSubmit(score, grade) {
+  function wireLeaderboardSubmit(score, grade, lineup) {
     var btn = document.getElementById("dr-lb-submit");
     var input = document.getElementById("dr-lb-name");
     var msg = document.getElementById("dr-lb-msg");
@@ -659,6 +682,7 @@
         name: name,
         score: score,
         grade: grade,
+        lineup: lineup || [],
         ts: firebase.firestore.FieldValue.serverTimestamp()
       }).then(function () {
         msg.textContent = "Submitted — check the Top 5 above.";
@@ -745,8 +769,12 @@
         '<p class="dr-lb-msg" id="dr-lb-msg"></p>' +
       '</div>';
 
+    var lineupSummary = game.lineup.map(function (e) {
+      return e.slot + ": " + (e.player ? e.player.name : "—");
+    });
+
     document.getElementById("dr-again").onclick = resetGame;
-    wireLeaderboardSubmit(actualTotal, grade);
+    wireLeaderboardSubmit(actualTotal, grade, lineupSummary);
     el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 

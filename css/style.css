@@ -898,6 +898,12 @@ body, table, input, select, [class*="score"], [class*="rank"], [class*="stat"], 
 .dr-lb-grade.dr-grade-S, .dr-lb-grade.dr-grade-A { color: var(--pos); }
 .dr-lb-grade.dr-grade-B, .dr-lb-grade.dr-grade-C { color: var(--accent); }
 .dr-lb-grade.dr-grade-D, .dr-lb-grade.dr-grade-F { color: var(--neg); }
+.dr-lb-row-clickable { cursor: pointer; }
+.dr-lb-row-clickable:hover { background: var(--row-hover, rgba(255,255,255,0.04)); }
+.dr-lb-expand-hint { color: var(--text-3); font-size: 0.74rem; font-style: italic; }
+.dr-lb-lineup-row td { padding: 0.5rem 0.8rem 0.9rem; }
+.dr-lb-lineup-list { margin: 0; padding-left: 1.1rem; columns: 2; column-gap: 1.5rem; font-size: 0.84rem; color: var(--text-2); }
+.dr-lb-lineup-list li { break-inside: avoid; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
