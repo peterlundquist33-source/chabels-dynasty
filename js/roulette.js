@@ -582,7 +582,7 @@
   }
 
   /* ------------------------------------------------------------ leaderboard */
-  // Shared top-5, same no-accounts Firestore pattern as the pick'em and Beat
+  // Shared top-10, same no-accounts Firestore pattern as the pick'em and Beat
   // the Board (rizzlers-pickems project). Every finished game writes one doc
   // to roulette-leaderboard (auto-id, create-only — see firestore.rules in
   // the wolves-ticket-draft repo, the canonical combined ruleset for all 5
@@ -607,7 +607,7 @@
       return;
     }
     var LB = window.ROULETTE_LEADERBOARD || { collection: "roulette-leaderboard" };
-    lbDb.collection(LB.collection).orderBy("score", "desc").limit(5)
+    lbDb.collection(LB.collection).orderBy("score", "desc").limit(10)
       .onSnapshot(function (snap) {
         renderLeaderboard(snap.docs.map(function (d) { return d.data(); }));
       }, function () {
@@ -685,7 +685,7 @@
         lineup: lineup || [],
         ts: firebase.firestore.FieldValue.serverTimestamp()
       }).then(function () {
-        msg.textContent = "Submitted — check the Top 5 above.";
+        msg.textContent = "Submitted — check the Top 10 above.";
         msg.className = "dr-lb-msg good";
         input.disabled = true;
       }).catch(function (e) {
@@ -761,7 +761,7 @@
         '<button class="dr-btn dr-btn-primary" id="dr-again">Play Again</button>' +
       '</div>' +
       '<div class="dr-lb-submit">' +
-        '<span class="dr-lb-submit-label">Post this run to the Top 5</span>' +
+        '<span class="dr-lb-submit-label">Post this run to the Top 10</span>' +
         '<div class="dr-lb-form">' +
           '<input class="dr-lb-input" id="dr-lb-name" type="text" maxlength="24" autocomplete="nickname" placeholder="Your name">' +
           '<button class="dr-btn dr-btn-primary" id="dr-lb-submit">Submit Score</button>' +

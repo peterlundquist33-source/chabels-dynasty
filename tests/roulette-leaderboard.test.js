@@ -64,7 +64,7 @@ async function main() {
   assert.deepEqual(calls.slice(0, 3), [
     ["collection", "roulette-leaderboard"],
     ["orderBy", "score", "desc"],
-    ["limit", 5]
+    ["limit", 10]
   ]);
   const leaderboard = window.document.getElementById("dr-leaderboard");
   assert.match(leaderboard.textContent, /<b>Logan<\/b>.*A.*123\.5/);
