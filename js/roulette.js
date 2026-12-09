@@ -770,7 +770,7 @@
       '</div>';
 
     var lineupSummary = game.lineup.map(function (e) {
-      return e.slot + ": " + (e.player ? e.player.name : "—");
+      return e.slot + ": " + (e.player ? e.player.name + " (" + e.player.value.toFixed(1) + ")" : "—");
     });
 
     document.getElementById("dr-again").onclick = resetGame;

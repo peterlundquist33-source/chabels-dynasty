@@ -102,7 +102,7 @@ async function main() {
   assert.deepEqual(submitted.ts, { __serverTimestamp: true });
   assert.ok(Array.isArray(submitted.lineup), "submission includes the drafted lineup");
   assert.equal(submitted.lineup.length, 10, "one entry per roster slot");
-  assert.equal(submitted.lineup[0], "PG: Player 0");
+  assert.equal(submitted.lineup[0], "PG: Player 0 (10.0)");
   assert.equal(button.disabled, true, "one completed game can only be submitted once in the UI");
   assert.equal(input.disabled, true);
 
