@@ -40,7 +40,7 @@
           "team": "DEN",
           "age": 29,
           "number": 27,
-          "injury": "DTD",
+          "injury": null,
           "id": "1747"
         },
         {
@@ -65,7 +65,7 @@
           "team": "WAS",
           "age": 28,
           "number": 8,
-          "injury": "DTD",
+          "injury": null,
           "id": "1974"
         },
         {
@@ -249,7 +249,7 @@
           "team": "DAL",
           "age": 23,
           "number": 1,
-          "injury": null,
+          "injury": "DTD",
           "id": "4757"
         },
         {
@@ -332,16 +332,16 @@
         }
       ],
       "starters": [
-        "4876",
-        "2449",
         "4881",
+        "2568",
+        "2040",
         "4743",
         "2036",
         "1380",
         "2308",
-        "2718",
-        "2568",
-        "2040"
+        "1747",
+        "2772",
+        "2156"
       ]
     },
     {
@@ -409,7 +409,7 @@
           "team": "CHI",
           "age": 33,
           "number": 24,
-          "injury": "DTD",
+          "injury": null,
           "id": "1637"
         },
         {
@@ -632,7 +632,7 @@
           "team": "MEM",
           "age": 23,
           "number": 23,
-          "injury": "GTD",
+          "injury": null,
           "id": "4748"
         },
         {
@@ -690,11 +690,11 @@
       ],
       "starters": [
         "2157",
-        "2564",
+        "2590",
         "1830",
         "2722",
         "2054",
-        "2055",
+        "2135",
         "2302",
         "4748",
         "1511",
@@ -773,8 +773,9 @@
         },
         {
           "name": "Josh Hart",
-          "pos": "SF",
+          "pos": "PF",
           "positions": [
+            "PF",
             "SF",
             "SG"
           ],
@@ -809,7 +810,7 @@
           "team": "DAL",
           "age": 28,
           "number": 25,
-          "injury": null,
+          "injury": "DTD",
           "id": "2029"
         },
         {
@@ -868,7 +869,8 @@
           "name": "Jalen Suggs",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "ORL",
           "age": 25,
@@ -1046,7 +1048,7 @@
           "team": "POR",
           "age": 36,
           "number": 5,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1265"
         },
         {
@@ -1073,7 +1075,7 @@
           "team": "POR",
           "age": 36,
           "number": 0,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1444"
         },
         {
@@ -1413,7 +1415,8 @@
           "name": "Wendell Carter Jr.",
           "pos": "C",
           "positions": [
-            "C"
+            "C",
+            "PF"
           ],
           "team": "ORL",
           "age": 27,
@@ -1593,8 +1596,9 @@
         },
         {
           "name": "Yaxel Lendeborg",
-          "pos": "PF",
+          "pos": "C",
           "positions": [
+            "C",
             "PF",
             "SF"
           ],
@@ -1638,7 +1642,7 @@
             "SF"
           ],
           "team": "MIL",
-          "age": 19,
+          "age": 20,
           "number": 15,
           "injury": null,
           "id": "4884"
@@ -2045,7 +2049,8 @@
           "name": "Isaiah Hartenstein",
           "pos": "C",
           "positions": [
-            "C"
+            "C",
+            "PF"
           ],
           "team": "OKC",
           "age": 28,
@@ -2057,7 +2062,8 @@
           "name": "Tyrese Maxey",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "PHI",
           "age": 26,
@@ -2075,7 +2081,7 @@
           "team": "DET",
           "age": 27,
           "number": 7,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2128"
         },
         {
@@ -2122,7 +2128,8 @@
           "pos": "PF",
           "positions": [
             "PF",
-            "SF"
+            "SF",
+            "SG"
           ],
           "team": "TOR",
           "age": 25,
@@ -2335,7 +2342,8 @@
           "pos": "PF",
           "positions": [
             "PF",
-            "SF"
+            "SF",
+            "SG"
           ],
           "team": "UTA",
           "age": 20,
@@ -2366,7 +2374,7 @@
         "4755",
         "4758",
         "1934",
-        "2299"
+        "2128"
       ]
     },
     {
@@ -2411,7 +2419,7 @@
           "team": "PHI",
           "age": 30,
           "number": 7,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1711"
         },
         {
@@ -2538,7 +2546,7 @@
           "team": "DET",
           "age": 25,
           "number": 2,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2267"
         },
         {
@@ -2563,7 +2571,7 @@
           "team": "DET",
           "age": 23,
           "number": 0,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2438"
         },
         {
@@ -2678,7 +2686,7 @@
           "team": "SAS",
           "age": 20,
           "number": 2,
-          "injury": null,
+          "injury": "DTD",
           "id": "4754"
         },
         {
@@ -2785,7 +2793,7 @@
           "team": "SAS",
           "age": 34,
           "number": 23,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1487"
         },
         {
@@ -2823,7 +2831,7 @@
             "SF"
           ],
           "team": "IND",
-          "age": 30,
+          "age": 31,
           "number": 10,
           "injury": null,
           "id": "1604"
@@ -2858,7 +2866,8 @@
           "name": "Shai Gilgeous-Alexander",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "OKC",
           "age": 28,
@@ -2940,7 +2949,7 @@
           "team": "MEM",
           "age": 29,
           "number": 2,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2090"
         },
         {
@@ -3066,12 +3075,12 @@
       "starters": [
         "1957",
         "2716",
-        "1967",
+        "1085",
         "2145",
         "1272",
         "1846",
         "4751",
-        "1998",
+        "1967",
         "2474",
         "1240"
       ]
@@ -3130,7 +3139,7 @@
           "team": "PHX",
           "age": 30,
           "number": 4,
-          "injury": "DTD",
+          "injury": null,
           "id": "1713"
         },
         {
