@@ -1,0 +1,5141 @@
+{
+  "season": 2026,
+  "week": 8,
+  "games_per_team": 14,
+  "scoring": {
+    "pts": 1.0,
+    "treb": 1.0,
+    "oreb": 0.5,
+    "ast": 2.0,
+    "stl": 4.0,
+    "blk": 4.0,
+    "tpm": 1.0,
+    "fgm": 2.0,
+    "fga": -1.0,
+    "ftm": 1.0,
+    "fta": -1.0,
+    "to": -2.0,
+    "dd": 5.0,
+    "td": 10.0
+  },
+  "thresholds": {
+    "MIN_GP": 10,
+    "MIN_ACT_FOR_OVER": 24.0,
+    "MIN_PROJ_FOR_UNDER": 22.0,
+    "EDGE": 6.0
+  },
+  "proj_source": "hashtagbasketball.com/fantasy-basketball-points-league-projections \u2014 2026-27 Rest of Season Projections, per-game, GP penalty OFF. 'total' = projected fantasy points/game in Chabels scoring (PTS 1 / TREB 1 / OREB +0.5 / AST 2 / STL 4 / BLK 4 / TO -2 / 3PM 1 / FGM 2 / FGA -1 / FTM 1 / FTA -1 / DD 5 / TD 10).",
+  "proj_as_of": "Hashtag Basketball 2026-27 points-league projections (updated 5 Sep 2026)",
+  "act_source": "Sleeper /stats/nba/regular/2026 season aggregate / gp",
+  "trade_counts": {
+    "all_seasons": 32,
+    "this_season": 6
+  },
+  "teams": [
+    {
+      "roster_id": 6,
+      "name": "Nolan",
+      "handle": "nmalo",
+      "wins": 11,
+      "losses": 3,
+      "pf": 3579.0,
+      "pa": 3458.0,
+      "record": "11-3",
+      "power_rank": 1,
+      "gaps": [],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Victor Wembanyama"
+        },
+        {
+          "slot": "PG",
+          "name": "Tyrese Haliburton"
+        },
+        {
+          "slot": "SG",
+          "name": "Desmond Bane"
+        },
+        {
+          "slot": "SF",
+          "name": "Franz Wagner"
+        },
+        {
+          "slot": "PF",
+          "name": "Jaren Jackson Jr."
+        },
+        {
+          "slot": "G",
+          "name": "Darius Garland"
+        },
+        {
+          "slot": "F",
+          "name": "Lauri Markkanen"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Deni Avdija"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Tyler Herro"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Jarrett Allen"
+        }
+      ],
+      "players": [
+        {
+          "id": "1718",
+          "name": "Jakob Poeltl",
+          "pos": "C",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": 35.45,
+          "proj_name": "Jakob Poeltl",
+          "proj_gp": 58.0,
+          "act_fp": 29.54,
+          "gp": 21.0,
+          "delta": -5.91
+        },
+        {
+          "id": "1752",
+          "name": "Lauri Markkanen",
+          "pos": "PF",
+          "team": "UTA",
+          "injury": "Out",
+          "proj_fp": 38.8,
+          "proj_name": "Lauri Markkanen",
+          "proj_gp": 65.0,
+          "act_fp": 31.97,
+          "gp": 9.0,
+          "delta": -6.83
+        },
+        {
+          "id": "1787",
+          "name": "Jarrett Allen",
+          "pos": "C",
+          "team": "CLE",
+          "injury": null,
+          "proj_fp": 36.15,
+          "proj_name": "Jarrett Allen",
+          "proj_gp": 70.0,
+          "act_fp": 34.63,
+          "gp": 21.0,
+          "delta": -1.52
+        },
+        {
+          "id": "1801",
+          "name": "Alex Caruso",
+          "pos": "PF",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 24.41,
+          "gp": 18.0,
+          "delta": null
+        },
+        {
+          "id": "1809",
+          "name": "John Collins",
+          "pos": "C",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 33.05,
+          "proj_name": "John Collins",
+          "proj_gp": 70.0,
+          "act_fp": 24.31,
+          "gp": 23.0,
+          "delta": -8.74
+        },
+        {
+          "id": "1924",
+          "name": "Jaren Jackson Jr.",
+          "pos": "C",
+          "team": "UTA",
+          "injury": "Out",
+          "proj_fp": 39.55,
+          "proj_name": "Jaren Jackson Jr.",
+          "proj_gp": 67.0,
+          "act_fp": 27.0,
+          "gp": 4.0,
+          "delta": -12.55
+        },
+        {
+          "id": "2007",
+          "name": "Darius Garland",
+          "pos": "PG",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": 39.8,
+          "proj_name": "Darius Garland",
+          "proj_gp": 68.0,
+          "act_fp": 32.66,
+          "gp": 23.0,
+          "delta": -7.14
+        },
+        {
+          "id": "2009",
+          "name": "Kevin Porter Jr.",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 29.45,
+          "proj_name": "Kevin Porter Jr.",
+          "proj_gp": 60.0,
+          "act_fp": 21.68,
+          "gp": 3.0,
+          "delta": -7.77
+        },
+        {
+          "id": "2012",
+          "name": "Jordan Poole",
+          "pos": "PG",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 21.8,
+          "gp": 19.0,
+          "delta": null
+        },
+        {
+          "id": "2020",
+          "name": "Rui Hachimura",
+          "pos": "PF",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": 24.0,
+          "proj_name": "Rui Hachimura",
+          "proj_gp": 70.0,
+          "act_fp": 27.1,
+          "gp": 20.0,
+          "delta": 3.1
+        },
+        {
+          "id": "2086",
+          "name": "Tyler Herro",
+          "pos": "PG",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": 38.3,
+          "proj_name": "Tyler Herro",
+          "proj_gp": 64.0,
+          "act_fp": 37.11,
+          "gp": 23.0,
+          "delta": -1.19
+        },
+        {
+          "id": "2143",
+          "name": "Desmond Bane",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 38.0,
+          "proj_name": "Desmond Bane",
+          "proj_gp": 76.0,
+          "act_fp": 32.37,
+          "gp": 21.0,
+          "delta": -5.63
+        },
+        {
+          "id": "2161",
+          "name": "Tyrese Haliburton",
+          "pos": "PG",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 47.85,
+          "proj_name": "Tyrese Haliburton",
+          "proj_gp": 60.0,
+          "act_fp": 47.14,
+          "gp": 7.0,
+          "delta": -0.71
+        },
+        {
+          "id": "2181",
+          "name": "Deni Avdija",
+          "pos": "PF",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 36.85,
+          "proj_name": "Deni Avdija",
+          "proj_gp": 68.0,
+          "act_fp": 43.38,
+          "gp": 22.0,
+          "delta": 6.53
+        },
+        {
+          "id": "2301",
+          "name": "Davion Mitchell",
+          "pos": "PG",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 27.15,
+          "proj_name": "Davion Mitchell",
+          "proj_gp": 73.0,
+          "act_fp": 41.12,
+          "gp": 23.0,
+          "delta": 13.97
+        },
+        {
+          "id": "2304",
+          "name": "Franz Wagner",
+          "pos": "PF",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 40.25,
+          "proj_name": "Franz Wagner",
+          "proj_gp": 64.0,
+          "act_fp": 47.65,
+          "gp": 22.0,
+          "delta": 7.4
+        },
+        {
+          "id": "2577",
+          "name": "Victor Wembanyama",
+          "pos": "C",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 61.3,
+          "proj_name": "Victor Wembanyama",
+          "proj_gp": 66.0,
+          "act_fp": 73.15,
+          "gp": 23.0,
+          "delta": 11.85
+        },
+        {
+          "id": "2583",
+          "name": "Jaime Jaquez Jr.",
+          "pos": "PF",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": 31.15,
+          "proj_name": "Jaime Jaquez Jr.",
+          "proj_gp": 72.0,
+          "act_fp": 26.38,
+          "gp": 23.0,
+          "delta": -4.77
+        },
+        {
+          "id": "2586",
+          "name": "Cason Wallace",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": "Out",
+          "proj_fp": 28.55,
+          "proj_name": "Cason Wallace",
+          "proj_gp": 78.0,
+          "act_fp": 18.82,
+          "gp": 3.0,
+          "delta": -9.73
+        },
+        {
+          "id": "2720",
+          "name": "Yves Missi",
+          "pos": "C",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 24.3,
+          "proj_name": "Yves Missi",
+          "proj_gp": 68.0,
+          "act_fp": 21.22,
+          "gp": 13.0,
+          "delta": -3.08
+        },
+        {
+          "id": "2733",
+          "name": "Alex Sarr",
+          "pos": "C",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 26.13,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "4793",
+          "name": "Maxime Raynaud",
+          "pos": "C",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 23.75,
+          "proj_name": "Maxime Raynaud",
+          "proj_gp": 72.0,
+          "act_fp": 15.15,
+          "gp": 3.0,
+          "delta": -8.6
+        },
+        {
+          "id": "4874",
+          "name": "Cameron Carr",
+          "pos": "PG",
+          "team": "LAL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 3.39,
+          "gp": 8.0,
+          "delta": null
+        },
+        {
+          "id": "4877",
+          "name": "Chris Cenac Jr.",
+          "pos": "C",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 5.7,
+          "gp": 10.0,
+          "delta": null
+        },
+        {
+          "id": "4882",
+          "name": "Darryn Peterson",
+          "pos": "PG",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": 26.55,
+          "proj_name": "Darryn Peterson",
+          "proj_gp": 68.0,
+          "act_fp": 31.22,
+          "gp": 22.0,
+          "delta": 4.67
+        },
+        {
+          "id": "4887",
+          "name": "Koa Peat",
+          "pos": "PF",
+          "team": "PHX",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 4.12,
+          "gp": 11.0,
+          "delta": null
+        }
+      ],
+      "comparable": 14,
+      "over": [
+        {
+          "id": "2301",
+          "name": "Davion Mitchell",
+          "pos": "PG",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 27.15,
+          "proj_name": "Davion Mitchell",
+          "proj_gp": 73.0,
+          "act_fp": 41.12,
+          "gp": 23.0,
+          "delta": 13.97
+        },
+        {
+          "id": "2577",
+          "name": "Victor Wembanyama",
+          "pos": "C",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 61.3,
+          "proj_name": "Victor Wembanyama",
+          "proj_gp": 66.0,
+          "act_fp": 73.15,
+          "gp": 23.0,
+          "delta": 11.85
+        },
+        {
+          "id": "2304",
+          "name": "Franz Wagner",
+          "pos": "PF",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 40.25,
+          "proj_name": "Franz Wagner",
+          "proj_gp": 64.0,
+          "act_fp": 47.65,
+          "gp": 22.0,
+          "delta": 7.4
+        },
+        {
+          "id": "2181",
+          "name": "Deni Avdija",
+          "pos": "PF",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 36.85,
+          "proj_name": "Deni Avdija",
+          "proj_gp": 68.0,
+          "act_fp": 43.38,
+          "gp": 22.0,
+          "delta": 6.53
+        }
+      ],
+      "under": [
+        {
+          "id": "1809",
+          "name": "John Collins",
+          "pos": "C",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 33.05,
+          "proj_name": "John Collins",
+          "proj_gp": 70.0,
+          "act_fp": 24.31,
+          "gp": 23.0,
+          "delta": -8.74
+        },
+        {
+          "id": "2007",
+          "name": "Darius Garland",
+          "pos": "PG",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": 39.8,
+          "proj_name": "Darius Garland",
+          "proj_gp": 68.0,
+          "act_fp": 32.66,
+          "gp": 23.0,
+          "delta": -7.14
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "2161",
+          "name": "Tyrese Haliburton",
+          "pos": "PG",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 47.85,
+          "proj_name": "Tyrese Haliburton",
+          "proj_gp": 60.0,
+          "act_fp": 47.14,
+          "gp": 7.0,
+          "delta": -0.71
+        },
+        {
+          "id": "1924",
+          "name": "Jaren Jackson Jr.",
+          "pos": "C",
+          "team": "UTA",
+          "injury": "Out",
+          "proj_fp": 39.55,
+          "proj_name": "Jaren Jackson Jr.",
+          "proj_gp": 67.0,
+          "act_fp": 27.0,
+          "gp": 4.0,
+          "delta": -12.55
+        },
+        {
+          "id": "1752",
+          "name": "Lauri Markkanen",
+          "pos": "PF",
+          "team": "UTA",
+          "injury": "Out",
+          "proj_fp": 38.8,
+          "proj_name": "Lauri Markkanen",
+          "proj_gp": 65.0,
+          "act_fp": 31.97,
+          "gp": 9.0,
+          "delta": -6.83
+        },
+        {
+          "id": "2009",
+          "name": "Kevin Porter Jr.",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 29.45,
+          "proj_name": "Kevin Porter Jr.",
+          "proj_gp": 60.0,
+          "act_fp": 21.68,
+          "gp": 3.0,
+          "delta": -7.77
+        }
+      ],
+      "net_qualifying": 9.5,
+      "n_qualifying": 14,
+      "net_starters": 10.3,
+      "n_starters_qualifying": 7
+    },
+    {
+      "roster_id": 1,
+      "name": "Peter",
+      "handle": "plund3342",
+      "wins": 10,
+      "losses": 4,
+      "pf": 3510.5,
+      "pa": 3253.0,
+      "record": "10-4",
+      "power_rank": 2,
+      "gaps": [],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Giannis Antetokounmpo"
+        },
+        {
+          "slot": "PG",
+          "name": "Jamal Murray"
+        },
+        {
+          "slot": "SG",
+          "name": "Dyson Daniels"
+        },
+        {
+          "slot": "SF",
+          "name": "Kon Knueppel"
+        },
+        {
+          "slot": "PF",
+          "name": "Alperen \u015eeng\u00fcn"
+        },
+        {
+          "slot": "G",
+          "name": "Brandon Miller"
+        },
+        {
+          "slot": "F",
+          "name": "Naz Reid"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Zach Edey"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Ja Morant"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Quentin Grimes"
+        }
+      ],
+      "players": [
+        {
+          "id": "1380",
+          "name": "Giannis Antetokounmpo",
+          "pos": "C",
+          "team": "MIA",
+          "injury": "DTD",
+          "proj_fp": 65.85,
+          "proj_name": "Giannis Antetokounmpo",
+          "proj_gp": 69.0,
+          "act_fp": 60.1,
+          "gp": 21.0,
+          "delta": -5.75
+        },
+        {
+          "id": "1590",
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "pos": "C",
+          "team": "GSW",
+          "injury": "Out",
+          "proj_fp": 35.4,
+          "proj_name": "Kristaps Porzingis",
+          "proj_gp": 51.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "1747",
+          "name": "Jamal Murray",
+          "pos": "PG",
+          "team": "DEN",
+          "injury": "DTD",
+          "proj_fp": 44.35,
+          "proj_name": "Jamal Murray",
+          "proj_gp": 73.0,
+          "act_fp": 47.93,
+          "gp": 21.0,
+          "delta": 3.58
+        },
+        {
+          "id": "1972",
+          "name": "De'Anthony Melton",
+          "pos": "PG",
+          "team": "GSW",
+          "injury": null,
+          "proj_fp": 24.9,
+          "proj_name": "De'Anthony Melton",
+          "proj_gp": 55.0,
+          "act_fp": 24.68,
+          "gp": 22.0,
+          "delta": -0.22
+        },
+        {
+          "id": "1974",
+          "name": "Deandre Ayton",
+          "pos": "C",
+          "team": "WAS",
+          "injury": "DTD",
+          "proj_fp": 24.9,
+          "proj_name": "Deandre Ayton",
+          "proj_gp": 68.0,
+          "act_fp": 10.55,
+          "gp": 22.0,
+          "delta": -14.35
+        },
+        {
+          "id": "2036",
+          "name": "Naz Reid",
+          "pos": "C",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 35.3,
+          "proj_name": "Naz Reid",
+          "proj_gp": 74.0,
+          "act_fp": 31.54,
+          "gp": 22.0,
+          "delta": -3.76
+        },
+        {
+          "id": "2040",
+          "name": "Ja Morant",
+          "pos": "PG",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 35.65,
+          "proj_name": "Ja Morant",
+          "proj_gp": 62.0,
+          "act_fp": 28.9,
+          "gp": 9.0,
+          "delta": -6.75
+        },
+        {
+          "id": "2156",
+          "name": "Jalen Smith",
+          "pos": "C",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 33.88,
+          "gp": 20.0,
+          "delta": null
+        },
+        {
+          "id": "2258",
+          "name": "Quentin Grimes",
+          "pos": "SF",
+          "team": "LAL",
+          "injury": null,
+          "proj_fp": 29.9,
+          "proj_name": "Quentin Grimes",
+          "proj_gp": 74.0,
+          "act_fp": 22.25,
+          "gp": 22.0,
+          "delta": -7.65
+        },
+        {
+          "id": "2308",
+          "name": "Alperen \u015eeng\u00fcn",
+          "pos": "C",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 49.4,
+          "proj_name": "Alperen Seng\u00fcn",
+          "proj_gp": 72.0,
+          "act_fp": 54.63,
+          "gp": 22.0,
+          "delta": 5.23
+        },
+        {
+          "id": "2422",
+          "name": "Collin Gillespie",
+          "pos": "PG",
+          "team": "PHX",
+          "injury": null,
+          "proj_fp": 28.65,
+          "proj_name": "Collin Gillespie",
+          "proj_gp": 75.0,
+          "act_fp": 24.4,
+          "gp": 23.0,
+          "delta": -4.25
+        },
+        {
+          "id": "2449",
+          "name": "Dyson Daniels",
+          "pos": "PG",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": 36.6,
+          "proj_name": "Dyson Daniels",
+          "proj_gp": 75.0,
+          "act_fp": 40.9,
+          "gp": 23.0,
+          "delta": 4.3
+        },
+        {
+          "id": "2568",
+          "name": "Brandon Miller",
+          "pos": "PF",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 35.7,
+          "proj_name": "Brandon Miller",
+          "proj_gp": 69.0,
+          "act_fp": 27.7,
+          "gp": 20.0,
+          "delta": -8.0
+        },
+        {
+          "id": "2718",
+          "name": "Zach Edey",
+          "pos": "C",
+          "team": "MEM",
+          "injury": null,
+          "proj_fp": 37.2,
+          "proj_name": "Zach Edey",
+          "proj_gp": 65.0,
+          "act_fp": 22.41,
+          "gp": 19.0,
+          "delta": -14.79
+        },
+        {
+          "id": "2719",
+          "name": "Reed Sheppard",
+          "pos": "PG",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 28.6,
+          "proj_name": "Reed Sheppard",
+          "proj_gp": 74.0,
+          "act_fp": 21.54,
+          "gp": 21.0,
+          "delta": -7.06
+        },
+        {
+          "id": "2772",
+          "name": "Ajay Mitchell",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": 31.05,
+          "proj_name": "Ajay Mitchell",
+          "proj_gp": 68.0,
+          "act_fp": 31.67,
+          "gp": 22.0,
+          "delta": 0.62
+        },
+        {
+          "id": "4740",
+          "name": "Kon Knueppel",
+          "pos": "SF",
+          "team": "CHA",
+          "injury": "Out",
+          "proj_fp": 34.1,
+          "proj_name": "Kon Knueppel",
+          "proj_gp": 74.0,
+          "act_fp": -2.0,
+          "gp": 1.0,
+          "delta": -36.1
+        },
+        {
+          "id": "4743",
+          "name": "Danny Wolf",
+          "pos": "C",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 23.54,
+          "gp": 18.0,
+          "delta": null
+        },
+        {
+          "id": "4757",
+          "name": "Walter Clayton Jr.",
+          "pos": "PG",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 15.51,
+          "gp": 22.0,
+          "delta": null
+        },
+        {
+          "id": "4759",
+          "name": "Kasparas Jaku\u010dionis",
+          "pos": "PG",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 16.96,
+          "gp": 19.0,
+          "delta": null
+        },
+        {
+          "id": "4761",
+          "name": "Khaman Maluach",
+          "pos": "C",
+          "team": "PHX",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 20.16,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "4869",
+          "name": "Hannes Steinbach",
+          "pos": "C",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 11.73,
+          "gp": 8.0,
+          "delta": null
+        },
+        {
+          "id": "4876",
+          "name": "Kingston Flemings",
+          "pos": "PG",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 17.82,
+          "gp": 17.0,
+          "delta": null
+        },
+        {
+          "id": "4880",
+          "name": "Allen Graves",
+          "pos": "C",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": 23.0,
+          "proj_name": "Allen Graves",
+          "proj_gp": 70.0,
+          "act_fp": 18.4,
+          "gp": 21.0,
+          "delta": -4.6
+        },
+        {
+          "id": "4881",
+          "name": "Keaton Wagler",
+          "pos": "PG",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 18.0,
+          "gp": 21.0,
+          "delta": null
+        }
+      ],
+      "comparable": 14,
+      "over": [],
+      "under": [
+        {
+          "id": "2718",
+          "name": "Zach Edey",
+          "pos": "C",
+          "team": "MEM",
+          "injury": null,
+          "proj_fp": 37.2,
+          "proj_name": "Zach Edey",
+          "proj_gp": 65.0,
+          "act_fp": 22.41,
+          "gp": 19.0,
+          "delta": -14.79
+        },
+        {
+          "id": "1974",
+          "name": "Deandre Ayton",
+          "pos": "C",
+          "team": "WAS",
+          "injury": "DTD",
+          "proj_fp": 24.9,
+          "proj_name": "Deandre Ayton",
+          "proj_gp": 68.0,
+          "act_fp": 10.55,
+          "gp": 22.0,
+          "delta": -14.35
+        },
+        {
+          "id": "2568",
+          "name": "Brandon Miller",
+          "pos": "PF",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 35.7,
+          "proj_name": "Brandon Miller",
+          "proj_gp": 69.0,
+          "act_fp": 27.7,
+          "gp": 20.0,
+          "delta": -8.0
+        },
+        {
+          "id": "2258",
+          "name": "Quentin Grimes",
+          "pos": "SF",
+          "team": "LAL",
+          "injury": null,
+          "proj_fp": 29.9,
+          "proj_name": "Quentin Grimes",
+          "proj_gp": 74.0,
+          "act_fp": 22.25,
+          "gp": 22.0,
+          "delta": -7.65
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "2040",
+          "name": "Ja Morant",
+          "pos": "PG",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 35.65,
+          "proj_name": "Ja Morant",
+          "proj_gp": 62.0,
+          "act_fp": 28.9,
+          "gp": 9.0,
+          "delta": -6.75
+        },
+        {
+          "id": "1590",
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "pos": "C",
+          "team": "GSW",
+          "injury": "Out",
+          "proj_fp": 35.4,
+          "proj_name": "Kristaps Porzingis",
+          "proj_gp": 51.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "4740",
+          "name": "Kon Knueppel",
+          "pos": "SF",
+          "team": "CHA",
+          "injury": "Out",
+          "proj_fp": 34.1,
+          "proj_name": "Kon Knueppel",
+          "proj_gp": 74.0,
+          "act_fp": -2.0,
+          "gp": 1.0,
+          "delta": -36.1
+        }
+      ],
+      "net_qualifying": -56.7,
+      "n_qualifying": 14,
+      "net_starters": -26.8,
+      "n_starters_qualifying": 8
+    },
+    {
+      "roster_id": 2,
+      "name": "CJ",
+      "handle": "cjwoda",
+      "wins": 9,
+      "losses": 5,
+      "pf": 3385.0,
+      "pa": 3098.5,
+      "record": "9-5",
+      "power_rank": 7,
+      "gaps": [],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Kel'el Ware"
+        },
+        {
+          "slot": "PG",
+          "name": "Derrick White"
+        },
+        {
+          "slot": "SG",
+          "name": "Nickeil Alexander-Walker"
+        },
+        {
+          "slot": "SF",
+          "name": "Zion Williamson"
+        },
+        {
+          "slot": "PF",
+          "name": "Jaden McDaniels"
+        },
+        {
+          "slot": "G",
+          "name": "Immanuel Quickley"
+        },
+        {
+          "slot": "F",
+          "name": "Stephon Castle"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Keyonte George"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Brandin Podziemski"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Neemias Queta"
+        }
+      ],
+      "players": [
+        {
+          "id": "1000",
+          "name": "Jimmy Butler III",
+          "pos": "PF",
+          "team": "GSW",
+          "injury": "Out",
+          "proj_fp": 36.5,
+          "proj_name": "Jimmy Butler III",
+          "proj_gp": 25.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "1511",
+          "name": "Joel Embiid",
+          "pos": "C",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": 39.05,
+          "proj_name": "Joel Embiid",
+          "proj_gp": 52.0,
+          "act_fp": 40.79,
+          "gp": 18.0,
+          "delta": 1.74
+        },
+        {
+          "id": "1595",
+          "name": "Myles Turner",
+          "pos": "C",
+          "team": "MIL",
+          "injury": "Out",
+          "proj_fp": 31.55,
+          "proj_name": "Myles Turner",
+          "proj_gp": 70.0,
+          "act_fp": 27.61,
+          "gp": 19.0,
+          "delta": -3.94
+        },
+        {
+          "id": "1602",
+          "name": "T.J. McConnell",
+          "pos": "PG",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 21.11,
+          "gp": 11.0,
+          "delta": null
+        },
+        {
+          "id": "1637",
+          "name": "Norman Powell",
+          "pos": "SF",
+          "team": "CHI",
+          "injury": "DTD",
+          "proj_fp": 31.4,
+          "proj_name": "Norman Powell",
+          "proj_gp": 65.0,
+          "act_fp": 28.83,
+          "gp": 14.0,
+          "delta": -2.57
+        },
+        {
+          "id": "1640",
+          "name": "Trey Lyles",
+          "pos": "C",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 17.04,
+          "gp": 25.0,
+          "delta": null
+        },
+        {
+          "id": "1830",
+          "name": "Derrick White",
+          "pos": "PG",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": 38.6,
+          "proj_name": "Derrick White",
+          "proj_gp": 75.0,
+          "act_fp": 30.43,
+          "gp": 23.0,
+          "delta": -8.17
+        },
+        {
+          "id": "2054",
+          "name": "Zion Williamson",
+          "pos": "PF",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 42.3,
+          "proj_name": "Zion Williamson",
+          "proj_gp": 60.0,
+          "act_fp": 43.9,
+          "gp": 22.0,
+          "delta": 1.6
+        },
+        {
+          "id": "2055",
+          "name": "Nickeil Alexander-Walker",
+          "pos": "PG",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": 34.9,
+          "proj_name": "Nickeil Alexander-Walker",
+          "proj_gp": 76.0,
+          "act_fp": 31.93,
+          "gp": 23.0,
+          "delta": -2.97
+        },
+        {
+          "id": "2135",
+          "name": "Jaden McDaniels",
+          "pos": "PF",
+          "team": "MIN",
+          "injury": "DTD",
+          "proj_fp": 33.75,
+          "proj_name": "Jaden McDaniels",
+          "proj_gp": 74.0,
+          "act_fp": 39.93,
+          "gp": 24.0,
+          "delta": 6.18
+        },
+        {
+          "id": "2157",
+          "name": "Immanuel Quickley",
+          "pos": "PG",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": 37.3,
+          "proj_name": "Immanuel Quickley",
+          "proj_gp": 70.0,
+          "act_fp": 38.0,
+          "gp": 20.0,
+          "delta": 0.7
+        },
+        {
+          "id": "2302",
+          "name": "Neemias Queta",
+          "pos": "C",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": 30.3,
+          "proj_name": "Neemias Queta",
+          "proj_gp": 75.0,
+          "act_fp": 25.95,
+          "gp": 23.0,
+          "delta": -4.35
+        },
+        {
+          "id": "2454",
+          "name": "Peyton Watson",
+          "pos": "PF",
+          "team": "CLE",
+          "injury": null,
+          "proj_fp": 27.85,
+          "proj_name": "Peyton Watson",
+          "proj_gp": 70.0,
+          "act_fp": 25.7,
+          "gp": 20.0,
+          "delta": -2.15
+        },
+        {
+          "id": "2457",
+          "name": "Christian Braun",
+          "pos": "SF",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 29.85,
+          "proj_name": "Christian Braun",
+          "proj_gp": 72.0,
+          "act_fp": 31.16,
+          "gp": 21.0,
+          "delta": 1.31
+        },
+        {
+          "id": "2476",
+          "name": "Shaedon Sharpe",
+          "pos": "PG",
+          "team": "POR",
+          "injury": "Out",
+          "proj_fp": 25.6,
+          "proj_name": "Shaedon Sharpe",
+          "proj_gp": 44.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "2564",
+          "name": "Brandin Podziemski",
+          "pos": "PG",
+          "team": "GSW",
+          "injury": null,
+          "proj_fp": 31.75,
+          "proj_name": "Brandin Podziemski",
+          "proj_gp": 78.0,
+          "act_fp": 32.73,
+          "gp": 21.0,
+          "delta": 0.98
+        },
+        {
+          "id": "2580",
+          "name": "Keyonte George",
+          "pos": "PG",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": 34.6,
+          "proj_name": "Keyonte George",
+          "proj_gp": 70.0,
+          "act_fp": 37.12,
+          "gp": 24.0,
+          "delta": 2.52
+        },
+        {
+          "id": "2590",
+          "name": "Anthony Black",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 29.0,
+          "proj_name": "Anthony Black",
+          "proj_gp": 68.0,
+          "act_fp": 32.24,
+          "gp": 18.0,
+          "delta": 3.24
+        },
+        {
+          "id": "2711",
+          "name": "Tristan da Silva",
+          "pos": "PF",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 25.53,
+          "gp": 20.0,
+          "delta": null
+        },
+        {
+          "id": "2722",
+          "name": "Stephon Castle",
+          "pos": "PG",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 34.7,
+          "proj_name": "Stephon Castle",
+          "proj_gp": 70.0,
+          "act_fp": 38.55,
+          "gp": 24.0,
+          "delta": 3.85
+        },
+        {
+          "id": "2726",
+          "name": "Kel'el Ware",
+          "pos": "C",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": 36.7,
+          "proj_name": "Kel'el Ware",
+          "proj_gp": 74.0,
+          "act_fp": 29.18,
+          "gp": 25.0,
+          "delta": -7.52
+        },
+        {
+          "id": "4748",
+          "name": "Cedric Coward",
+          "pos": "SF",
+          "team": "MEM",
+          "injury": "GTD",
+          "proj_fp": 30.95,
+          "proj_name": "Cedric Coward",
+          "proj_gp": 70.0,
+          "act_fp": 36.45,
+          "gp": 24.0,
+          "delta": 5.5
+        },
+        {
+          "id": "4749",
+          "name": "Asa Newell",
+          "pos": "C",
+          "team": "ATL",
+          "injury": "Out",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 8.4,
+          "gp": 5.0,
+          "delta": null
+        },
+        {
+          "id": "4888",
+          "name": "Aday Mara",
+          "pos": "C",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 28.81,
+          "gp": 17.0,
+          "delta": null
+        },
+        {
+          "id": "4915",
+          "name": "Ryan Conwell",
+          "pos": "PG",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 14.43,
+          "gp": 18.0,
+          "delta": null
+        },
+        {
+          "id": "4922",
+          "name": "Trevon Brazile",
+          "pos": "PF",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 14.9,
+          "gp": 20.0,
+          "delta": null
+        }
+      ],
+      "comparable": 17,
+      "over": [
+        {
+          "id": "2135",
+          "name": "Jaden McDaniels",
+          "pos": "PF",
+          "team": "MIN",
+          "injury": "DTD",
+          "proj_fp": 33.75,
+          "proj_name": "Jaden McDaniels",
+          "proj_gp": 74.0,
+          "act_fp": 39.93,
+          "gp": 24.0,
+          "delta": 6.18
+        }
+      ],
+      "under": [
+        {
+          "id": "1830",
+          "name": "Derrick White",
+          "pos": "PG",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": 38.6,
+          "proj_name": "Derrick White",
+          "proj_gp": 75.0,
+          "act_fp": 30.43,
+          "gp": 23.0,
+          "delta": -8.17
+        },
+        {
+          "id": "2726",
+          "name": "Kel'el Ware",
+          "pos": "C",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": 36.7,
+          "proj_name": "Kel'el Ware",
+          "proj_gp": 74.0,
+          "act_fp": 29.18,
+          "gp": 25.0,
+          "delta": -7.52
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "1000",
+          "name": "Jimmy Butler III",
+          "pos": "PF",
+          "team": "GSW",
+          "injury": "Out",
+          "proj_fp": 36.5,
+          "proj_name": "Jimmy Butler III",
+          "proj_gp": 25.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "2476",
+          "name": "Shaedon Sharpe",
+          "pos": "PG",
+          "team": "POR",
+          "injury": "Out",
+          "proj_fp": 25.6,
+          "proj_name": "Shaedon Sharpe",
+          "proj_gp": 44.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        }
+      ],
+      "net_qualifying": -4.0,
+      "n_qualifying": 17,
+      "net_starters": -7.2,
+      "n_starters_qualifying": 10
+    },
+    {
+      "roster_id": 3,
+      "name": "Schommer",
+      "handle": "Jschomm",
+      "wins": 7,
+      "losses": 7,
+      "pf": 3410.0,
+      "pa": 3551.0,
+      "record": "7-7",
+      "power_rank": 3,
+      "gaps": [],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Nikola Joki\u0107"
+        },
+        {
+          "slot": "PG",
+          "name": "Payton Pritchard"
+        },
+        {
+          "slot": "SG",
+          "name": "Brandon Ingram"
+        },
+        {
+          "slot": "SF",
+          "name": "Josh Hart"
+        },
+        {
+          "slot": "PF",
+          "name": "Karl-Anthony Towns"
+        },
+        {
+          "slot": "G",
+          "name": "Ausar Thompson"
+        },
+        {
+          "slot": "F",
+          "name": "Zach LaVine"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Donovan Clingan"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Day'Ron Sharpe"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Michael Porter Jr."
+        }
+      ],
+      "players": [
+        {
+          "id": "1526",
+          "name": "Zach LaVine",
+          "pos": "SF",
+          "team": "SAC",
+          "injury": "Out",
+          "proj_fp": 33.35,
+          "proj_name": "Zach LaVine",
+          "proj_gp": 68.0,
+          "act_fp": 32.27,
+          "gp": 16.0,
+          "delta": -1.08
+        },
+        {
+          "id": "1613",
+          "name": "Karl-Anthony Towns",
+          "pos": "C",
+          "team": "NYK",
+          "injury": null,
+          "proj_fp": 47.95,
+          "proj_name": "Karl-Anthony Towns",
+          "proj_gp": 73.0,
+          "act_fp": 53.3,
+          "gp": 22.0,
+          "delta": 5.35
+        },
+        {
+          "id": "1658",
+          "name": "Nikola Joki\u0107",
+          "pos": "C",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 77.85,
+          "proj_name": "Nikola Jokic",
+          "proj_gp": 72.0,
+          "act_fp": 64.2,
+          "gp": 22.0,
+          "delta": -13.65
+        },
+        {
+          "id": "1698",
+          "name": "Brandon Ingram",
+          "pos": "PF",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": 37.15,
+          "proj_name": "Brandon Ingram",
+          "proj_gp": 72.0,
+          "act_fp": 32.82,
+          "gp": 7.0,
+          "delta": -4.33
+        },
+        {
+          "id": "1736",
+          "name": "Derrick Jones Jr.",
+          "pos": "PF",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 25.04,
+          "gp": 22.0,
+          "delta": null
+        },
+        {
+          "id": "1803",
+          "name": "Josh Hart",
+          "pos": "SF",
+          "team": "NYK",
+          "injury": null,
+          "proj_fp": 37.15,
+          "proj_name": "Josh Hart",
+          "proj_gp": 68.0,
+          "act_fp": 28.47,
+          "gp": 19.0,
+          "delta": -8.68
+        },
+        {
+          "id": "1988",
+          "name": "Michael Porter Jr.",
+          "pos": "PF",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": 36.2,
+          "proj_name": "Michael Porter Jr.",
+          "proj_gp": 60.0,
+          "act_fp": 35.33,
+          "gp": 22.0,
+          "delta": -0.87
+        },
+        {
+          "id": "2029",
+          "name": "P.J. Washington",
+          "pos": "C",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 31.0,
+          "proj_name": "P.J. Washington",
+          "proj_gp": 68.0,
+          "act_fp": 27.77,
+          "gp": 21.0,
+          "delta": -3.23
+        },
+        {
+          "id": "2142",
+          "name": "Payton Pritchard",
+          "pos": "PG",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": 34.15,
+          "proj_name": "Payton Pritchard",
+          "proj_gp": 77.0,
+          "act_fp": 25.66,
+          "gp": 24.0,
+          "delta": -8.49
+        },
+        {
+          "id": "2146",
+          "name": "Devin Vassell",
+          "pos": "PF",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 29.1,
+          "proj_name": "Devin Vassell",
+          "proj_gp": 68.0,
+          "act_fp": 29.74,
+          "gp": 23.0,
+          "delta": 0.64
+        },
+        {
+          "id": "2275",
+          "name": "Day'Ron Sharpe",
+          "pos": "C",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": 35.05,
+          "proj_name": "Day'Ron Sharpe",
+          "proj_gp": 68.0,
+          "act_fp": 34.88,
+          "gp": 23.0,
+          "delta": -0.17
+        },
+        {
+          "id": "2281",
+          "name": "Santi Aldama",
+          "pos": "PF",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 29.65,
+          "proj_name": "Santi Aldama",
+          "proj_gp": 64.0,
+          "act_fp": 12.73,
+          "gp": 14.0,
+          "delta": -16.92
+        },
+        {
+          "id": "2305",
+          "name": "Jalen Suggs",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 33.55,
+          "proj_name": "Jalen Suggs",
+          "proj_gp": 60.0,
+          "act_fp": 23.2,
+          "gp": 14.0,
+          "delta": -10.35
+        },
+        {
+          "id": "2306",
+          "name": "Jonathan Kuminga",
+          "pos": "PF",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": 27.95,
+          "proj_name": "Jonathan Kuminga",
+          "proj_gp": 70.0,
+          "act_fp": 27.77,
+          "gp": 24.0,
+          "delta": -0.18
+        },
+        {
+          "id": "2309",
+          "name": "Jalen Green",
+          "pos": "SF",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 31.05,
+          "proj_name": "Jalen Green",
+          "proj_gp": 69.0,
+          "act_fp": 22.29,
+          "gp": 22.0,
+          "delta": -8.76
+        },
+        {
+          "id": "2566",
+          "name": "Ausar Thompson",
+          "pos": "PF",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 35.15,
+          "proj_name": "Ausar Thompson",
+          "proj_gp": 74.0,
+          "act_fp": 41.21,
+          "gp": 22.0,
+          "delta": 6.06
+        },
+        {
+          "id": "2728",
+          "name": "Donovan Clingan",
+          "pos": "C",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 37.05,
+          "proj_name": "Donovan Clingan",
+          "proj_gp": 74.0,
+          "act_fp": 40.54,
+          "gp": 24.0,
+          "delta": 3.49
+        },
+        {
+          "id": "2764",
+          "name": "Jamal Shead",
+          "pos": "PG",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 23.37,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "4779",
+          "name": "Rocco Zikarsky",
+          "pos": "C",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": -0.5,
+          "gp": 1.0,
+          "delta": null
+        },
+        {
+          "id": "4868",
+          "name": "Christian Anderson",
+          "pos": "PG",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 13.61,
+          "gp": 21.0,
+          "delta": null
+        },
+        {
+          "id": "4886",
+          "name": "Sergio De Larrea",
+          "pos": "PG",
+          "team": "DAL",
+          "injury": "Out",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 8.75,
+          "gp": 4.0,
+          "delta": null
+        },
+        {
+          "id": "4891",
+          "name": "Darius Acuff Jr.",
+          "pos": "PG",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 26.85,
+          "proj_name": "Darius Acuff Jr.",
+          "proj_gp": 72.0,
+          "act_fp": 38.88,
+          "gp": 21.0,
+          "delta": 12.03
+        },
+        {
+          "id": "4905",
+          "name": "Henri Veesaar",
+          "pos": "C",
+          "team": "ATL",
+          "injury": "IR",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        }
+      ],
+      "comparable": 16,
+      "over": [
+        {
+          "id": "4891",
+          "name": "Darius Acuff Jr.",
+          "pos": "PG",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 26.85,
+          "proj_name": "Darius Acuff Jr.",
+          "proj_gp": 72.0,
+          "act_fp": 38.88,
+          "gp": 21.0,
+          "delta": 12.03
+        },
+        {
+          "id": "2566",
+          "name": "Ausar Thompson",
+          "pos": "PF",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 35.15,
+          "proj_name": "Ausar Thompson",
+          "proj_gp": 74.0,
+          "act_fp": 41.21,
+          "gp": 22.0,
+          "delta": 6.06
+        }
+      ],
+      "under": [
+        {
+          "id": "2281",
+          "name": "Santi Aldama",
+          "pos": "PF",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 29.65,
+          "proj_name": "Santi Aldama",
+          "proj_gp": 64.0,
+          "act_fp": 12.73,
+          "gp": 14.0,
+          "delta": -16.92
+        },
+        {
+          "id": "1658",
+          "name": "Nikola Joki\u0107",
+          "pos": "C",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 77.85,
+          "proj_name": "Nikola Jokic",
+          "proj_gp": 72.0,
+          "act_fp": 64.2,
+          "gp": 22.0,
+          "delta": -13.65
+        },
+        {
+          "id": "2305",
+          "name": "Jalen Suggs",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 33.55,
+          "proj_name": "Jalen Suggs",
+          "proj_gp": 60.0,
+          "act_fp": 23.2,
+          "gp": 14.0,
+          "delta": -10.35
+        },
+        {
+          "id": "2309",
+          "name": "Jalen Green",
+          "pos": "SF",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 31.05,
+          "proj_name": "Jalen Green",
+          "proj_gp": 69.0,
+          "act_fp": 22.29,
+          "gp": 22.0,
+          "delta": -8.76
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "1698",
+          "name": "Brandon Ingram",
+          "pos": "PF",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": 37.15,
+          "proj_name": "Brandon Ingram",
+          "proj_gp": 72.0,
+          "act_fp": 32.82,
+          "gp": 7.0,
+          "delta": -4.33
+        }
+      ],
+      "net_qualifying": -44.8,
+      "n_qualifying": 16,
+      "net_starters": -18.0,
+      "n_starters_qualifying": 9
+    },
+    {
+      "roster_id": 5,
+      "name": "Noah",
+      "handle": "NAThesing",
+      "wins": 7,
+      "losses": 7,
+      "pf": 3371.0,
+      "pa": 3505.0,
+      "record": "7-7",
+      "power_rank": 6,
+      "gaps": [
+        "forward"
+      ],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Ivica Zubac"
+        },
+        {
+          "slot": "PG",
+          "name": "Donovan Mitchell"
+        },
+        {
+          "slot": "SG",
+          "name": "Josh Giddey"
+        },
+        {
+          "slot": "SF",
+          "name": "Kawhi Leonard"
+        },
+        {
+          "slot": "PF",
+          "name": "RJ Barrett"
+        },
+        {
+          "slot": "G",
+          "name": "Trae Young"
+        },
+        {
+          "slot": "F",
+          "name": "Cameron Johnson"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Austin Reaves"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Devin Booker"
+        },
+        {
+          "slot": "UTIL",
+          "name": "VJ Edgecombe"
+        }
+      ],
+      "players": [
+        {
+          "id": "1081",
+          "name": "Klay Thompson",
+          "pos": "PF",
+          "team": "MIA",
+          "injury": "DTD",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 25.07,
+          "gp": 22.0,
+          "delta": null
+        },
+        {
+          "id": "1308",
+          "name": "Kawhi Leonard",
+          "pos": "PF",
+          "team": "TOR",
+          "injury": "Out",
+          "proj_fp": 41.6,
+          "proj_name": "Kawhi Leonard",
+          "proj_gp": 60.0,
+          "act_fp": 38.75,
+          "gp": 2.0,
+          "delta": -2.85
+        },
+        {
+          "id": "1585",
+          "name": "Aaron Gordon",
+          "pos": "C",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 29.45,
+          "proj_name": "Aaron Gordon",
+          "proj_gp": 58.0,
+          "act_fp": 22.87,
+          "gp": 21.0,
+          "delta": -6.58
+        },
+        {
+          "id": "1648",
+          "name": "Devin Booker",
+          "pos": "PG",
+          "team": "PHX",
+          "injury": null,
+          "proj_fp": 40.45,
+          "proj_name": "Devin Booker",
+          "proj_gp": 68.0,
+          "act_fp": 38.16,
+          "gp": 23.0,
+          "delta": -2.29
+        },
+        {
+          "id": "1697",
+          "name": "Ivica Zubac",
+          "pos": "C",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 41.45,
+          "proj_name": "Ivica Zubac",
+          "proj_gp": 72.0,
+          "act_fp": 28.6,
+          "gp": 19.0,
+          "delta": -12.85
+        },
+        {
+          "id": "1845",
+          "name": "Donovan Mitchell",
+          "pos": "PG",
+          "team": "CLE",
+          "injury": null,
+          "proj_fp": 46.2,
+          "proj_name": "Donovan Mitchell",
+          "proj_gp": 72.0,
+          "act_fp": 43.81,
+          "gp": 23.0,
+          "delta": -2.39
+        },
+        {
+          "id": "1883",
+          "name": "Wendell Carter Jr.",
+          "pos": "C",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": 28.65,
+          "proj_name": "Wendell Carter Jr.",
+          "proj_gp": 70.0,
+          "act_fp": 31.91,
+          "gp": 22.0,
+          "delta": 3.26
+        },
+        {
+          "id": "1945",
+          "name": "Trae Young",
+          "pos": "PG",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 47.4,
+          "proj_name": "Trae Young",
+          "proj_gp": 70.0,
+          "act_fp": 40.13,
+          "gp": 24.0,
+          "delta": -7.27
+        },
+        {
+          "id": "2001",
+          "name": "RJ Barrett",
+          "pos": "PF",
+          "team": "TOR",
+          "injury": "DTD",
+          "proj_fp": 36.1,
+          "proj_name": "RJ Barrett",
+          "proj_gp": 58.0,
+          "act_fp": 35.04,
+          "gp": 15.0,
+          "delta": -1.06
+        },
+        {
+          "id": "2091",
+          "name": "Cameron Johnson",
+          "pos": "PF",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 29.85,
+          "proj_name": "Cameron Johnson",
+          "proj_gp": 60.0,
+          "act_fp": 23.37,
+          "gp": 19.0,
+          "delta": -6.48
+        },
+        {
+          "id": "2159",
+          "name": "Isaiah Stewart",
+          "pos": "C",
+          "team": "MEM",
+          "injury": null,
+          "proj_fp": 24.55,
+          "proj_name": "Isaiah Stewart",
+          "proj_gp": 64.0,
+          "act_fp": 20.28,
+          "gp": 19.0,
+          "delta": -4.27
+        },
+        {
+          "id": "2255",
+          "name": "Ayo Dosunmu",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": 26.8,
+          "proj_name": "Ayo Dosunmu",
+          "proj_gp": 73.0,
+          "act_fp": 34.22,
+          "gp": 25.0,
+          "delta": 7.42
+        },
+        {
+          "id": "2313",
+          "name": "Josh Giddey",
+          "pos": "PG",
+          "team": "CHI",
+          "injury": "DTD",
+          "proj_fp": 45.8,
+          "proj_name": "Josh Giddey",
+          "proj_gp": 70.0,
+          "act_fp": 34.86,
+          "gp": 21.0,
+          "delta": -10.94
+        },
+        {
+          "id": "2316",
+          "name": "Austin Reaves",
+          "pos": "PG",
+          "team": "LAL",
+          "injury": "DTD",
+          "proj_fp": 40.0,
+          "proj_name": "Austin Reaves",
+          "proj_gp": 70.0,
+          "act_fp": 38.2,
+          "gp": 18.0,
+          "delta": -1.8
+        },
+        {
+          "id": "2447",
+          "name": "Tari Eason",
+          "pos": "SF",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 26.85,
+          "proj_name": "Tari Eason",
+          "proj_gp": 60.0,
+          "act_fp": 25.62,
+          "gp": 24.0,
+          "delta": -1.23
+        },
+        {
+          "id": "2461",
+          "name": "Andrew Nembhard",
+          "pos": "PG",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 30.55,
+          "proj_name": "Andrew Nembhard",
+          "proj_gp": 64.0,
+          "act_fp": 29.73,
+          "gp": 20.0,
+          "delta": -0.82
+        },
+        {
+          "id": "2620",
+          "name": "Scoot Henderson",
+          "pos": "PG",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 24.75,
+          "proj_name": "Scoot Henderson",
+          "proj_gp": 60.0,
+          "act_fp": 16.55,
+          "gp": 24.0,
+          "delta": -8.2
+        },
+        {
+          "id": "2714",
+          "name": "Kyshawn George",
+          "pos": "SF",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 27.8,
+          "proj_name": "Kyshawn George",
+          "proj_gp": 68.0,
+          "act_fp": 36.45,
+          "gp": 24.0,
+          "delta": 8.65
+        },
+        {
+          "id": "2753",
+          "name": "Jaylen Wells",
+          "pos": "SF",
+          "team": "MEM",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 20.86,
+          "gp": 25.0,
+          "delta": null
+        },
+        {
+          "id": "4737",
+          "name": "VJ Edgecombe",
+          "pos": "PG",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": 34.1,
+          "proj_name": "VJ Edgecombe",
+          "proj_gp": 74.0,
+          "act_fp": 35.34,
+          "gp": 24.0,
+          "delta": 1.24
+        },
+        {
+          "id": "4864",
+          "name": "Yaxel Lendeborg",
+          "pos": "PF",
+          "team": "GSW",
+          "injury": null,
+          "proj_fp": 22.8,
+          "proj_name": "Yaxel Lendeborg",
+          "proj_gp": 72.0,
+          "act_fp": 36.52,
+          "gp": 21.0,
+          "delta": 13.72
+        },
+        {
+          "id": "4871",
+          "name": "Mikel Brown Jr.",
+          "pos": "PG",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 20.58,
+          "gp": 17.0,
+          "delta": null
+        },
+        {
+          "id": "4872",
+          "name": "Karim Lopez",
+          "pos": "PF",
+          "team": "MEM",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 3.46,
+          "gp": 7.0,
+          "delta": null
+        },
+        {
+          "id": "4884",
+          "name": "Nate Ament",
+          "pos": "PF",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 11.03,
+          "gp": 21.0,
+          "delta": null
+        }
+      ],
+      "comparable": 18,
+      "over": [
+        {
+          "id": "4864",
+          "name": "Yaxel Lendeborg",
+          "pos": "PF",
+          "team": "GSW",
+          "injury": null,
+          "proj_fp": 22.8,
+          "proj_name": "Yaxel Lendeborg",
+          "proj_gp": 72.0,
+          "act_fp": 36.52,
+          "gp": 21.0,
+          "delta": 13.72
+        },
+        {
+          "id": "2714",
+          "name": "Kyshawn George",
+          "pos": "SF",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 27.8,
+          "proj_name": "Kyshawn George",
+          "proj_gp": 68.0,
+          "act_fp": 36.45,
+          "gp": 24.0,
+          "delta": 8.65
+        },
+        {
+          "id": "2255",
+          "name": "Ayo Dosunmu",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": 26.8,
+          "proj_name": "Ayo Dosunmu",
+          "proj_gp": 73.0,
+          "act_fp": 34.22,
+          "gp": 25.0,
+          "delta": 7.42
+        }
+      ],
+      "under": [
+        {
+          "id": "1697",
+          "name": "Ivica Zubac",
+          "pos": "C",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 41.45,
+          "proj_name": "Ivica Zubac",
+          "proj_gp": 72.0,
+          "act_fp": 28.6,
+          "gp": 19.0,
+          "delta": -12.85
+        },
+        {
+          "id": "2313",
+          "name": "Josh Giddey",
+          "pos": "PG",
+          "team": "CHI",
+          "injury": "DTD",
+          "proj_fp": 45.8,
+          "proj_name": "Josh Giddey",
+          "proj_gp": 70.0,
+          "act_fp": 34.86,
+          "gp": 21.0,
+          "delta": -10.94
+        },
+        {
+          "id": "2620",
+          "name": "Scoot Henderson",
+          "pos": "PG",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 24.75,
+          "proj_name": "Scoot Henderson",
+          "proj_gp": 60.0,
+          "act_fp": 16.55,
+          "gp": 24.0,
+          "delta": -8.2
+        },
+        {
+          "id": "1945",
+          "name": "Trae Young",
+          "pos": "PG",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 47.4,
+          "proj_name": "Trae Young",
+          "proj_gp": 70.0,
+          "act_fp": 40.13,
+          "gp": 24.0,
+          "delta": -7.27
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "1308",
+          "name": "Kawhi Leonard",
+          "pos": "PF",
+          "team": "TOR",
+          "injury": "Out",
+          "proj_fp": 41.6,
+          "proj_name": "Kawhi Leonard",
+          "proj_gp": 60.0,
+          "act_fp": 38.75,
+          "gp": 2.0,
+          "delta": -2.85
+        }
+      ],
+      "net_qualifying": -31.9,
+      "n_qualifying": 18,
+      "net_starters": -43.8,
+      "n_starters_qualifying": 9
+    },
+    {
+      "roster_id": 8,
+      "name": "Kaleb",
+      "handle": "SnoopsHoops",
+      "wins": 7,
+      "losses": 7,
+      "pf": 3271.0,
+      "pa": 3348.0,
+      "record": "7-7",
+      "power_rank": 5,
+      "gaps": [
+        "flex"
+      ],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Jalen Duren"
+        },
+        {
+          "slot": "PG",
+          "name": "Luka Don\u010di\u0107"
+        },
+        {
+          "slot": "SG",
+          "name": "Trey Murphy III"
+        },
+        {
+          "slot": "SF",
+          "name": "Jaylen Brown"
+        },
+        {
+          "slot": "PF",
+          "name": "Paolo Banchero"
+        },
+        {
+          "slot": "G",
+          "name": "Cade Cunningham"
+        },
+        {
+          "slot": "F",
+          "name": "Dylan Harper"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Rudy Gobert"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Mark Williams"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Saddiq Bey"
+        }
+      ],
+      "players": [
+        {
+          "id": "1321",
+          "name": "DeMar DeRozan",
+          "pos": "PF",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 27.1,
+          "proj_name": "DeMar DeRozan",
+          "proj_gp": 72.0,
+          "act_fp": 16.3,
+          "gp": 20.0,
+          "delta": -10.8
+        },
+        {
+          "id": "1350",
+          "name": "Rudy Gobert",
+          "pos": "C",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": 37.6,
+          "proj_name": "Rudy Gobert",
+          "proj_gp": 74.0,
+          "act_fp": 26.54,
+          "gp": 23.0,
+          "delta": -11.06
+        },
+        {
+          "id": "1711",
+          "name": "Jaylen Brown",
+          "pos": "PF",
+          "team": "PHI",
+          "injury": "DTD",
+          "proj_fp": 37.55,
+          "proj_name": "Jaylen Brown",
+          "proj_gp": 70.0,
+          "act_fp": 38.15,
+          "gp": 16.0,
+          "delta": 0.6
+        },
+        {
+          "id": "1792",
+          "name": "Dillon Brooks",
+          "pos": "PF",
+          "team": "PHX",
+          "injury": null,
+          "proj_fp": 27.25,
+          "proj_name": "Dillon Brooks",
+          "proj_gp": 63.0,
+          "act_fp": 25.89,
+          "gp": 23.0,
+          "delta": -1.36
+        },
+        {
+          "id": "1799",
+          "name": "Kyle Kuzma",
+          "pos": "PF",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 23.91,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "1941",
+          "name": "Kevin Huerter",
+          "pos": "SF",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 21.93,
+          "gp": 22.0,
+          "delta": null
+        },
+        {
+          "id": "1970",
+          "name": "Luka Don\u010di\u0107",
+          "pos": "PG",
+          "team": "LAL",
+          "injury": "DTD",
+          "proj_fp": 63.35,
+          "proj_name": "Luka Doncic",
+          "proj_gp": 68.0,
+          "act_fp": 61.45,
+          "gp": 21.0,
+          "delta": -1.9
+        },
+        {
+          "id": "1983",
+          "name": "Anfernee Simons",
+          "pos": "PG",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": 24.6,
+          "proj_name": "Anfernee Simons",
+          "proj_gp": 67.0,
+          "act_fp": 15.92,
+          "gp": 25.0,
+          "delta": -8.68
+        },
+        {
+          "id": "1997",
+          "name": "Daniel Gafford",
+          "pos": "C",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 25.7,
+          "proj_name": "Daniel Gafford",
+          "proj_gp": 64.0,
+          "act_fp": 30.71,
+          "gp": 23.0,
+          "delta": 5.01
+        },
+        {
+          "id": "2131",
+          "name": "Saddiq Bey",
+          "pos": "PF",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 29.9,
+          "proj_name": "Saddiq Bey",
+          "proj_gp": 72.0,
+          "act_fp": 27.54,
+          "gp": 25.0,
+          "delta": -2.36
+        },
+        {
+          "id": "2152",
+          "name": "Precious Achiuwa",
+          "pos": "C",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 23.05,
+          "gp": 20.0,
+          "delta": null
+        },
+        {
+          "id": "2265",
+          "name": "Charles Bassey",
+          "pos": "C",
+          "team": "GSW",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 24.02,
+          "gp": 21.0,
+          "delta": null
+        },
+        {
+          "id": "2267",
+          "name": "Cade Cunningham",
+          "pos": "PG",
+          "team": "DET",
+          "injury": "DTD",
+          "proj_fp": 53.7,
+          "proj_name": "Cade Cunningham",
+          "proj_gp": 68.0,
+          "act_fp": 48.77,
+          "gp": 15.0,
+          "delta": -4.93
+        },
+        {
+          "id": "2285",
+          "name": "Trey Murphy III",
+          "pos": "SF",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 39.95,
+          "proj_name": "Trey Murphy III",
+          "proj_gp": 68.0,
+          "act_fp": 33.41,
+          "gp": 16.0,
+          "delta": -6.54
+        },
+        {
+          "id": "2438",
+          "name": "Jalen Duren",
+          "pos": "C",
+          "team": "DET",
+          "injury": "DTD",
+          "proj_fp": 43.05,
+          "proj_name": "Jalen Duren",
+          "proj_gp": 70.0,
+          "act_fp": 32.5,
+          "gp": 2.0,
+          "delta": -10.55
+        },
+        {
+          "id": "2440",
+          "name": "Mark Williams",
+          "pos": "C",
+          "team": "PHX",
+          "injury": "Out",
+          "proj_fp": 34.9,
+          "proj_name": "Mark Williams",
+          "proj_gp": 62.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "2458",
+          "name": "Paolo Banchero",
+          "pos": "PF",
+          "team": "ORL",
+          "injury": "Out",
+          "proj_fp": 41.8,
+          "proj_name": "Paolo Banchero",
+          "proj_gp": 73.0,
+          "act_fp": 47.75,
+          "gp": 2.0,
+          "delta": 5.95
+        },
+        {
+          "id": "2584",
+          "name": "Dereck Lively II",
+          "pos": "C",
+          "team": "DAL",
+          "injury": "Out",
+          "proj_fp": 26.75,
+          "proj_name": "Dereck Lively II",
+          "proj_gp": 55.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "2613",
+          "name": "Toumani Camara",
+          "pos": "PF",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": 29.05,
+          "proj_name": "Toumani Camara",
+          "proj_gp": 80.0,
+          "act_fp": 25.26,
+          "gp": 24.0,
+          "delta": -3.79
+        },
+        {
+          "id": "2723",
+          "name": "Ja'Kobe Walter",
+          "pos": "SF",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 22.3,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "2752",
+          "name": "Cam Spencer",
+          "pos": "PG",
+          "team": "MEM",
+          "injury": null,
+          "proj_fp": 27.5,
+          "proj_name": "Cam Spencer",
+          "proj_gp": 65.0,
+          "act_fp": 30.94,
+          "gp": 25.0,
+          "delta": 3.44
+        },
+        {
+          "id": "4742",
+          "name": "Nolan Traore",
+          "pos": "PG",
+          "team": "BKN",
+          "injury": "Out",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 24.63,
+          "gp": 14.0,
+          "delta": null
+        },
+        {
+          "id": "4747",
+          "name": "Joan Beringer",
+          "pos": "C",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": 24.85,
+          "proj_name": "Joan Beringer",
+          "proj_gp": 69.0,
+          "act_fp": 21.62,
+          "gp": 24.0,
+          "delta": -3.23
+        },
+        {
+          "id": "4754",
+          "name": "Dylan Harper",
+          "pos": "PG",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 33.6,
+          "proj_name": "Dylan Harper",
+          "proj_gp": 72.0,
+          "act_fp": 35.02,
+          "gp": 20.0,
+          "delta": 1.42
+        },
+        {
+          "id": "4763",
+          "name": "Yang Hansen",
+          "pos": "C",
+          "team": "POR",
+          "injury": "DTD",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 7.21,
+          "gp": 11.0,
+          "delta": null
+        },
+        {
+          "id": "4895",
+          "name": "Meleek Thomas",
+          "pos": "PG",
+          "team": "CLE",
+          "injury": "DTD",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 24.79,
+          "gp": 18.0,
+          "delta": null
+        }
+      ],
+      "comparable": 14,
+      "over": [],
+      "under": [
+        {
+          "id": "1350",
+          "name": "Rudy Gobert",
+          "pos": "C",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": 37.6,
+          "proj_name": "Rudy Gobert",
+          "proj_gp": 74.0,
+          "act_fp": 26.54,
+          "gp": 23.0,
+          "delta": -11.06
+        },
+        {
+          "id": "1321",
+          "name": "DeMar DeRozan",
+          "pos": "PF",
+          "team": "DEN",
+          "injury": null,
+          "proj_fp": 27.1,
+          "proj_name": "DeMar DeRozan",
+          "proj_gp": 72.0,
+          "act_fp": 16.3,
+          "gp": 20.0,
+          "delta": -10.8
+        },
+        {
+          "id": "1983",
+          "name": "Anfernee Simons",
+          "pos": "PG",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": 24.6,
+          "proj_name": "Anfernee Simons",
+          "proj_gp": 67.0,
+          "act_fp": 15.92,
+          "gp": 25.0,
+          "delta": -8.68
+        },
+        {
+          "id": "2285",
+          "name": "Trey Murphy III",
+          "pos": "SF",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 39.95,
+          "proj_name": "Trey Murphy III",
+          "proj_gp": 68.0,
+          "act_fp": 33.41,
+          "gp": 16.0,
+          "delta": -6.54
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "2438",
+          "name": "Jalen Duren",
+          "pos": "C",
+          "team": "DET",
+          "injury": "DTD",
+          "proj_fp": 43.05,
+          "proj_name": "Jalen Duren",
+          "proj_gp": 70.0,
+          "act_fp": 32.5,
+          "gp": 2.0,
+          "delta": -10.55
+        },
+        {
+          "id": "2458",
+          "name": "Paolo Banchero",
+          "pos": "PF",
+          "team": "ORL",
+          "injury": "Out",
+          "proj_fp": 41.8,
+          "proj_name": "Paolo Banchero",
+          "proj_gp": 73.0,
+          "act_fp": 47.75,
+          "gp": 2.0,
+          "delta": 5.95
+        },
+        {
+          "id": "2440",
+          "name": "Mark Williams",
+          "pos": "C",
+          "team": "PHX",
+          "injury": "Out",
+          "proj_fp": 34.9,
+          "proj_name": "Mark Williams",
+          "proj_gp": 62.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "2584",
+          "name": "Dereck Lively II",
+          "pos": "C",
+          "team": "DAL",
+          "injury": "Out",
+          "proj_fp": 26.75,
+          "proj_name": "Dereck Lively II",
+          "proj_gp": 55.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        }
+      ],
+      "net_qualifying": -44.2,
+      "n_qualifying": 14,
+      "net_starters": -24.8,
+      "n_starters_qualifying": 7
+    },
+    {
+      "roster_id": 9,
+      "name": "Christian/Mitch",
+      "handle": "massett2",
+      "wins": 6,
+      "losses": 8,
+      "pf": 3309.0,
+      "pa": 3249.0,
+      "record": "6-8",
+      "power_rank": 4,
+      "gaps": [],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Anthony Davis"
+        },
+        {
+          "slot": "PG",
+          "name": "Shai Gilgeous-Alexander"
+        },
+        {
+          "slot": "SG",
+          "name": "CJ McCollum"
+        },
+        {
+          "slot": "SF",
+          "name": "Andrew Wiggins"
+        },
+        {
+          "slot": "PF",
+          "name": "Bam Adebayo"
+        },
+        {
+          "slot": "G",
+          "name": "Jalen Brunson"
+        },
+        {
+          "slot": "F",
+          "name": "Caleb Wilson"
+        },
+        {
+          "slot": "UTIL",
+          "name": "James Harden"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Stephen Curry"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Coby White"
+        }
+      ],
+      "players": [
+        {
+          "id": "1085",
+          "name": "Stephen Curry",
+          "pos": "PG",
+          "team": "GSW",
+          "injury": null,
+          "proj_fp": 42.5,
+          "proj_name": "Stephen Curry",
+          "proj_gp": 60.0,
+          "act_fp": 45.98,
+          "gp": 12.0,
+          "delta": 3.48
+        },
+        {
+          "id": "1240",
+          "name": "James Harden",
+          "pos": "PG",
+          "team": "CLE",
+          "injury": null,
+          "proj_fp": 43.0,
+          "proj_name": "James Harden",
+          "proj_gp": 72.0,
+          "act_fp": 34.52,
+          "gp": 22.0,
+          "delta": -8.48
+        },
+        {
+          "id": "1272",
+          "name": "Anthony Davis",
+          "pos": "C",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 52.0,
+          "proj_name": "Anthony Davis",
+          "proj_gp": 65.0,
+          "act_fp": 53.0,
+          "gp": 21.0,
+          "delta": 1.0
+        },
+        {
+          "id": "1450",
+          "name": "CJ McCollum",
+          "pos": "PG",
+          "team": "ATL",
+          "injury": "Out",
+          "proj_fp": 32.6,
+          "proj_name": "CJ McCollum",
+          "proj_gp": 73.0,
+          "act_fp": 28.71,
+          "gp": 14.0,
+          "delta": -3.89
+        },
+        {
+          "id": "1487",
+          "name": "Tobias Harris",
+          "pos": "PF",
+          "team": "SAS",
+          "injury": "Out",
+          "proj_fp": 25.8,
+          "proj_name": "Tobias Harris",
+          "proj_gp": 65.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "1525",
+          "name": "Andrew Wiggins",
+          "pos": "PF",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 34.55,
+          "proj_name": "Andrew Wiggins",
+          "proj_gp": 68.0,
+          "act_fp": 19.71,
+          "gp": 23.0,
+          "delta": -14.84
+        },
+        {
+          "id": "1589",
+          "name": "Bobby Portis Jr.",
+          "pos": "C",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 29.9,
+          "proj_name": "Bobby Portis",
+          "proj_gp": 68.0,
+          "act_fp": 18.13,
+          "gp": 23.0,
+          "delta": -11.77
+        },
+        {
+          "id": "1604",
+          "name": "Kelly Oubre Jr.",
+          "pos": "PF",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 26.4,
+          "proj_name": "Kelly Oubre Jr.",
+          "proj_gp": 64.0,
+          "act_fp": 25.34,
+          "gp": 22.0,
+          "delta": -1.06
+        },
+        {
+          "id": "1846",
+          "name": "Bam Adebayo",
+          "pos": "C",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 43.4,
+          "proj_name": "Bam Adebayo",
+          "proj_gp": 74.0,
+          "act_fp": 44.88,
+          "gp": 23.0,
+          "delta": 1.48
+        },
+        {
+          "id": "1892",
+          "name": "Collin Sexton",
+          "pos": "PG",
+          "team": "LAL",
+          "injury": null,
+          "proj_fp": 23.85,
+          "proj_name": "Collin Sexton",
+          "proj_gp": 70.0,
+          "act_fp": 16.53,
+          "gp": 23.0,
+          "delta": -7.32
+        },
+        {
+          "id": "1957",
+          "name": "Shai Gilgeous-Alexander",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": 58.55,
+          "proj_name": "Shai Gilgeous-Alexander",
+          "proj_gp": 71.0,
+          "act_fp": 48.73,
+          "gp": 23.0,
+          "delta": -9.82
+        },
+        {
+          "id": "1959",
+          "name": "Grayson Allen",
+          "pos": "SF",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 23.9,
+          "proj_name": "Grayson Allen",
+          "proj_gp": 64.0,
+          "act_fp": 26.07,
+          "gp": 18.0,
+          "delta": 2.17
+        },
+        {
+          "id": "1967",
+          "name": "Jalen Brunson",
+          "pos": "PG",
+          "team": "NYK",
+          "injury": null,
+          "proj_fp": 43.0,
+          "proj_name": "Jalen Brunson",
+          "proj_gp": 72.0,
+          "act_fp": 39.99,
+          "gp": 24.0,
+          "delta": -3.01
+        },
+        {
+          "id": "1998",
+          "name": "Coby White",
+          "pos": "PG",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 32.3,
+          "proj_name": "Coby White",
+          "proj_gp": 72.0,
+          "act_fp": 27.6,
+          "gp": 15.0,
+          "delta": -4.7
+        },
+        {
+          "id": "2032",
+          "name": "Nic Claxton",
+          "pos": "C",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 19.48,
+          "gp": 13.0,
+          "delta": null
+        },
+        {
+          "id": "2050",
+          "name": "De'Andre Hunter",
+          "pos": "PF",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 29.3,
+          "proj_name": "De'Andre Hunter",
+          "proj_gp": 65.0,
+          "act_fp": 24.69,
+          "gp": 21.0,
+          "delta": -4.61
+        },
+        {
+          "id": "2090",
+          "name": "Ty Jerome",
+          "pos": "PG",
+          "team": "MEM",
+          "injury": "Out",
+          "proj_fp": 34.15,
+          "proj_name": "Ty Jerome",
+          "proj_gp": 60.0,
+          "act_fp": 35.68,
+          "gp": 19.0,
+          "delta": 1.53
+        },
+        {
+          "id": "2145",
+          "name": "Tre Jones",
+          "pos": "PG",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": 29.95,
+          "proj_name": "Tre Jones",
+          "proj_gp": 68.0,
+          "act_fp": 25.51,
+          "gp": 23.0,
+          "delta": -4.44
+        },
+        {
+          "id": "2278",
+          "name": "Cam Thomas",
+          "pos": "PG",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 17.12,
+          "gp": 4.0,
+          "delta": null
+        },
+        {
+          "id": "2474",
+          "name": "Moussa Diabat\u00e9",
+          "pos": "C",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 27.4,
+          "proj_name": "Moussa Diabat\u00e9",
+          "proj_gp": 72.0,
+          "act_fp": 36.19,
+          "gp": 19.0,
+          "delta": 8.79
+        },
+        {
+          "id": "2716",
+          "name": "Terrence Shannon Jr.",
+          "pos": "PF",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 22.07,
+          "gp": 22.0,
+          "delta": null
+        },
+        {
+          "id": "4751",
+          "name": "Derik Queen",
+          "pos": "C",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 31.6,
+          "proj_name": "Derik Queen",
+          "proj_gp": 80.0,
+          "act_fp": 27.62,
+          "gp": 25.0,
+          "delta": -3.98
+        },
+        {
+          "id": "4765",
+          "name": "Jase Richardson",
+          "pos": "PG",
+          "team": "ORL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 11.38,
+          "gp": 15.0,
+          "delta": null
+        },
+        {
+          "id": "4862",
+          "name": "Caleb Wilson",
+          "pos": "PF",
+          "team": "CHI",
+          "injury": "Out",
+          "proj_fp": 32.7,
+          "proj_name": "Caleb Wilson",
+          "proj_gp": 72.0,
+          "act_fp": 34.25,
+          "gp": 10.0,
+          "delta": 1.55
+        },
+        {
+          "id": "4885",
+          "name": "Morez Johnson Jr.",
+          "pos": "C",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 15.4,
+          "gp": 20.0,
+          "delta": null
+        },
+        {
+          "id": "4889",
+          "name": "Bennett Stirtz",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 17.22,
+          "gp": 22.0,
+          "delta": null
+        }
+      ],
+      "comparable": 19,
+      "over": [
+        {
+          "id": "2474",
+          "name": "Moussa Diabat\u00e9",
+          "pos": "C",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": 27.4,
+          "proj_name": "Moussa Diabat\u00e9",
+          "proj_gp": 72.0,
+          "act_fp": 36.19,
+          "gp": 19.0,
+          "delta": 8.79
+        }
+      ],
+      "under": [
+        {
+          "id": "1525",
+          "name": "Andrew Wiggins",
+          "pos": "PF",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 34.55,
+          "proj_name": "Andrew Wiggins",
+          "proj_gp": 68.0,
+          "act_fp": 19.71,
+          "gp": 23.0,
+          "delta": -14.84
+        },
+        {
+          "id": "1589",
+          "name": "Bobby Portis Jr.",
+          "pos": "C",
+          "team": "MIA",
+          "injury": null,
+          "proj_fp": 29.9,
+          "proj_name": "Bobby Portis",
+          "proj_gp": 68.0,
+          "act_fp": 18.13,
+          "gp": 23.0,
+          "delta": -11.77
+        },
+        {
+          "id": "1957",
+          "name": "Shai Gilgeous-Alexander",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": 58.55,
+          "proj_name": "Shai Gilgeous-Alexander",
+          "proj_gp": 71.0,
+          "act_fp": 48.73,
+          "gp": 23.0,
+          "delta": -9.82
+        },
+        {
+          "id": "1240",
+          "name": "James Harden",
+          "pos": "PG",
+          "team": "CLE",
+          "injury": null,
+          "proj_fp": 43.0,
+          "proj_name": "James Harden",
+          "proj_gp": 72.0,
+          "act_fp": 34.52,
+          "gp": 22.0,
+          "delta": -8.48
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "1487",
+          "name": "Tobias Harris",
+          "pos": "PF",
+          "team": "SAS",
+          "injury": "Out",
+          "proj_fp": 25.8,
+          "proj_name": "Tobias Harris",
+          "proj_gp": 65.0,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        }
+      ],
+      "net_qualifying": -57.9,
+      "n_qualifying": 19,
+      "net_starters": -37.2,
+      "n_starters_qualifying": 10
+    },
+    {
+      "roster_id": 10,
+      "name": "Austin",
+      "handle": "AustinCarter5",
+      "wins": 6,
+      "losses": 8,
+      "pf": 3163.5,
+      "pa": 3186.0,
+      "record": "6-8",
+      "power_rank": 8,
+      "gaps": [],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Domantas Sabonis"
+        },
+        {
+          "slot": "PG",
+          "name": "Amen Thompson"
+        },
+        {
+          "slot": "SG",
+          "name": "Dejounte Murray"
+        },
+        {
+          "slot": "SF",
+          "name": "Jayson Tatum"
+        },
+        {
+          "slot": "PF",
+          "name": "Onyeka Okongwu"
+        },
+        {
+          "slot": "G",
+          "name": "De'Aaron Fox"
+        },
+        {
+          "slot": "F",
+          "name": "Julius Randle"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Walker Kessler"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Cameron Boozer"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Ryan Rollins"
+        }
+      ],
+      "players": [
+        {
+          "id": "1074",
+          "name": "Paul George",
+          "pos": "PF",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": 36.6,
+          "proj_name": "Paul George",
+          "proj_gp": 58.0,
+          "act_fp": 36.38,
+          "gp": 20.0,
+          "delta": -0.22
+        },
+        {
+          "id": "1178",
+          "name": "Brook Lopez",
+          "pos": "C",
+          "team": "LAC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 28.18,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "1535",
+          "name": "Julius Randle",
+          "pos": "C",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": 36.45,
+          "proj_name": "Julius Randle",
+          "proj_gp": 75.0,
+          "act_fp": 36.49,
+          "gp": 23.0,
+          "delta": 0.04
+        },
+        {
+          "id": "1713",
+          "name": "Dejounte Murray",
+          "pos": "PG",
+          "team": "PHX",
+          "injury": "DTD",
+          "proj_fp": 40.75,
+          "proj_name": "Dejounte Murray",
+          "proj_gp": 65.0,
+          "act_fp": 29.65,
+          "gp": 10.0,
+          "delta": -11.1
+        },
+        {
+          "id": "1739",
+          "name": "Domantas Sabonis",
+          "pos": "C",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 47.3,
+          "proj_name": "Domantas Sabonis",
+          "proj_gp": 70.0,
+          "act_fp": 40.76,
+          "gp": 22.0,
+          "delta": -6.54
+        },
+        {
+          "id": "1822",
+          "name": "Jayson Tatum",
+          "pos": "PF",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": 51.5,
+          "proj_name": "Jayson Tatum",
+          "proj_gp": 68.0,
+          "act_fp": 47.39,
+          "gp": 22.0,
+          "delta": -4.11
+        },
+        {
+          "id": "1831",
+          "name": "OG Anunoby",
+          "pos": "PF",
+          "team": "NYK",
+          "injury": "DTD",
+          "proj_fp": 33.7,
+          "proj_name": "OG Anunoby",
+          "proj_gp": 68.0,
+          "act_fp": 32.01,
+          "gp": 18.0,
+          "delta": -1.69
+        },
+        {
+          "id": "1872",
+          "name": "De'Aaron Fox",
+          "pos": "PG",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 37.55,
+          "proj_name": "De'Aaron Fox",
+          "proj_gp": 72.0,
+          "act_fp": 29.23,
+          "gp": 22.0,
+          "delta": -8.32
+        },
+        {
+          "id": "1964",
+          "name": "Donte DiVincenzo",
+          "pos": "SF",
+          "team": "MIN",
+          "injury": "Out",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "2125",
+          "name": "Isaiah Joe",
+          "pos": "SF",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 24.3,
+          "proj_name": "Isaiah Joe",
+          "proj_gp": 70.0,
+          "act_fp": 29.79,
+          "gp": 13.0,
+          "delta": 5.49
+        },
+        {
+          "id": "2136",
+          "name": "Onyeka Okongwu",
+          "pos": "C",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": 38.1,
+          "proj_name": "Onyeka Okongwu",
+          "proj_gp": 74.0,
+          "act_fp": 34.28,
+          "gp": 23.0,
+          "delta": -3.82
+        },
+        {
+          "id": "2441",
+          "name": "Walker Kessler",
+          "pos": "C",
+          "team": "LAL",
+          "injury": null,
+          "proj_fp": 40.45,
+          "proj_name": "Walker Kessler",
+          "proj_gp": 68.0,
+          "act_fp": 43.32,
+          "gp": 23.0,
+          "delta": 2.87
+        },
+        {
+          "id": "2445",
+          "name": "Jabari Smith Jr.",
+          "pos": "C",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 31.45,
+          "proj_name": "Jabari Smith Jr.",
+          "proj_gp": 75.0,
+          "act_fp": 32.84,
+          "gp": 24.0,
+          "delta": 1.39
+        },
+        {
+          "id": "2463",
+          "name": "Ryan Rollins",
+          "pos": "PG",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": 34.25,
+          "proj_name": "Ryan Rollins",
+          "proj_gp": 72.0,
+          "act_fp": 24.55,
+          "gp": 23.0,
+          "delta": -9.7
+        },
+        {
+          "id": "2565",
+          "name": "Bilal Coulibaly",
+          "pos": "PF",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 24.05,
+          "proj_name": "Bilal Coulibaly",
+          "proj_gp": 60.0,
+          "act_fp": 18.77,
+          "gp": 23.0,
+          "delta": -5.28
+        },
+        {
+          "id": "2574",
+          "name": "Amen Thompson",
+          "pos": "PG",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 43.15,
+          "proj_name": "Amen Thompson",
+          "proj_gp": 76.0,
+          "act_fp": 35.63,
+          "gp": 23.0,
+          "delta": -7.52
+        },
+        {
+          "id": "2776",
+          "name": "Daniss Jenkins",
+          "pos": "PG",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 25.85,
+          "proj_name": "Daniss Jenkins",
+          "proj_gp": 72.0,
+          "act_fp": 28.82,
+          "gp": 23.0,
+          "delta": 2.97
+        },
+        {
+          "id": "4738",
+          "name": "Tre Johnson",
+          "pos": "PG",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 12.1,
+          "gp": 22.0,
+          "delta": null
+        },
+        {
+          "id": "4739",
+          "name": "Will Riley",
+          "pos": "PF",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 5.87,
+          "gp": 21.0,
+          "delta": null
+        },
+        {
+          "id": "4756",
+          "name": "Yanic Konan Niederh\u00e4user",
+          "pos": "C",
+          "team": "LAC",
+          "injury": "DTD",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 9.4,
+          "gp": 5.0,
+          "delta": null
+        },
+        {
+          "id": "4764",
+          "name": "Nique Clifford",
+          "pos": "SF",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 6.8,
+          "gp": 21.0,
+          "delta": null
+        },
+        {
+          "id": "4776",
+          "name": "Chaz Lanier",
+          "pos": "PG",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 5.88,
+          "gp": 12.0,
+          "delta": null
+        },
+        {
+          "id": "4867",
+          "name": "Ebuka Okorie",
+          "pos": "PG",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 3.0,
+          "gp": 5.0,
+          "delta": null
+        },
+        {
+          "id": "4873",
+          "name": "Cameron Boozer",
+          "pos": "C",
+          "team": "MEM",
+          "injury": "Out",
+          "proj_fp": 35.55,
+          "proj_name": "Cameron Boozer",
+          "proj_gp": 70.0,
+          "act_fp": 38.82,
+          "gp": 16.0,
+          "delta": 3.27
+        },
+        {
+          "id": "4878",
+          "name": "Tarris Reed Jr.",
+          "pos": "C",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 6.64,
+          "gp": 13.0,
+          "delta": null
+        },
+        {
+          "id": "4904",
+          "name": "Bruce Thornton",
+          "pos": "PG",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 2.51,
+          "gp": 12.0,
+          "delta": null
+        }
+      ],
+      "comparable": 16,
+      "over": [],
+      "under": [
+        {
+          "id": "1713",
+          "name": "Dejounte Murray",
+          "pos": "PG",
+          "team": "PHX",
+          "injury": "DTD",
+          "proj_fp": 40.75,
+          "proj_name": "Dejounte Murray",
+          "proj_gp": 65.0,
+          "act_fp": 29.65,
+          "gp": 10.0,
+          "delta": -11.1
+        },
+        {
+          "id": "2463",
+          "name": "Ryan Rollins",
+          "pos": "PG",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": 34.25,
+          "proj_name": "Ryan Rollins",
+          "proj_gp": 72.0,
+          "act_fp": 24.55,
+          "gp": 23.0,
+          "delta": -9.7
+        },
+        {
+          "id": "1872",
+          "name": "De'Aaron Fox",
+          "pos": "PG",
+          "team": "SAS",
+          "injury": null,
+          "proj_fp": 37.55,
+          "proj_name": "De'Aaron Fox",
+          "proj_gp": 72.0,
+          "act_fp": 29.23,
+          "gp": 22.0,
+          "delta": -8.32
+        },
+        {
+          "id": "2574",
+          "name": "Amen Thompson",
+          "pos": "PG",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 43.15,
+          "proj_name": "Amen Thompson",
+          "proj_gp": 76.0,
+          "act_fp": 35.63,
+          "gp": 23.0,
+          "delta": -7.52
+        }
+      ],
+      "ghosts": [],
+      "net_qualifying": -42.3,
+      "n_qualifying": 16,
+      "net_starters": -44.9,
+      "n_starters_qualifying": 10
+    },
+    {
+      "roster_id": 7,
+      "name": "Logan",
+      "handle": "slipperynoodle69",
+      "wins": 4,
+      "losses": 10,
+      "pf": 3090.5,
+      "pa": 3115.5,
+      "record": "4-10",
+      "power_rank": 9,
+      "gaps": [
+        "flex"
+      ],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Isaiah Hartenstein"
+        },
+        {
+          "slot": "PG",
+          "name": "Anthony Edwards"
+        },
+        {
+          "slot": "SG",
+          "name": "Jalen Williams"
+        },
+        {
+          "slot": "SF",
+          "name": "Scottie Barnes"
+        },
+        {
+          "slot": "PF",
+          "name": "Kevin Durant"
+        },
+        {
+          "slot": "G",
+          "name": "Tyrese Maxey"
+        },
+        {
+          "slot": "F",
+          "name": "Matas Buzelis"
+        },
+        {
+          "slot": "UTIL",
+          "name": "LaMelo Ball"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Keegan Murray"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Collin Murray-Boyles"
+        }
+      ],
+      "players": [
+        {
+          "id": "1433",
+          "name": "Kevin Durant",
+          "pos": "PF",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 43.1,
+          "proj_name": "Kevin Durant",
+          "proj_gp": 70.0,
+          "act_fp": 36.51,
+          "gp": 24.0,
+          "delta": -6.59
+        },
+        {
+          "id": "1583",
+          "name": "Jusuf Nurki\u0107",
+          "pos": "C",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": 32.9,
+          "proj_name": "Jusuf Nurkic",
+          "proj_gp": 58.0,
+          "act_fp": 33.08,
+          "gp": 6.0,
+          "delta": 0.18
+        },
+        {
+          "id": "1934",
+          "name": "Isaiah Hartenstein",
+          "pos": "C",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": 37.25,
+          "proj_name": "Isaiah Hartenstein",
+          "proj_gp": 68.0,
+          "act_fp": 30.91,
+          "gp": 24.0,
+          "delta": -6.34
+        },
+        {
+          "id": "2126",
+          "name": "Tyrese Maxey",
+          "pos": "PG",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": 45.95,
+          "proj_name": "Tyrese Maxey",
+          "proj_gp": 70.0,
+          "act_fp": 42.41,
+          "gp": 24.0,
+          "delta": -3.54
+        },
+        {
+          "id": "2128",
+          "name": "Paul Reed",
+          "pos": "C",
+          "team": "DET",
+          "injury": "DTD",
+          "proj_fp": 27.95,
+          "proj_name": "Paul Reed",
+          "proj_gp": 69.0,
+          "act_fp": 30.73,
+          "gp": 21.0,
+          "delta": 2.78
+        },
+        {
+          "id": "2133",
+          "name": "Anthony Edwards",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": "Out",
+          "proj_fp": 45.65,
+          "proj_name": "Anthony Edwards",
+          "proj_gp": 74.0,
+          "act_fp": 52.75,
+          "gp": 4.0,
+          "delta": 7.1
+        },
+        {
+          "id": "2179",
+          "name": "LaMelo Ball",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": "DTD",
+          "proj_fp": 40.75,
+          "proj_name": "LaMelo Ball",
+          "proj_gp": 65.0,
+          "act_fp": 34.04,
+          "gp": 19.0,
+          "delta": -6.71
+        },
+        {
+          "id": "2233",
+          "name": "Naji Marshall",
+          "pos": "PF",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 27.8,
+          "proj_name": "Naji Marshall",
+          "proj_gp": 72.0,
+          "act_fp": 22.38,
+          "gp": 20.0,
+          "delta": -5.42
+        },
+        {
+          "id": "2289",
+          "name": "Scottie Barnes",
+          "pos": "PF",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": 47.45,
+          "proj_name": "Scottie Barnes",
+          "proj_gp": 80.0,
+          "act_fp": 54.8,
+          "gp": 17.0,
+          "delta": 7.35
+        },
+        {
+          "id": "2299",
+          "name": "Aaron Wiggins",
+          "pos": "PF",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 25.27,
+          "gp": 23.0,
+          "delta": null
+        },
+        {
+          "id": "2303",
+          "name": "Bones Hyland",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 23.78,
+          "gp": 25.0,
+          "delta": null
+        },
+        {
+          "id": "2453",
+          "name": "Jalen Williams",
+          "pos": "PF",
+          "team": "OKC",
+          "injury": "Out",
+          "proj_fp": 41.05,
+          "proj_name": "Jalen Williams",
+          "proj_gp": 68.0,
+          "act_fp": 27.68,
+          "gp": 3.0,
+          "delta": -13.37
+        },
+        {
+          "id": "2456",
+          "name": "Keegan Murray",
+          "pos": "PF",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 34.0,
+          "proj_name": "Keegan Murray",
+          "proj_gp": 72.0,
+          "act_fp": 23.54,
+          "gp": 16.0,
+          "delta": -10.46
+        },
+        {
+          "id": "2482",
+          "name": "Ousmane Dieng",
+          "pos": "PF",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 14.59,
+          "gp": 15.0,
+          "delta": null
+        },
+        {
+          "id": "2563",
+          "name": "Jarace Walker",
+          "pos": "PF",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 13.03,
+          "gp": 20.0,
+          "delta": null
+        },
+        {
+          "id": "2581",
+          "name": "Brice Sensabaugh",
+          "pos": "PF",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 21.06,
+          "gp": 25.0,
+          "delta": null
+        },
+        {
+          "id": "2622",
+          "name": "Sidy Cissoko",
+          "pos": "C",
+          "team": "POR",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 19.12,
+          "gp": 24.0,
+          "delta": null
+        },
+        {
+          "id": "2712",
+          "name": "Jaylon Tyson",
+          "pos": "PF",
+          "team": "CLE",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 15.62,
+          "gp": 15.0,
+          "delta": null
+        },
+        {
+          "id": "2713",
+          "name": "Jared McCain",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": 24.1,
+          "proj_name": "Jared McCain",
+          "proj_gp": 72.0,
+          "act_fp": 22.57,
+          "gp": 24.0,
+          "delta": -1.53
+        },
+        {
+          "id": "2724",
+          "name": "Isaiah Collier",
+          "pos": "PG",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 15.4,
+          "gp": 17.0,
+          "delta": null
+        },
+        {
+          "id": "2835",
+          "name": "Matas Buzelis",
+          "pos": "PF",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": 34.8,
+          "proj_name": "Matas Buzelis",
+          "proj_gp": 75.0,
+          "act_fp": 26.6,
+          "gp": 23.0,
+          "delta": -8.2
+        },
+        {
+          "id": "4744",
+          "name": "Egor D\u00ebmin",
+          "pos": "PG",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": 26.95,
+          "proj_name": "Egor Demin",
+          "proj_gp": 69.0,
+          "act_fp": 16.58,
+          "gp": 17.0,
+          "delta": -10.37
+        },
+        {
+          "id": "4752",
+          "name": "Hugo Gonz\u00e1lez",
+          "pos": "SF",
+          "team": "BOS",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 10.54,
+          "gp": 24.0,
+          "delta": null
+        },
+        {
+          "id": "4755",
+          "name": "Collin Murray-Boyles",
+          "pos": "C",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": 31.5,
+          "proj_name": "Collin Murray-Boyles",
+          "proj_gp": 68.0,
+          "act_fp": 24.85,
+          "gp": 20.0,
+          "delta": -6.65
+        },
+        {
+          "id": "4758",
+          "name": "Ace Bailey",
+          "pos": "PF",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": 26.45,
+          "proj_name": "Ace Bailey",
+          "proj_gp": 72.0,
+          "act_fp": 30.7,
+          "gp": 25.0,
+          "delta": 4.25
+        },
+        {
+          "id": "4777",
+          "name": "Ryan Kalkbrenner",
+          "pos": "C",
+          "team": "CHA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 18.14,
+          "gp": 21.0,
+          "delta": null
+        }
+      ],
+      "comparable": 13,
+      "over": [
+        {
+          "id": "2289",
+          "name": "Scottie Barnes",
+          "pos": "PF",
+          "team": "TOR",
+          "injury": null,
+          "proj_fp": 47.45,
+          "proj_name": "Scottie Barnes",
+          "proj_gp": 80.0,
+          "act_fp": 54.8,
+          "gp": 17.0,
+          "delta": 7.35
+        }
+      ],
+      "under": [
+        {
+          "id": "2456",
+          "name": "Keegan Murray",
+          "pos": "PF",
+          "team": "SAC",
+          "injury": null,
+          "proj_fp": 34.0,
+          "proj_name": "Keegan Murray",
+          "proj_gp": 72.0,
+          "act_fp": 23.54,
+          "gp": 16.0,
+          "delta": -10.46
+        },
+        {
+          "id": "4744",
+          "name": "Egor D\u00ebmin",
+          "pos": "PG",
+          "team": "BKN",
+          "injury": null,
+          "proj_fp": 26.95,
+          "proj_name": "Egor Demin",
+          "proj_gp": 69.0,
+          "act_fp": 16.58,
+          "gp": 17.0,
+          "delta": -10.37
+        },
+        {
+          "id": "2835",
+          "name": "Matas Buzelis",
+          "pos": "PF",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": 34.8,
+          "proj_name": "Matas Buzelis",
+          "proj_gp": 75.0,
+          "act_fp": 26.6,
+          "gp": 23.0,
+          "delta": -8.2
+        },
+        {
+          "id": "2179",
+          "name": "LaMelo Ball",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": "DTD",
+          "proj_fp": 40.75,
+          "proj_name": "LaMelo Ball",
+          "proj_gp": 65.0,
+          "act_fp": 34.04,
+          "gp": 19.0,
+          "delta": -6.71
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "2133",
+          "name": "Anthony Edwards",
+          "pos": "PG",
+          "team": "MIN",
+          "injury": "Out",
+          "proj_fp": 45.65,
+          "proj_name": "Anthony Edwards",
+          "proj_gp": 74.0,
+          "act_fp": 52.75,
+          "gp": 4.0,
+          "delta": 7.1
+        },
+        {
+          "id": "2453",
+          "name": "Jalen Williams",
+          "pos": "PF",
+          "team": "OKC",
+          "injury": "Out",
+          "proj_fp": 41.05,
+          "proj_name": "Jalen Williams",
+          "proj_gp": 68.0,
+          "act_fp": 27.68,
+          "gp": 3.0,
+          "delta": -13.37
+        },
+        {
+          "id": "1583",
+          "name": "Jusuf Nurki\u0107",
+          "pos": "C",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": 32.9,
+          "proj_name": "Jusuf Nurkic",
+          "proj_gp": 58.0,
+          "act_fp": 33.08,
+          "gp": 6.0,
+          "delta": 0.18
+        }
+      ],
+      "net_qualifying": -51.4,
+      "n_qualifying": 13,
+      "net_starters": -41.1,
+      "n_starters_qualifying": 8
+    },
+    {
+      "roster_id": 4,
+      "name": "Schu",
+      "handle": "schuadam",
+      "wins": 3,
+      "losses": 11,
+      "pf": 3164.0,
+      "pa": 3489.5,
+      "record": "3-11",
+      "power_rank": 10,
+      "gaps": [
+        "flex"
+      ],
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Evan Mobley"
+        },
+        {
+          "slot": "PG",
+          "name": "Cooper Flagg"
+        },
+        {
+          "slot": "SG",
+          "name": "Mikal Bridges"
+        },
+        {
+          "slot": "SF",
+          "name": "Jalen Johnson"
+        },
+        {
+          "slot": "PF",
+          "name": "Pascal Siakam"
+        },
+        {
+          "slot": "G",
+          "name": "LeBron James"
+        },
+        {
+          "slot": "F",
+          "name": "Chet Holmgren"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Miles Bridges"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Kyrie Irving"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Damian Lillard"
+        }
+      ],
+      "players": [
+        {
+          "id": "1054",
+          "name": "Kyrie Irving",
+          "pos": "PG",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 38.7,
+          "proj_name": "Kyrie Irving",
+          "proj_gp": 55.0,
+          "act_fp": 37.43,
+          "gp": 19.0,
+          "delta": -1.27
+        },
+        {
+          "id": "1265",
+          "name": "Jrue Holiday",
+          "pos": "PG",
+          "team": "POR",
+          "injury": "DTD",
+          "proj_fp": 29.0,
+          "proj_name": "Jrue Holiday",
+          "proj_gp": 54.0,
+          "act_fp": 29.94,
+          "gp": 22.0,
+          "delta": 0.94
+        },
+        {
+          "id": "1362",
+          "name": "LeBron James",
+          "pos": "PF",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": 46.1,
+          "proj_name": "LeBron James",
+          "proj_gp": 60.0,
+          "act_fp": 41.91,
+          "gp": 19.0,
+          "delta": -4.19
+        },
+        {
+          "id": "1444",
+          "name": "Damian Lillard",
+          "pos": "PG",
+          "team": "POR",
+          "injury": "DTD",
+          "proj_fp": 34.5,
+          "proj_name": "Damian Lillard",
+          "proj_gp": 50.0,
+          "act_fp": 31.25,
+          "gp": 18.0,
+          "delta": -3.25
+        },
+        {
+          "id": "1716",
+          "name": "Pascal Siakam",
+          "pos": "C",
+          "team": "IND",
+          "injury": null,
+          "proj_fp": 42.45,
+          "proj_name": "Pascal Siakam",
+          "proj_gp": 72.0,
+          "act_fp": 37.94,
+          "gp": 23.0,
+          "delta": -4.51
+        },
+        {
+          "id": "1717",
+          "name": "Fred VanVleet",
+          "pos": "PG",
+          "team": "HOU",
+          "injury": null,
+          "proj_fp": 30.65,
+          "proj_name": "Fred VanVleet",
+          "proj_gp": 60.0,
+          "act_fp": 32.05,
+          "gp": 20.0,
+          "delta": 1.4
+        },
+        {
+          "id": "1913",
+          "name": "Miles Bridges",
+          "pos": "PF",
+          "team": "PHX",
+          "injury": null,
+          "proj_fp": 33.5,
+          "proj_name": "Miles Bridges",
+          "proj_gp": 72.0,
+          "act_fp": 33.16,
+          "gp": 23.0,
+          "delta": -0.34
+        },
+        {
+          "id": "1961",
+          "name": "Duncan Robinson",
+          "pos": "SF",
+          "team": "DET",
+          "injury": null,
+          "proj_fp": 23.8,
+          "proj_name": "Duncan Robinson",
+          "proj_gp": 76.0,
+          "act_fp": 26.88,
+          "gp": 16.0,
+          "delta": 3.08
+        },
+        {
+          "id": "1975",
+          "name": "Mikal Bridges",
+          "pos": "PF",
+          "team": "NYK",
+          "injury": null,
+          "proj_fp": 31.25,
+          "proj_name": "Mikal Bridges",
+          "proj_gp": 80.0,
+          "act_fp": 23.74,
+          "gp": 24.0,
+          "delta": -7.51
+        },
+        {
+          "id": "2053",
+          "name": "Jaxson Hayes",
+          "pos": "C",
+          "team": "UTA",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 27.62,
+          "gp": 21.0,
+          "delta": null
+        },
+        {
+          "id": "2259",
+          "name": "Evan Mobley",
+          "pos": "C",
+          "team": "CLE",
+          "injury": "DTD",
+          "proj_fp": 46.85,
+          "proj_name": "Evan Mobley",
+          "proj_gp": 72.0,
+          "act_fp": 36.89,
+          "gp": 13.0,
+          "delta": -9.96
+        },
+        {
+          "id": "2284",
+          "name": "Jalen Johnson",
+          "pos": "PF",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": 50.45,
+          "proj_name": "Jalen Johnson",
+          "proj_gp": 72.0,
+          "act_fp": 44.1,
+          "gp": 20.0,
+          "delta": -6.35
+        },
+        {
+          "id": "2455",
+          "name": "Chet Holmgren",
+          "pos": "C",
+          "team": "OKC",
+          "injury": "Out",
+          "proj_fp": 41.75,
+          "proj_name": "Chet Holmgren",
+          "proj_gp": 70.0,
+          "act_fp": 38.34,
+          "gp": 3.0,
+          "delta": -3.41
+        },
+        {
+          "id": "2621",
+          "name": "Leonard Miller",
+          "pos": "C",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 12.59,
+          "gp": 14.0,
+          "delta": null
+        },
+        {
+          "id": "2734",
+          "name": "Nikola Topi\u0107",
+          "pos": "PG",
+          "team": "OKC",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 4.62,
+          "gp": 4.0,
+          "delta": null
+        },
+        {
+          "id": "4750",
+          "name": "Jeremiah Fears",
+          "pos": "PG",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 24.55,
+          "proj_name": "Jeremiah Fears",
+          "proj_gp": 74.0,
+          "act_fp": 32.1,
+          "gp": 25.0,
+          "delta": 7.55
+        },
+        {
+          "id": "4760",
+          "name": "Cooper Flagg",
+          "pos": "PG",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 45.35,
+          "proj_name": "Cooper Flagg",
+          "proj_gp": 72.0,
+          "act_fp": 53.85,
+          "gp": 22.0,
+          "delta": 8.5
+        },
+        {
+          "id": "4863",
+          "name": "Dailyn Swain",
+          "pos": "PF",
+          "team": "CHI",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 4.8,
+          "gp": 5.0,
+          "delta": null
+        },
+        {
+          "id": "4865",
+          "name": "Labaron Philon Jr.",
+          "pos": "PG",
+          "team": "PHI",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 5.14,
+          "gp": 17.0,
+          "delta": null
+        },
+        {
+          "id": "4866",
+          "name": "AJ Dybantsa",
+          "pos": "PF",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 23.45,
+          "proj_name": "AJ Dybantsa",
+          "proj_gp": 70.0,
+          "act_fp": 30.41,
+          "gp": 17.0,
+          "delta": 6.96
+        },
+        {
+          "id": "4879",
+          "name": "Jayden Quaintance",
+          "pos": "C",
+          "team": "SAS",
+          "injury": "Out",
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": null,
+          "gp": 0,
+          "delta": null
+        },
+        {
+          "id": "4883",
+          "name": "Brayden Burries",
+          "pos": "PG",
+          "team": "MIL",
+          "injury": null,
+          "proj_fp": null,
+          "proj_name": null,
+          "proj_gp": null,
+          "act_fp": 24.84,
+          "gp": 23.0,
+          "delta": null
+        }
+      ],
+      "comparable": 14,
+      "over": [
+        {
+          "id": "4760",
+          "name": "Cooper Flagg",
+          "pos": "PG",
+          "team": "DAL",
+          "injury": null,
+          "proj_fp": 45.35,
+          "proj_name": "Cooper Flagg",
+          "proj_gp": 72.0,
+          "act_fp": 53.85,
+          "gp": 22.0,
+          "delta": 8.5
+        },
+        {
+          "id": "4750",
+          "name": "Jeremiah Fears",
+          "pos": "PG",
+          "team": "NOP",
+          "injury": null,
+          "proj_fp": 24.55,
+          "proj_name": "Jeremiah Fears",
+          "proj_gp": 74.0,
+          "act_fp": 32.1,
+          "gp": 25.0,
+          "delta": 7.55
+        },
+        {
+          "id": "4866",
+          "name": "AJ Dybantsa",
+          "pos": "PF",
+          "team": "WAS",
+          "injury": null,
+          "proj_fp": 23.45,
+          "proj_name": "AJ Dybantsa",
+          "proj_gp": 70.0,
+          "act_fp": 30.41,
+          "gp": 17.0,
+          "delta": 6.96
+        }
+      ],
+      "under": [
+        {
+          "id": "2259",
+          "name": "Evan Mobley",
+          "pos": "C",
+          "team": "CLE",
+          "injury": "DTD",
+          "proj_fp": 46.85,
+          "proj_name": "Evan Mobley",
+          "proj_gp": 72.0,
+          "act_fp": 36.89,
+          "gp": 13.0,
+          "delta": -9.96
+        },
+        {
+          "id": "1975",
+          "name": "Mikal Bridges",
+          "pos": "PF",
+          "team": "NYK",
+          "injury": null,
+          "proj_fp": 31.25,
+          "proj_name": "Mikal Bridges",
+          "proj_gp": 80.0,
+          "act_fp": 23.74,
+          "gp": 24.0,
+          "delta": -7.51
+        },
+        {
+          "id": "2284",
+          "name": "Jalen Johnson",
+          "pos": "PF",
+          "team": "ATL",
+          "injury": null,
+          "proj_fp": 50.45,
+          "proj_name": "Jalen Johnson",
+          "proj_gp": 72.0,
+          "act_fp": 44.1,
+          "gp": 20.0,
+          "delta": -6.35
+        }
+      ],
+      "ghosts": [
+        {
+          "id": "2455",
+          "name": "Chet Holmgren",
+          "pos": "C",
+          "team": "OKC",
+          "injury": "Out",
+          "proj_fp": 41.75,
+          "proj_name": "Chet Holmgren",
+          "proj_gp": 70.0,
+          "act_fp": 38.34,
+          "gp": 3.0,
+          "delta": -3.41
+        }
+      ],
+      "net_qualifying": -9.0,
+      "n_qualifying": 14,
+      "net_starters": -28.9,
+      "n_starters_qualifying": 9
+    }
+  ],
+  "trades": [
+    {
+      "created": 1777399942596,
+      "week": 1,
+      "parties": [
+        "Noah",
+        "Schu"
+      ],
+      "receives": {
+        "Noah": {
+          "players": [
+            {
+              "id": "2620",
+              "name": "Scoot Henderson",
+              "now_on": "Noah"
+            }
+          ],
+          "picks": [
+            "2026 R1 (via Schu)"
+          ]
+        },
+        "Schu": {
+          "players": [],
+          "picks": [
+            "2026 R1 (via Noah)"
+          ]
+        }
+      },
+      "date": "28 Apr 2026"
+    },
+    {
+      "created": 1782852815919,
+      "week": 1,
+      "parties": [
+        "Nolan",
+        "Schu"
+      ],
+      "receives": {
+        "Nolan": {
+          "players": [
+            {
+              "id": "2583",
+              "name": "Jaime Jaquez Jr.",
+              "now_on": "Nolan"
+            }
+          ],
+          "picks": [
+            "2026 R1 (via Schu)",
+            "2026 R2 (via Schu)"
+          ]
+        },
+        "Schu": {
+          "players": [],
+          "picks": [
+            "2026 R1 (via Nolan)",
+            "2026 R2 (via Nolan)"
+          ]
+        }
+      },
+      "date": "30 Jun 2026"
+    },
+    {
+      "created": 1783558340308,
+      "week": 1,
+      "parties": [
+        "Noah",
+        "Peter"
+      ],
+      "receives": {
+        "Noah": {
+          "players": [],
+          "picks": [
+            "2026 R2 (via Peter)",
+            "2026 R1 (via Peter)"
+          ]
+        },
+        "Peter": {
+          "players": [],
+          "picks": [
+            "2026 R1 (via Noah)"
+          ]
+        }
+      },
+      "date": "09 Jul 2026"
+    },
+    {
+      "created": 1792532200812,
+      "week": 1,
+      "parties": [
+        "Noah",
+        "Schu"
+      ],
+      "receives": {
+        "Schu": {
+          "players": [
+            {
+              "id": "1362",
+              "name": "LeBron James",
+              "now_on": "Schu"
+            }
+          ],
+          "picks": []
+        },
+        "Noah": {
+          "players": [
+            {
+              "id": "2001",
+              "name": "RJ Barrett",
+              "now_on": "Noah"
+            }
+          ],
+          "picks": [
+            "2028 R2 (via Schu)"
+          ]
+        }
+      },
+      "date": "20 Oct 2026"
+    },
+    {
+      "created": 1793647417595,
+      "week": 3,
+      "parties": [
+        "Peter",
+        "Schu"
+      ],
+      "receives": {
+        "Peter": {
+          "players": [
+            {
+              "id": "1321",
+              "name": "DeMar DeRozan",
+              "now_on": "Kaleb"
+            },
+            {
+              "id": "2449",
+              "name": "Dyson Daniels",
+              "now_on": "Peter"
+            },
+            {
+              "id": "4761",
+              "name": "Khaman Maluach",
+              "now_on": "Peter"
+            }
+          ],
+          "picks": [
+            "2028 R1 (via Schu)"
+          ]
+        },
+        "Schu": {
+          "players": [
+            {
+              "id": "1711",
+              "name": "Jaylen Brown",
+              "now_on": "Kaleb"
+            },
+            {
+              "id": "1717",
+              "name": "Fred VanVleet",
+              "now_on": "Schu"
+            }
+          ],
+          "picks": []
+        }
+      },
+      "date": "02 Nov 2026"
+    },
+    {
+      "created": 1796591789116,
+      "week": 7,
+      "parties": [
+        "Kaleb",
+        "Schu"
+      ],
+      "receives": {
+        "Schu": {
+          "players": [
+            {
+              "id": "1054",
+              "name": "Kyrie Irving",
+              "now_on": "Schu"
+            },
+            {
+              "id": "1444",
+              "name": "Damian Lillard",
+              "now_on": "Schu"
+            },
+            {
+              "id": "1913",
+              "name": "Miles Bridges",
+              "now_on": "Schu"
+            },
+            {
+              "id": "1975",
+              "name": "Mikal Bridges",
+              "now_on": "Schu"
+            },
+            {
+              "id": "2259",
+              "name": "Evan Mobley",
+              "now_on": "Schu"
+            }
+          ],
+          "picks": [
+            "2027 R1 (via Kaleb)",
+            "2029 R1 (via Kaleb)"
+          ]
+        },
+        "Kaleb": {
+          "players": [
+            {
+              "id": "1711",
+              "name": "Jaylen Brown",
+              "now_on": "Kaleb"
+            },
+            {
+              "id": "2438",
+              "name": "Jalen Duren",
+              "now_on": "Kaleb"
+            }
+          ],
+          "picks": [
+            "2027 R2 (via Schu)"
+          ]
+        }
+      },
+      "date": "06 Dec 2026"
+    }
+  ],
+  "draft_grades": {
+    "Christian/Mitch": {
+      "grade": "A+",
+      "score": 91.8
+    },
+    "Peter": {
+      "grade": "B+",
+      "score": 70.4
+    },
+    "Schommer": {
+      "grade": "B+",
+      "score": 70.3
+    },
+    "Austin": {
+      "grade": "B+",
+      "score": 68.8
+    },
+    "Schu": {
+      "grade": "B+",
+      "score": 66.0
+    },
+    "Nolan": {
+      "grade": "B-",
+      "score": 52.5
+    },
+    "Noah": {
+      "grade": "B-",
+      "score": 50.5
+    },
+    "Kaleb": {
+      "grade": "C",
+      "score": 36.8
+    },
+    "CJ": {
+      "grade": "C-",
+      "score": 32.2
+    },
+    "Logan": {
+      "grade": "D+",
+      "score": 20.6
+    }
+  },
+  "signature": "e955689494c9a84e"
+}

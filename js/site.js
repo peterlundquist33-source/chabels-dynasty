@@ -39,6 +39,7 @@
     { href: "roulette.html", label: "Dynasty Roulette" },
     { label: "Analytics", menu: [
       { href: "rankings.html",               label: "Power Rankings" },
+      { href: "quarter-report.html",         label: "Quarter Season Report" },
       { href: "preview.html",                label: "Season Preview" },
       { href: "grades.html",                 label: "Draft Grades" },
       { href: "analytics.html#analyzer",      label: "Trade Analyzer" },
@@ -49,7 +50,8 @@
       { href: "history.html",                label: "History" }
     ] }
   ];
-  var UNDER_ANALYTICS = ["rankings.html", "preview.html", "grades.html", "analytics.html",
+  var UNDER_ANALYTICS = ["rankings.html", "quarter-report.html", "preview.html",
+                         "grades.html", "analytics.html",
                          "trades.html", "awards.html", "history.html"];
 
   function frag(html) {
