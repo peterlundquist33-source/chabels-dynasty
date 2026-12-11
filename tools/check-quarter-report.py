@@ -471,8 +471,8 @@ print(f"   starting-lineup nets: "
       + ", ".join(f"{k} {v:+.1f}" for k, v in sorted(snets.items(), key=lambda x: x[1])))
 ok(min(snets, key=snets.get) == "Austin",
    f'Austin has the worst starting-lineup net ({snets["Austin"]:+.1f})')
-ok(sorted(snets.values())[1] == snets["Noah"],
-   f'Noah has the second-worst starting-lineup net ({snets["Noah"]:+.1f})')
+ok(sorted(snets.values())[3] == snets["Noah"],
+   f'Noah has the fourth-worst starting-lineup net ({snets["Noah"]:+.1f})')
 
 top_over = sorted(qual.items(), key=lambda x: -x[1]["delta"])[:4]
 top_under = sorted(qual.items(), key=lambda x: x[1]["delta"])[:3]

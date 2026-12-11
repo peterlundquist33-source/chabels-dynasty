@@ -180,8 +180,8 @@ Pritchard has played 24 games at <strong>25.66</strong> against a
 trades this season.</p>
 """,
     "Noah": """
-<p class="lead">7-7 with the second-worst starting-lineup gap in the league
-(&minus;43.8 combined, nine starters), rescued almost entirely by players who
+<p class="lead">7-7 with the fourth-worst starting-lineup gap in the league
+(&minus;34.1 combined, nine starters), rescued almost entirely by players who
 weren't supposed to matter. Yaxel Lendeborg, his own 1.10 rookie, is the
 league's second-biggest overperformer at <strong>36.52</strong> against a
 <strong>22.80</strong> projection over 21 games.</p>
