@@ -35,7 +35,8 @@
           "name": "Jamal Murray",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "DEN",
           "age": 29,
@@ -274,7 +275,7 @@
           "team": "PHX",
           "age": 20,
           "number": 10,
-          "injury": null,
+          "injury": "DTD",
           "id": "4761"
         },
         {
@@ -333,14 +334,14 @@
       ],
       "starters": [
         "1747",
-        "2040",
-        "2449",
+        "2568",
+        "2772",
         "4743",
         "2036",
         "1380",
         "2308",
-        "2568",
-        "2422",
+        "2040",
+        "2156",
         "2718"
       ]
     },
@@ -479,19 +480,6 @@
           "id": "2157"
         },
         {
-          "name": "Ziaire Williams",
-          "pos": "SF",
-          "positions": [
-            "SF",
-            "SG"
-          ],
-          "team": "LAL",
-          "age": 25,
-          "number": 11,
-          "injury": null,
-          "id": "2280"
-        },
-        {
           "name": "Neemias Queta",
           "pos": "C",
           "positions": [
@@ -500,7 +488,7 @@
           "team": "BOS",
           "age": 27,
           "number": 88,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2302"
         },
         {
@@ -581,6 +569,19 @@
           "number": 0,
           "injury": null,
           "id": "2590"
+        },
+        {
+          "name": "Leaky Black",
+          "pos": "PF",
+          "positions": [
+            "PF",
+            "SF"
+          ],
+          "team": "SAC",
+          "age": 27,
+          "number": 19,
+          "injury": null,
+          "id": "2644"
         },
         {
           "name": "Tristan da Silva",
@@ -696,9 +697,9 @@
         "2054",
         "2055",
         "1511",
-        "2454",
+        "4888",
         "2590",
-        "2135"
+        "2722"
       ]
     },
     {
@@ -823,7 +824,7 @@
           "team": "BOS",
           "age": 28,
           "number": 11,
-          "injury": null,
+          "injury": "Out",
           "id": "2142"
         },
         {
@@ -978,7 +979,7 @@
           "team": "DAL",
           "age": 21,
           "number": 55,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "4886"
         },
         {
@@ -1083,7 +1084,8 @@
           "pos": "C",
           "positions": [
             "C",
-            "PF"
+            "PF",
+            "SF"
           ],
           "team": "IND",
           "age": 32,
@@ -1179,7 +1181,7 @@
           "team": "ATL",
           "age": 24,
           "number": 1,
-          "injury": null,
+          "injury": "Out",
           "id": "2284"
         },
         {
@@ -1205,7 +1207,7 @@
           "team": "CHI",
           "age": 23,
           "number": 11,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2621"
         },
         {
@@ -1318,7 +1320,7 @@
         "4750",
         "1054",
         "4760",
-        "2284",
+        "1961",
         "1362",
         "1716",
         "2053",
@@ -1357,7 +1359,7 @@
           "team": "TOR",
           "age": 35,
           "number": 2,
-          "injury": "Out",
+          "injury": null,
           "id": "1308"
         },
         {
@@ -1565,7 +1567,7 @@
           "team": "WAS",
           "age": 23,
           "number": 18,
-          "injury": null,
+          "injury": "DTD",
           "id": "2714"
         },
         {
@@ -1656,9 +1658,9 @@
         "1883",
         "4864",
         "1697",
-        "1648",
+        "2461",
         "1845",
-        "4737"
+        "2313"
       ]
     },
     {
@@ -1764,7 +1766,7 @@
           "team": "BKN",
           "age": 27,
           "number": 12,
-          "injury": "DTD",
+          "injury": null,
           "id": "2012"
         },
         {
@@ -1817,7 +1819,7 @@
           "team": "IND",
           "age": 26,
           "number": 0,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2161"
         },
         {
@@ -1838,7 +1840,8 @@
           "name": "Davion Mitchell",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "MIA",
           "age": 28,
@@ -1856,7 +1859,7 @@
           "team": "ORL",
           "age": 25,
           "number": 22,
-          "injury": null,
+          "injury": "Out",
           "id": "2304"
         },
         {
@@ -1868,7 +1871,7 @@
           "team": "SAS",
           "age": 22,
           "number": 1,
-          "injury": "DTD",
+          "injury": null,
           "id": "2577"
         },
         {
@@ -1991,15 +1994,15 @@
       ],
       "starters": [
         "2161",
-        "2086",
         "2301",
+        "2007",
         "2181",
         "2304",
         "2143",
         "2577",
         "1718",
-        "4882",
-        "1787"
+        "2020",
+        "1809"
       ]
     },
     {
@@ -2042,7 +2045,7 @@
           "team": "OKC",
           "age": 28,
           "number": 55,
-          "injury": null,
+          "injury": "Out",
           "id": "1934"
         },
         {
@@ -2100,12 +2103,13 @@
           "name": "LaMelo Ball",
           "pos": "PG",
           "positions": [
-            "PG"
+            "PG",
+            "SG"
           ],
           "team": "MIN",
           "age": 25,
           "number": 1,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2179"
         },
         {
@@ -2187,7 +2191,7 @@
           "team": "SAC",
           "age": 26,
           "number": 13,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2456"
         },
         {
@@ -2319,7 +2323,7 @@
           "team": "TOR",
           "age": 21,
           "number": 30,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "4755"
         },
         {
@@ -2352,13 +2356,13 @@
       "starters": [
         "2303",
         "2299",
-        "4758",
+        "2713",
         "1433",
         "2289",
         "2456",
         "1934",
         "2126",
-        "2010",
+        "2835",
         "1583"
       ]
     },
@@ -2431,21 +2435,8 @@
           "team": "MIL",
           "age": 31,
           "number": 18,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1799"
-        },
-        {
-          "name": "Kevin Huerter",
-          "pos": "SF",
-          "positions": [
-            "SF",
-            "SG"
-          ],
-          "team": "DET",
-          "age": 28,
-          "number": 27,
-          "injury": null,
-          "id": "1941"
         },
         {
           "name": "Luka Don\u010di\u0107",
@@ -2456,7 +2447,7 @@
           "team": "LAL",
           "age": 27,
           "number": 77,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1970"
         },
         {
@@ -2544,7 +2535,7 @@
           "team": "BKN",
           "age": 26,
           "number": 7,
-          "injury": "DTD",
+          "injury": null,
           "id": "2285"
         },
         {
@@ -2582,6 +2573,20 @@
           "number": 5,
           "injury": "Out",
           "id": "2458"
+        },
+        {
+          "name": "Julian Champagnie",
+          "pos": "PF",
+          "positions": [
+            "PF",
+            "SF",
+            "SG"
+          ],
+          "team": "SAS",
+          "age": 25,
+          "number": 30,
+          "injury": null,
+          "id": "2494"
         },
         {
           "name": "Dereck Lively II",
@@ -2657,7 +2662,7 @@
           "team": "MIN",
           "age": 20,
           "number": 19,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4747"
         },
         {
@@ -2671,7 +2676,7 @@
           "team": "SAS",
           "age": 20,
           "number": 2,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "4754"
         },
         {
@@ -2703,15 +2708,15 @@
       ],
       "starters": [
         "2752",
-        "1983",
         "1792",
-        "1321",
+        "2285",
+        "2723",
         "2613",
         "2131",
         "1997",
-        "1941",
-        "2265",
-        "1350"
+        "1350",
+        "2152",
+        "2265"
       ]
     },
     {
@@ -2778,7 +2783,7 @@
           "team": "SAS",
           "age": 34,
           "number": 23,
-          "injury": "DTD",
+          "injury": null,
           "id": "1487"
         },
         {
@@ -2988,7 +2993,7 @@
           "team": "MIN",
           "age": 26,
           "number": 4,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2716"
         },
         {
@@ -3086,7 +3091,7 @@
           "team": "BOS",
           "age": 36,
           "number": 13,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1074"
         },
         {
@@ -3331,7 +3336,7 @@
           "team": "LAC",
           "age": 23,
           "number": 14,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "4756"
         },
         {
@@ -3415,14 +3420,14 @@
       "starters": [
         "2574",
         "1074",
-        "1872",
+        "2125",
         "1822",
         "1739",
         "1535",
         "2441",
         "2136",
-        "1713",
-        "2125"
+        "2776",
+        "2445"
       ]
     }
   ]
