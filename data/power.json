@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-20T15:56:18+00:00",
+  "generated": "2026-12-21T19:59:54+00:00",
   "season": 2026,
-  "week": 9,
+  "week": 10,
   "status": "in_season",
-  "games_per_team": 16,
+  "games_per_team": 18,
   "weights": {
     "roster": 0.308,
     "history": 0.042,
@@ -16,7 +16,7 @@
       "roster_id": 6,
       "name": "Nolan",
       "handle": "nmalo",
-      "record": "13-3",
+      "record": "13-5",
       "career": "54-66",
       "titles": 1,
       "runner_ups": 0,
@@ -101,24 +101,24 @@
       "gaps": [],
       "roster_score": 69.1,
       "history_score": 44.1,
-      "results_score": 79.6,
+      "results_score": 69.4,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 74.9,
+      "score": 68.2,
       "rank": 1,
       "movement": 0,
-      "blurb": "13-3 with Wemby anchoring a top-5 arsenal, Nolan's 82% all-play says this isn't luck, it's a buzzsaw.",
-      "writeup": "Nolan is sitting on a 13-3 record with the best score in the league, and he's doing it while Tyrese Haliburton battles DTD status and Franz Wagner sits out entirely. That's the case against anyone catching him — a top-five player in Wembanyama anchoring a ten-deep bench stacked with Bane, Markkanen, and Allen gives this roster zero real weak spots even shorthanded. The trade market only reinforced it, flipping picks for Jaquez and more draft capital instead of chasing a rental. Watch whether Wagner's return pushes an already scary all-play number even higher.",
-      "headline": "Untouchable Doesn't Begin to Cover It"
+      "blurb": "Wembanyama anchoring a 13-5 squad with 73% all-play isn't luck, it's the best roster top to bottom in the league right now.",
+      "writeup": "Nolan sits at #1 for a reason that has nothing to do with luck. Four starters — Wembanyama, Haliburton, Wagner, Herro — are out, and the Bulls team still leads the board and owns a 13-5 record with a 73% all-play mark that nobody else is sniffing. The depth behind Jaren Jackson Jr. and Jarrett Allen is what makes this roster absorb hits other teams can't, and the offseason trade with Schu that brought back a 2026 R1 and R2 only pads the margin further. Watch whether the health flags pile up into a real slide, but right now this is a team that wins while sitting four starters, which should scare everyone else in the league.",
+      "headline": "Untouchable, Injuries and All"
     },
     {
       "roster_id": 1,
       "name": "Peter",
       "handle": "plund3342",
-      "record": "10-6",
+      "record": "12-6",
       "career": "77-43",
       "titles": 0,
       "runner_ups": 1,
@@ -203,24 +203,24 @@
       "gaps": [],
       "roster_score": 65.1,
       "history_score": 95.0,
-      "results_score": 63.1,
+      "results_score": 67.3,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 65.1,
+      "score": 67.8,
       "rank": 2,
       "movement": 0,
-      "blurb": "10-6 behind Giannis and a deep bench, but a 77-43 career mark with one finals loss means Peter still needs the hardware to match the résumé.",
-      "writeup": "Peter's 10-6 start and gradual climb up the board say contender, but the injury report says proceed with caution. Kon Knueppel is out and Alperen Şengün is day-to-day, which matters when your two best complements to Giannis are exactly those two names. The DeRozan-for-Jaylen Brown swap with Schu already reshaped this roster once this season, showing Peter isn't afraid to keep tinkering even while winning. The case for him: Giannis carries nights like this. The case against: health at center and wing both look shaky right now.",
+      "blurb": "12-6 with Giannis and Morant in the fold, but that 65% all-play says the record's a little ahead of the actual performance.",
+      "writeup": "Peter is 12-6, trending up three straight weeks, and breathing directly on Nolan's neck. Giannis and Jamal Murray are doing the heavy lifting, and the roster just got sturdier after flipping Jaylen Brown and Fred VanVleet to Schu for DeMar DeRozan, Dyson Daniels, Khaman Maluach, and a 2028 first — a clear win-now bet that's paying off early. Kon Knueppel being out is the lone blemish on an otherwise clean injury report. If this trajectory holds, \"The Equal\" stops being a cute nickname and starts being the actual story at the top.",
       "headline": "The Equal Keeps Climbing"
     },
     {
       "roster_id": 3,
       "name": "Schommer",
       "handle": "Jschomm",
-      "record": "9-7",
+      "record": "10-8",
       "career": "44-76",
       "titles": 0,
       "runner_ups": 0,
@@ -305,128 +305,24 @@
       "gaps": [],
       "roster_score": 74.2,
       "history_score": 40.3,
-      "results_score": 58.2,
+      "results_score": 58.1,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 62.4,
+      "score": 62.3,
       "rank": 3,
       "movement": 0,
-      "blurb": "Jokić carries, but 9-7 with Clingan and Sharpe clogging the frontcourt shows this roster is top-heavy and running out of margin.",
-      "writeup": "Schommer keeps doing the same thing every week — climbing without anyone noticing, now riding a trending-up stretch to a 9-7 mark. Jokić is the engine, but Pritchard and Sharpe both carry DTD tags, and this team's depth behind the two stars (Ingram, Hart, Towns) is what's quietly kept it afloat during the dips. There's no flashy trade here, just a 44-76 career manager finally building something that looks sustainable. If the injury situation clears up, this is a team nobody wants to play in a few weeks.",
+      "blurb": "Jokić carries you to 10-8, but a 44-76 career mark means history knows this is probably a ceiling, not a start.",
+      "writeup": "Schommer keeps doing the unglamorous work, climbing to 10-8 and trending up for a third straight week behind Jokić anchoring everything. Day'Ron Sharpe and Michael Porter Jr. carry DTD/GTD tags, but a roster this deep at center — Towns, Clingan, Sharpe all rostered — can shrug off minor dings. Nothing about this team screams contender yet, but nothing about it screams pretender either. The next stretch decides whether \"quietly building\" becomes \"arrived.\"",
       "headline": "Quietly Building Momentum, Again"
-    },
-    {
-      "roster_id": 5,
-      "name": "Noah",
-      "handle": "NAThesing",
-      "record": "9-7",
-      "career": "78-42",
-      "titles": 0,
-      "runner_ups": 1,
-      "lineup": [
-        {
-          "slot": "C",
-          "name": "Ivica Zubac",
-          "rank": 31,
-          "value": 49.64,
-          "mu": 41.5
-        },
-        {
-          "slot": "PG",
-          "name": "Donovan Mitchell",
-          "rank": 14,
-          "value": 56.72,
-          "mu": 46.1
-        },
-        {
-          "slot": "SG",
-          "name": "Josh Giddey",
-          "rank": 21,
-          "value": 53.98,
-          "mu": 45.7
-        },
-        {
-          "slot": "SF",
-          "name": "Kawhi Leonard",
-          "rank": 54,
-          "value": 45.29,
-          "mu": 41.7
-        },
-        {
-          "slot": "PF",
-          "name": "RJ Barrett",
-          "rank": 101,
-          "value": 38.58,
-          "mu": 36.1
-        },
-        {
-          "slot": "G",
-          "name": "Trae Young",
-          "rank": 15,
-          "value": 56.57,
-          "mu": 47.1
-        },
-        {
-          "slot": "F",
-          "name": "Wendell Carter Jr.",
-          "rank": 136,
-          "value": 34.63,
-          "mu": 28.5
-        },
-        {
-          "slot": "UTIL",
-          "name": "Austin Reaves",
-          "rank": 34,
-          "value": 48.51,
-          "mu": 40.0
-        },
-        {
-          "slot": "UTIL",
-          "name": "Devin Booker",
-          "rank": 35,
-          "value": 48.47,
-          "mu": 40.6
-        },
-        {
-          "slot": "UTIL",
-          "name": "VJ Edgecombe",
-          "rank": 71,
-          "value": 42.98,
-          "mu": 34.2
-        }
-      ],
-      "bench_top": [
-        "Andrew Nembhard",
-        "Ayo Dosunmu",
-        "Cameron Johnson",
-        "Kyshawn George"
-      ],
-      "gaps": [
-        "forward"
-      ],
-      "roster_score": 53.5,
-      "history_score": 86.5,
-      "results_score": 56.9,
-      "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
-      },
-      "score": 57.1,
-      "rank": 4,
-      "movement": 0,
-      "blurb": "A marked forward hole explains the plateau — Zubac and Kawhi can't cover for a sieve at the 4, so 9-7 feels like the ceiling.",
-      "writeup": "Noah climbed a spot last week and he's doing it without Kawhi Leonard, who's out, on a roster that's already flagged a forward hole. That's a real problem when Kawhi is your best forward option and Donovan Mitchell and Trae Young are left to carry extra offensive weight. The LeBron-for-Barrett swap with Schu looks more like addition by subtraction than people expected, and a finals-losing manager with Noah's pedigree knows how to navigate a shorthanded stretch. Watch the forward spot — if it doesn't get addressed, 9-7 could slide fast.",
-      "headline": "Winning Through the Wreckage"
     },
     {
       "roster_id": 9,
       "name": "Christian/Mitch",
       "handle": "massett2",
-      "record": "7-9",
+      "record": "9-9",
       "career": "71-49",
       "titles": 1,
       "runner_ups": 0,
@@ -511,24 +407,230 @@
       "gaps": [],
       "roster_score": 80.0,
       "history_score": 58.7,
-      "results_score": 46.2,
+      "results_score": 49.7,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 57.1,
-      "rank": 5,
-      "movement": 0,
-      "blurb": "Davis, SGA, Brunson is star power that should be winning more than 7-9 — this team is underperforming its own talent.",
-      "writeup": "This is the same story two weeks running for Christian/Mitch — a loaded top end with Davis, Shai, and Harden that can't stay on the floor, with CJ McCollum and Caleb Wilson both out again. A 7-9 record with that much star power says the injuries, not the talent, are the real opponent here. The championship pedigree (one title, 71-49 career) is still in the room, but a team dropping a spot while its stars sit is a team running out of patience. If McCollum and Wilson don't return soon, the ceiling stops mattering.",
+      "score": 59.4,
+      "rank": 4,
+      "movement": 1,
+      "blurb": "9-9 with Steph, SGA, and AD should be scarier than 59.4 — this roster is underachieving its own talent level.",
+      "writeup": "Christian/Mitch owns a title and a roster full of names — Davis, Gilgeous-Alexander, Harden, Curry — but right now that roster is a hospital ward. McCollum, Brunson, and Caleb Wilson are all out, Wiggins is questionable, and somehow this team is still 9-9 and climbed a spot last week. That's a testament to the ceiling here when healthy, not a sign all is well. The ceiling is obvious; the question is whether the bodies ever stay on the floor long enough to reach it.",
       "headline": "Stars Can't Suit Up, Again"
+    },
+    {
+      "roster_id": 5,
+      "name": "Noah",
+      "handle": "NAThesing",
+      "record": "10-8",
+      "career": "78-42",
+      "titles": 0,
+      "runner_ups": 1,
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Ivica Zubac",
+          "rank": 31,
+          "value": 49.64,
+          "mu": 41.5
+        },
+        {
+          "slot": "PG",
+          "name": "Donovan Mitchell",
+          "rank": 14,
+          "value": 56.72,
+          "mu": 46.1
+        },
+        {
+          "slot": "SG",
+          "name": "Josh Giddey",
+          "rank": 21,
+          "value": 53.98,
+          "mu": 45.7
+        },
+        {
+          "slot": "SF",
+          "name": "Kawhi Leonard",
+          "rank": 54,
+          "value": 45.29,
+          "mu": 41.7
+        },
+        {
+          "slot": "PF",
+          "name": "RJ Barrett",
+          "rank": 101,
+          "value": 38.58,
+          "mu": 36.1
+        },
+        {
+          "slot": "G",
+          "name": "Trae Young",
+          "rank": 15,
+          "value": 56.57,
+          "mu": 47.1
+        },
+        {
+          "slot": "F",
+          "name": "VJ Edgecombe",
+          "rank": 71,
+          "value": 42.98,
+          "mu": 34.2
+        },
+        {
+          "slot": "UTIL",
+          "name": "Austin Reaves",
+          "rank": 34,
+          "value": 48.51,
+          "mu": 40.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Devin Booker",
+          "rank": 35,
+          "value": 48.47,
+          "mu": 40.6
+        },
+        {
+          "slot": "UTIL",
+          "name": "Andrew Nembhard",
+          "rank": 128,
+          "value": 35.07,
+          "mu": 30.4
+        }
+      ],
+      "bench_top": [
+        "Wendell Carter Jr.",
+        "Ayo Dosunmu",
+        "Cameron Johnson",
+        "Kyshawn George"
+      ],
+      "gaps": [
+        "flex"
+      ],
+      "roster_score": 53.5,
+      "history_score": 86.5,
+      "results_score": 58.2,
+      "weights": {
+        "roster": 0.308,
+        "history": 0.042,
+        "results": 0.65
+      },
+      "score": 57.9,
+      "rank": 5,
+      "movement": -1,
+      "blurb": "A flex hole and a star-studded bench of near-misses (Mitchell, Booker, Young) still nets 10-8 and 57% all-play — fine, not great.",
+      "writeup": "Noah dropped a spot but is still 10-8, proof this roster can survive without Kawhi Leonard, who's out again. The flex hole is real and unaddressed, and dealing away LeBron James for RJ Barrett and a 2028 second is starting to look like it needs more time to pay off. Trae Young, Donovan Mitchell, and Devin Booker are shouldering a heavier load than the depth chart wants them to. The flex spot and Kawhi's recovery timeline are the two things to track before this slide becomes a trend.",
+      "headline": "Winning Through the Wreckage"
+    },
+    {
+      "roster_id": 2,
+      "name": "CJ",
+      "handle": "cjwoda",
+      "record": "13-5",
+      "career": "41-79",
+      "titles": 0,
+      "runner_ups": 0,
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Kel'el Ware",
+          "rank": 53,
+          "value": 45.41,
+          "mu": 36.8
+        },
+        {
+          "slot": "PG",
+          "name": "Derrick White",
+          "rank": 40,
+          "value": 47.26,
+          "mu": 37.8
+        },
+        {
+          "slot": "SG",
+          "name": "Nickeil Alexander-Walker",
+          "rank": 58,
+          "value": 44.8,
+          "mu": 35.1
+        },
+        {
+          "slot": "SF",
+          "name": "Zion Williamson",
+          "rank": 57,
+          "value": 44.96,
+          "mu": 41.5
+        },
+        {
+          "slot": "PF",
+          "name": "Jaden McDaniels",
+          "rank": 73,
+          "value": 42.77,
+          "mu": 33.9
+        },
+        {
+          "slot": "G",
+          "name": "Immanuel Quickley",
+          "rank": 60,
+          "value": 44.55,
+          "mu": 36.9
+        },
+        {
+          "slot": "F",
+          "name": "Stephon Castle",
+          "rank": 78,
+          "value": 42.06,
+          "mu": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Keyonte George",
+          "rank": 76,
+          "value": 42.3,
+          "mu": 34.3
+        },
+        {
+          "slot": "UTIL",
+          "name": "Brandin Podziemski",
+          "rank": 91,
+          "value": 40.36,
+          "mu": 32.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Neemias Queta",
+          "rank": 105,
+          "value": 38.27,
+          "mu": 30.6
+        }
+      ],
+      "bench_top": [
+        "Cedric Coward",
+        "Joel Embiid",
+        "Myles Turner",
+        "Norman Powell"
+      ],
+      "gaps": [],
+      "roster_score": 33.6,
+      "history_score": 35.3,
+      "results_score": 67.0,
+      "weights": {
+        "roster": 0.308,
+        "history": 0.042,
+        "results": 0.65
+      },
+      "score": 55.4,
+      "rank": 6,
+      "movement": 1,
+      "blurb": "13-5 is the best record in the league on a roster with zero marquee names — Kel'el Ware and Derrick White won't keep this up.",
+      "writeup": "CJ has no marquee name on this roster and a 13-5 record anyway, climbing a spot and trending up for three straight weeks. Kel'el Ware, Zion Williamson, and a committee of complementary scorers are outperforming their draft slots, and the only injury concern is Neemias Queta on a day-to-day tag. The Zion-for-Jalen-Williams swap with Logan is looking increasingly lopsided in CJ's favor. This is the quietest 13-5 team in the league, and it deserves more respect than it's getting.",
+      "headline": "Doing More With Less, Still"
     },
     {
       "roster_id": 8,
       "name": "Kaleb",
       "handle": "SnoopsHoops",
-      "record": "7-9",
+      "record": "7-11",
       "career": "85-35",
       "titles": 0,
       "runner_ups": 1,
@@ -615,126 +717,126 @@
       ],
       "roster_score": 68.7,
       "history_score": 98.0,
-      "results_score": 43.6,
+      "results_score": 39.6,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 53.6,
-      "rank": 6,
-      "movement": 0,
-      "blurb": "85-35 career and a flex hole are both true at once — Luka and Cade are elite, but 7-9 says the supporting cast isn't holding up its end.",
-      "writeup": "Kaleb's seven-man injury report — Duren, Dončić, Brown, Banchero, Cunningham, Harper, and Williams all compromised in some way — is as ugly as any team's in this league, and the flex hole only makes it worse. A trending-down stretch and a 7-9 record make sense when half your top-six is on the shelf at once, including Dončić banged up alongside Cunningham out entirely. The Bridges-for-Siakam-and-picks trade from last year still looms over this roster's identity. The only question left is whether health returns before the season does.",
+      "score": 51.0,
+      "rank": 7,
+      "movement": -1,
+      "blurb": "85-35 all-time with Luka and Cunningham, but 7-11 this year and 42% all-play says this season's a disaster in progress.",
+      "writeup": "Kaleb has a title pedigree — 85-35 all-time, a finals appearance — and a 7-11 team that's trending down for a third straight week. Five starters are banged up including Duren, Murphy, Banchero, Cunningham, and Mark Williams, and a flex hole on top of that is turning a talented roster into a bench tryout. The Paolo Banchero trade once looked like a coup; right now it's just another name on the injury report. Health, not talent, is the only variable left that matters here.",
       "headline": "The Fall Has a Name, Still"
     },
     {
-      "roster_id": 2,
-      "name": "CJ",
-      "handle": "cjwoda",
-      "record": "11-5",
-      "career": "41-79",
+      "roster_id": 10,
+      "name": "Austin",
+      "handle": "AustinCarter5",
+      "record": "7-11",
+      "career": "51-69",
       "titles": 0,
       "runner_ups": 0,
       "lineup": [
         {
           "slot": "C",
-          "name": "Kel'el Ware",
-          "rank": 53,
-          "value": 45.41,
-          "mu": 36.8
+          "name": "Domantas Sabonis",
+          "rank": 17,
+          "value": 55.28,
+          "mu": 47.5
         },
         {
           "slot": "PG",
-          "name": "Derrick White",
-          "rank": 40,
-          "value": 47.26,
-          "mu": 37.8
+          "name": "Amen Thompson",
+          "rank": 22,
+          "value": 53.54,
+          "mu": 43.7
         },
         {
           "slot": "SG",
-          "name": "Nickeil Alexander-Walker",
-          "rank": 58,
-          "value": 44.8,
-          "mu": 35.1
+          "name": "Dejounte Murray",
+          "rank": 44,
+          "value": 46.51,
+          "mu": 40.9
         },
         {
           "slot": "SF",
-          "name": "Zion Williamson",
-          "rank": 57,
-          "value": 44.96,
-          "mu": 41.5
+          "name": "Jayson Tatum",
+          "rank": 8,
+          "value": 60.11,
+          "mu": 51.9
         },
         {
           "slot": "PF",
-          "name": "Jaden McDaniels",
-          "rank": 73,
-          "value": 42.77,
-          "mu": 33.9
+          "name": "Onyeka Okongwu",
+          "rank": 42,
+          "value": 46.87,
+          "mu": 37.9
         },
         {
           "slot": "G",
-          "name": "Immanuel Quickley",
-          "rank": 60,
-          "value": 44.55,
-          "mu": 36.9
+          "name": "De'Aaron Fox",
+          "rank": 49,
+          "value": 46.18,
+          "mu": 37.3
         },
         {
           "slot": "F",
-          "name": "Stephon Castle",
-          "rank": 78,
-          "value": 42.06,
-          "mu": 34.5
+          "name": "Julius Randle",
+          "rank": 48,
+          "value": 46.26,
+          "mu": 36.6
         },
         {
           "slot": "UTIL",
-          "name": "Keyonte George",
-          "rank": 76,
-          "value": 42.3,
-          "mu": 34.3
+          "name": "Walker Kessler",
+          "rank": 45,
+          "value": 46.48,
+          "mu": 40.4
         },
         {
           "slot": "UTIL",
-          "name": "Brandin Podziemski",
-          "rank": 91,
-          "value": 40.36,
-          "mu": 32.0
+          "name": "Cameron Boozer",
+          "rank": 68,
+          "value": 43.31,
+          "mu": 35.8
         },
         {
           "slot": "UTIL",
-          "name": "Neemias Queta",
-          "rank": 105,
-          "value": 38.27,
-          "mu": 30.6
+          "name": "Ryan Rollins",
+          "rank": 75,
+          "value": 42.46,
+          "mu": 34.1
         }
       ],
       "bench_top": [
-        "Cedric Coward",
-        "Joel Embiid",
-        "Myles Turner",
-        "Norman Powell"
+        "OG Anunoby",
+        "Jabari Smith Jr.",
+        "Paul George",
+        "Daniss Jenkins"
       ],
       "gaps": [],
-      "roster_score": 33.6,
-      "history_score": 35.3,
-      "results_score": 62.9,
+      "roster_score": 70.6,
+      "history_score": 29.1,
+      "results_score": 39.2,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 52.7,
-      "rank": 7,
-      "movement": 0,
-      "blurb": "11-5 with zero marquee names proves depth wins — Castle, George, and Queta are quietly outworking rosters with bigger résumés.",
-      "writeup": "CJ keeps proving that stars aren't required — an 11-5 record and a trending-up arrow built on a roster with zero marquee name, just depth and a steal of a Zion Williamson trade from Logan. Derrick White's DTD tag is the only blemish on an otherwise clean injury report, which is more than most of the league above him can say. A 41-79 career manager finally has a team that looks like his best. The question now is whether this group can keep outperforming its name recognition into the back half.",
-      "headline": "Doing More With Less, Still"
+      "score": 48.4,
+      "rank": 8,
+      "movement": 1,
+      "blurb": "Tatum and SGA-lite depth should be better than 7-11 and 36% all-play — this roster is wasted right now.",
+      "writeup": "Austin is 7-11, trending down three weeks running, even after moving up a spot last week on someone else's misfortune. De'Aaron Fox is out and Cameron Boozer is questionable, leaving Domantas Sabonis and Jayson Tatum to carry a roster that's not generating enough around them. The 2025 trade with CJ that sent out a second for two Day 2 picks hasn't moved the needle either way. This team needs a real identity before the season slips away entirely.",
+      "headline": "Treading Water, Sinking Slowly"
     },
     {
       "roster_id": 7,
       "name": "Logan",
       "handle": "slipperynoodle69",
-      "record": "5-11",
+      "record": "6-12",
       "career": "80-40",
       "titles": 1,
       "runner_ups": 0,
@@ -821,126 +923,24 @@
       ],
       "roster_score": 60.2,
       "history_score": 98.0,
-      "results_score": 38.1,
+      "results_score": 38.6,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 47.4,
-      "rank": 8,
-      "movement": 0,
-      "blurb": "One title in the past means nothing when Durant and Edwards are stuck on a 5-11, 38% all-play team with a flex hole bleeding points.",
-      "writeup": "Logan's 5-11 record and trending-down arrow are the headline, but the injury list is the real story — Anthony Edwards and Jalen Williams both out, Hartenstein, Murray, and Boyles all banged up. That's five of ten starters compromised, and a flex hole on top of it, for a manager with a title and 80-40 career record who knows exactly how far this is from that standard. The Jalen Williams-for-Zion trade with CJ is looking worse by the week in hindsight. Nothing changes here until the bodies get healthy — until then, this is free fall.",
-      "headline": "A Title Team Unraveling, Fast"
-    },
-    {
-      "roster_id": 10,
-      "name": "Austin",
-      "handle": "AustinCarter5",
-      "record": "6-10",
-      "career": "51-69",
-      "titles": 0,
-      "runner_ups": 0,
-      "lineup": [
-        {
-          "slot": "C",
-          "name": "Domantas Sabonis",
-          "rank": 17,
-          "value": 55.28,
-          "mu": 47.5
-        },
-        {
-          "slot": "PG",
-          "name": "Amen Thompson",
-          "rank": 22,
-          "value": 53.54,
-          "mu": 43.7
-        },
-        {
-          "slot": "SG",
-          "name": "Dejounte Murray",
-          "rank": 44,
-          "value": 46.51,
-          "mu": 40.9
-        },
-        {
-          "slot": "SF",
-          "name": "Jayson Tatum",
-          "rank": 8,
-          "value": 60.11,
-          "mu": 51.9
-        },
-        {
-          "slot": "PF",
-          "name": "Onyeka Okongwu",
-          "rank": 42,
-          "value": 46.87,
-          "mu": 37.9
-        },
-        {
-          "slot": "G",
-          "name": "De'Aaron Fox",
-          "rank": 49,
-          "value": 46.18,
-          "mu": 37.3
-        },
-        {
-          "slot": "F",
-          "name": "Julius Randle",
-          "rank": 48,
-          "value": 46.26,
-          "mu": 36.6
-        },
-        {
-          "slot": "UTIL",
-          "name": "Walker Kessler",
-          "rank": 45,
-          "value": 46.48,
-          "mu": 40.4
-        },
-        {
-          "slot": "UTIL",
-          "name": "Cameron Boozer",
-          "rank": 68,
-          "value": 43.31,
-          "mu": 35.8
-        },
-        {
-          "slot": "UTIL",
-          "name": "Ryan Rollins",
-          "rank": 75,
-          "value": 42.46,
-          "mu": 34.1
-        }
-      ],
-      "bench_top": [
-        "OG Anunoby",
-        "Jabari Smith Jr.",
-        "Paul George",
-        "Daniss Jenkins"
-      ],
-      "gaps": [],
-      "roster_score": 70.6,
-      "history_score": 29.1,
-      "results_score": 36.7,
-      "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
-      },
-      "score": 46.8,
+      "score": 47.7,
       "rank": 9,
-      "movement": 0,
-      "blurb": "Tatum and Sabonis are wasted assets on a 6-10 squad — 34% all-play says this roster is losing close games it shouldn't.",
-      "writeup": "Austin's 6-10 record and downward trend aren't the product of one bad week — De'Aaron Fox and Cameron Boozer are both out, stripping away two engines from a roster that already leans on Tatum and Sabonis to cover for it. A 51-69 career record says this manager has seen stretches like this before, but that history isn't buying wins right now. The minor draft-pick shuffle with CJ hasn't moved the needle either direction. Fox's return is the single biggest swing factor left on this roster.",
-      "headline": "Treading Water, Sinking Slowly"
+      "movement": -1,
+      "blurb": "A title-winning 80-40 career resume means nothing when you're 6-12 with a flex hole and Edwards isn't enough.",
+      "writeup": "Logan has a championship in the past and a 6-12 record in the present, dropping another spot with four starters — Edwards, Barnes, Jalen Williams, Keegan Murray — all out at once. The flex hole compounds an already thin lineup, and the Zion-for-Jalen-Williams trade with CJ looks worse every week Williams sits. There's real history here, 80-40 for his career, but none of it is showing up on the floor right now. This is what a rebuild looks like whether Logan wants to admit it or not.",
+      "headline": "A Title Team Unraveling, Fast"
     },
     {
       "roster_id": 4,
       "name": "Schu",
       "handle": "schuadam",
-      "record": "3-13",
+      "record": "3-15",
       "career": "19-101",
       "titles": 0,
       "runner_ups": 0,
@@ -1027,17 +1027,17 @@
       ],
       "roster_score": 35.1,
       "history_score": 10.0,
-      "results_score": 29.6,
+      "results_score": 28.4,
       "weights": {
         "roster": 0.308,
         "history": 0.042,
         "results": 0.65
       },
-      "score": 30.5,
+      "score": 29.7,
       "rank": 10,
       "movement": 0,
-      "blurb": "19-101 career and 3-13 this year with LeBron and Flagg still can't escape the basement — the flex hole is the least of Schu's problems.",
-      "writeup": "Schu is 3-13, trending down, and sitting last in the league with a flex hole and four starters compromised — Johnson and Holmgren out, Irving and Lillard banged up. The Peter trade that brought back Jaylen Brown and Fred VanVleet for DeRozan, Daniels, Maluach, and a 2028 first was a step toward retooling, but a 19-101 career record says this rebuild has a long way left to run. Cooper Flagg and Evan Mobley are the actual building blocks here, not the aging vets filling out the rest of the lineup. The next move is whether Schu sells the rest of this roster or waits it out.",
+      "blurb": "3-15, 25% all-play, a flex hole, and a 19-101 career mark — Cooper Flagg is the only reason to watch this team.",
+      "writeup": "Schu is 3-15, trending down, and dead last with a career mark of 19-101 that makes this season look like the continuation of a pattern rather than a blip. Four starters are out — Johnson, Holmgren, Irving, Lillard — and the Peter trade that sent out DeMar DeRozan, Dyson Daniels, Khaman Maluach and a 2028 first for Jaylen Brown and Fred VanVleet already looks like a mistake watching Peter climb the board. Evan Mobley and Cooper Flagg are the actual foundation here if anything is. The only reasonable goal left this season is finding out which of these young pieces are real.",
       "headline": "Last Place, Longest Rebuild"
     }
   ]
