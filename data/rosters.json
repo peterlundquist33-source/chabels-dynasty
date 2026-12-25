@@ -42,7 +42,7 @@
           "team": "OKC",
           "age": 32,
           "number": 9,
-          "injury": "Out",
+          "injury": null,
           "id": "1801"
         },
         {
@@ -93,7 +93,7 @@
           "team": "POR",
           "age": 27,
           "number": 1,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2040"
         },
         {
@@ -106,7 +106,7 @@
           "team": "CHI",
           "age": 26,
           "number": 25,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2156"
         },
         {
@@ -145,7 +145,7 @@
           "team": "PHX",
           "age": 27,
           "number": 12,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2422"
         },
         {
@@ -329,7 +329,7 @@
           "team": "LAC",
           "age": 19,
           "number": 1,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4881"
         }
       ],
@@ -439,7 +439,7 @@
           "team": "NOP",
           "age": 26,
           "number": 1,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2054"
         },
         {
@@ -683,11 +683,11 @@
         "2157",
         "1637",
         "2564",
-        "2055",
-        "2054",
+        "2457",
+        "1946",
         "4888",
         "2726",
-        "2135",
+        "1830",
         "2722",
         "2580"
       ]
@@ -879,7 +879,7 @@
           "team": "MIN",
           "age": 24,
           "number": 24,
-          "injury": null,
+          "injury": "GTD",
           "id": "2306"
         },
         {
@@ -1026,7 +1026,7 @@
           "team": "DAL",
           "age": 34,
           "number": 11,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1054"
         },
         {
@@ -1054,7 +1054,7 @@
           "team": "PHI",
           "age": 41,
           "number": 23,
-          "injury": "Out",
+          "injury": "GTD",
           "id": "1362"
         },
         {
@@ -1652,9 +1652,9 @@
         "1081",
         "2714",
         "4864",
+        "4737",
         "2091",
-        "1585",
-        "2461"
+        "2255"
       ]
     },
     {
@@ -1671,7 +1671,7 @@
           "team": "TOR",
           "age": 31,
           "number": 19,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1718"
         },
         {
@@ -2000,9 +2000,9 @@
         }
       ],
       "starters": [
-        "2007",
-        "2181",
         "2301",
+        "2181",
+        "2086",
         "2143",
         "1752",
         "1924",
@@ -2143,7 +2143,7 @@
           "team": "DAL",
           "age": 28,
           "number": 3,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2233"
         },
         {
@@ -2184,7 +2184,7 @@
           "team": "MIN",
           "age": 26,
           "number": 8,
-          "injury": null,
+          "injury": "Out",
           "id": "2303"
         },
         {
@@ -2388,7 +2388,7 @@
           "team": "DEN",
           "age": 37,
           "number": 10,
-          "injury": null,
+          "injury": "Out",
           "id": "1321"
         },
         {
@@ -2453,7 +2453,7 @@
           "team": "LAL",
           "age": 27,
           "number": 77,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1970"
         },
         {
@@ -2553,7 +2553,7 @@
           "team": "DET",
           "age": 23,
           "number": 0,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2438"
         },
         {
@@ -2739,7 +2739,7 @@
           "team": "GSW",
           "age": 38,
           "number": 30,
-          "injury": null,
+          "injury": "GTD",
           "id": "1085"
         },
         {
@@ -2764,7 +2764,7 @@
           "team": "WAS",
           "age": 33,
           "number": 23,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1272"
         },
         {
@@ -2985,7 +2985,7 @@
           "team": "CHA",
           "age": 24,
           "number": 14,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2474"
         },
         {
@@ -3025,7 +3025,7 @@
           "team": "ORL",
           "age": 21,
           "number": 11,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4765"
         },
         {
@@ -3038,7 +3038,7 @@
           "team": "CHI",
           "age": 20,
           "number": 8,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4862"
         },
         {
@@ -3199,7 +3199,7 @@
           "team": "MIN",
           "age": 29,
           "number": 0,
-          "injury": null,
+          "injury": "GTD",
           "id": "1964"
         },
         {
