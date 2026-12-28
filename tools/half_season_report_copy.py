@@ -3,15 +3,8 @@
 
 Every number in this file is lifted from data/half-season-report.json, which
 tools/half_season_report.py builds (via tools/quarter_report.build()) from
-data/standings.json, data/projections-preseason-2026.json (the PINNED Sept
-2026 preseason snapshot — see quarter_report.py's docstring for why this is
-deliberately not the live-refreshed data/projections.json) and Sleeper's real
-2026 season-aggregate stats. The one exception is the win-now
-roster_score/correlation callout in STANDINGS, which comes from
-data/power.json and therefore DOES track the live-refreshed
-data/projections.json — that's the number this file's own checks (below)
-don't cover and that needs re-checking by hand whenever projections.json is
-refreshed. tools/check-half-season-report.py re-derives all of
+data/standings.json, data/projections.json and Sleeper's real 2026
+season-aggregate stats. tools/check-half-season-report.py re-derives all of
 them independently and fails loudly on a mismatch — so if a number here is
 wrong, the check script says so instead of the page shipping it.
 
@@ -72,15 +65,14 @@ not the rookie class. Our Lock-In power model's <strong>roster_score</strong>
 values every rostered player at his weekly ceiling and sums the best 16 on
 the roster &mdash; a read on the whole roster as it stands today, not this
 year's draft picks. Set against actual wins, it comes out to <strong>r =
-+0.4689</strong> &mdash; a real, moderate signal, and by a wide margin the
-strongest link between any grade we've run this season and the actual
-standings. <strong>Schommer</strong> owns the single best win-now roster in
-the league (<strong>90.6</strong>) and is <strong>11-9</strong>.
-<strong>Kaleb</strong>, who's spent the year near the bottom of nearly every
-column, now owns the single worst win-now roster score in the league too
-(<strong>42.5</strong>) at <strong>7-13</strong>. Twenty games in, roster
-talent is finally explaining more of who's winning than the rookie class
-ever did &mdash; just not perfectly.</p>
++0.0397</strong> &mdash; essentially zero, and if anything a hair weaker than
+the correlation it replaces. <strong>Christian/Mitch</strong> owns the single
+best win-now roster in the league (<strong>80.6</strong>) and is
+<strong>9-11</strong>. <strong>CJ</strong>, who carried the league's
+second-worst draft grade, now owns the single worst win-now roster score in
+the league (<strong>33.7</strong>) &mdash; and is tied for the league's best
+record at <strong>14-6</strong>. Twenty games in, roster talent isn't
+explaining who's winning any better than the rookie class was.</p>
 
 <p style="font-size:0.8rem;color:var(--text-3);font-style:italic;">Aside, for
 the record: the 2026-draft-grade-to-wins correlation we led with at the
@@ -95,17 +87,16 @@ lifting in their first season.</p>
 <p><strong>Christian/Mitch</strong>'s A+ (91.8) sits at <strong>9-11</strong>,
 up three wins since the quarter report (6-8 to 9-11), and still dead last in
 production-versus-projection (<strong>&minus;61.0</strong>) despite the
-league's best draft grade on paper. The two teams that bookended the draft board
+league's best roster on paper. The two teams that bookended the draft board
 at the quarter mark are still, by this report's more honest measure,
 bookending the league too.</p>
 
 <p><strong>Peter</strong> is outscoring the entire league:
 <strong>5050.5</strong> points for, the most of any roster, good for a share
 of the league's best record at <strong>14-6</strong> (tied with CJ). His
-win-now roster score (<strong>51.4</strong>) is back of the pack, seventh in
-the league &mdash; the one real outlier against a correlation that otherwise
-holds up, a record this good from a roster the model likes this little. He
-also carries one of the league's deeper nets in the red, the fourth-worst
+win-now roster score (<strong>62.7</strong>) is middle of the pack, sixth in
+the league, which makes that record even harder to explain by talent alone.
+He also carries one of the league's deeper nets in the red, the fourth-worst
 (<strong>&minus;50.6</strong>) and, same as the quarter report, not one
 qualifying overperformer. Alperen &#350;eng&uuml;n's +5.54 is still the best
 mark on the roster.</p>

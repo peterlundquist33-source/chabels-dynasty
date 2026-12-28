@@ -41,10 +41,8 @@
       "pf": 5050.5,
       "pa": 4806.5,
       "record": "14-6",
-      "power_rank": 4,
-      "gaps": [
-        "flex"
-      ],
+      "power_rank": 1,
+      "gaps": [],
       "lineup": [
         {
           "slot": "C",
@@ -60,7 +58,7 @@
         },
         {
           "slot": "SF",
-          "name": "Brandon Miller"
+          "name": "Kon Knueppel"
         },
         {
           "slot": "PF",
@@ -68,7 +66,7 @@
         },
         {
           "slot": "G",
-          "name": "Ajay Mitchell"
+          "name": "Brandon Miller"
         },
         {
           "slot": "F",
@@ -76,11 +74,11 @@
         },
         {
           "slot": "UTIL",
-          "name": "Jalen Smith"
+          "name": "Zach Edey"
         },
         {
           "slot": "UTIL",
-          "name": "Collin Gillespie"
+          "name": "Ja Morant"
         },
         {
           "slot": "UTIL",
@@ -487,7 +485,7 @@
       ],
       "net_qualifying": -50.6,
       "n_qualifying": 15,
-      "net_starters": -6.9,
+      "net_starters": -19.0,
       "n_starters_qualifying": 9
     },
     {
@@ -499,40 +497,40 @@
       "pf": 4943.5,
       "pa": 4608.5,
       "record": "14-6",
-      "power_rank": 1,
+      "power_rank": 5,
       "gaps": [],
       "lineup": [
         {
           "slot": "C",
-          "name": "Joel Embiid"
+          "name": "Kel'el Ware"
         },
         {
           "slot": "PG",
-          "name": "Stephon Castle"
+          "name": "Derrick White"
         },
         {
           "slot": "SG",
-          "name": "Keyonte George"
+          "name": "Nickeil Alexander-Walker"
         },
         {
           "slot": "SF",
-          "name": "Jaden McDaniels"
-        },
-        {
-          "slot": "PF",
           "name": "Zion Williamson"
         },
         {
+          "slot": "PF",
+          "name": "Jaden McDaniels"
+        },
+        {
           "slot": "G",
-          "name": "Cedric Coward"
+          "name": "Immanuel Quickley"
         },
         {
           "slot": "F",
-          "name": "Anthony Black"
+          "name": "Stephon Castle"
         },
         {
           "slot": "UTIL",
-          "name": "Immanuel Quickley"
+          "name": "Keyonte George"
         },
         {
           "slot": "UTIL",
@@ -540,7 +538,7 @@
         },
         {
           "slot": "UTIL",
-          "name": "Derrick White"
+          "name": "Neemias Queta"
         }
       ],
       "players": [
@@ -944,7 +942,7 @@
       ],
       "net_qualifying": -4.6,
       "n_qualifying": 17,
-      "net_starters": 17.2,
+      "net_starters": -5.0,
       "n_starters_qualifying": 10
     },
     {
@@ -956,10 +954,8 @@
       "pf": 4848.0,
       "pa": 4775.5,
       "record": "13-7",
-      "power_rank": 5,
-      "gaps": [
-        "forward"
-      ],
+      "power_rank": 2,
+      "gaps": [],
       "lineup": [
         {
           "slot": "C",
@@ -967,11 +963,11 @@
         },
         {
           "slot": "PG",
-          "name": "Davion Mitchell"
+          "name": "Tyrese Haliburton"
         },
         {
           "slot": "SG",
-          "name": "Deni Avdija"
+          "name": "Desmond Bane"
         },
         {
           "slot": "SF",
@@ -979,27 +975,27 @@
         },
         {
           "slot": "PF",
-          "name": "Alex Sarr"
+          "name": "Jaren Jackson Jr."
         },
         {
           "slot": "G",
-          "name": "Desmond Bane"
+          "name": "Darius Garland"
         },
         {
           "slot": "F",
-          "name": "John Collins"
+          "name": "Lauri Markkanen"
         },
         {
           "slot": "UTIL",
-          "name": "Jarrett Allen"
-        },
-        {
-          "slot": "UTIL",
-          "name": "Darius Garland"
+          "name": "Deni Avdija"
         },
         {
           "slot": "UTIL",
           "name": "Tyler Herro"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Jarrett Allen"
         }
       ],
       "players": [
@@ -1468,7 +1464,7 @@
       ],
       "net_qualifying": -35.2,
       "n_qualifying": 18,
-      "net_starters": 9.3,
+      "net_starters": -15.5,
       "n_starters_qualifying": 9
     },
     {
@@ -1480,12 +1476,14 @@
       "pf": 4871.5,
       "pa": 4898.0,
       "record": "12-8",
-      "power_rank": 2,
-      "gaps": [],
+      "power_rank": 4,
+      "gaps": [
+        "flex"
+      ],
       "lineup": [
         {
           "slot": "C",
-          "name": "Yaxel Lendeborg"
+          "name": "Ivica Zubac"
         },
         {
           "slot": "PG",
@@ -1493,15 +1491,15 @@
         },
         {
           "slot": "SG",
-          "name": "Devin Booker"
+          "name": "Josh Giddey"
         },
         {
           "slot": "SF",
-          "name": "Kyshawn George"
+          "name": "Kawhi Leonard"
         },
         {
           "slot": "PF",
-          "name": "Wendell Carter Jr."
+          "name": "RJ Barrett"
         },
         {
           "slot": "G",
@@ -1517,11 +1515,11 @@
         },
         {
           "slot": "UTIL",
-          "name": "Ayo Dosunmu"
+          "name": "Devin Booker"
         },
         {
           "slot": "UTIL",
-          "name": "Josh Giddey"
+          "name": "Andrew Nembhard"
         }
       ],
       "players": [
@@ -1951,8 +1949,8 @@
       ],
       "net_qualifying": -29.8,
       "n_qualifying": 18,
-      "net_starters": 8.5,
-      "n_starters_qualifying": 10
+      "net_starters": -38.0,
+      "n_starters_qualifying": 9
     },
     {
       "roster_id": 3,
@@ -1972,15 +1970,15 @@
         },
         {
           "slot": "PG",
-          "name": "Darius Acuff Jr."
+          "name": "Payton Pritchard"
         },
         {
           "slot": "SG",
-          "name": "Ausar Thompson"
+          "name": "Brandon Ingram"
         },
         {
           "slot": "SF",
-          "name": "Michael Porter Jr."
+          "name": "Josh Hart"
         },
         {
           "slot": "PF",
@@ -1988,11 +1986,11 @@
         },
         {
           "slot": "G",
-          "name": "Zach LaVine"
+          "name": "Ausar Thompson"
         },
         {
           "slot": "F",
-          "name": "Devin Vassell"
+          "name": "Zach LaVine"
         },
         {
           "slot": "UTIL",
@@ -2004,7 +2002,7 @@
         },
         {
           "slot": "UTIL",
-          "name": "Jonathan Kuminga"
+          "name": "Michael Porter Jr."
         }
       ],
       "players": [
@@ -2394,7 +2392,7 @@
       "ghosts": [],
       "net_qualifying": -49.8,
       "n_qualifying": 17,
-      "net_starters": 6.5,
+      "net_starters": -34.3,
       "n_starters_qualifying": 10
     },
     {
@@ -2407,15 +2405,11 @@
       "pa": 4499.5,
       "record": "9-11",
       "power_rank": 6,
-      "gaps": [
-        "shooting guard",
-        "small forward",
-        "flex"
-      ],
+      "gaps": [],
       "lineup": [
         {
           "slot": "C",
-          "name": "Bam Adebayo"
+          "name": "Anthony Davis"
         },
         {
           "slot": "PG",
@@ -2423,15 +2417,15 @@
         },
         {
           "slot": "SG",
-          "name": "Tre Jones"
+          "name": "CJ McCollum"
         },
         {
           "slot": "SF",
-          "name": "Grayson Allen"
+          "name": "Andrew Wiggins"
         },
         {
           "slot": "PF",
-          "name": "Anthony Davis"
+          "name": "Bam Adebayo"
         },
         {
           "slot": "G",
@@ -2439,7 +2433,7 @@
         },
         {
           "slot": "F",
-          "name": "Moussa Diabat\u00e9"
+          "name": "Caleb Wilson"
         },
         {
           "slot": "UTIL",
@@ -2451,7 +2445,7 @@
         },
         {
           "slot": "UTIL",
-          "name": "Derik Queen"
+          "name": "Coby White"
         }
       ],
       "players": [
@@ -2881,7 +2875,7 @@
       ],
       "net_qualifying": -61.0,
       "n_qualifying": 19,
-      "net_starters": -12.2,
+      "net_starters": -39.0,
       "n_starters_qualifying": 10
     },
     {
@@ -2894,7 +2888,9 @@
       "pa": 4345.5,
       "record": "8-12",
       "power_rank": 7,
-      "gaps": [],
+      "gaps": [
+        "flex"
+      ],
       "lineup": [
         {
           "slot": "C",
@@ -2902,7 +2898,7 @@
         },
         {
           "slot": "PG",
-          "name": "Tyrese Maxey"
+          "name": "Anthony Edwards"
         },
         {
           "slot": "SG",
@@ -2914,15 +2910,15 @@
         },
         {
           "slot": "PF",
-          "name": "Ace Bailey"
+          "name": "Jalen Williams"
         },
         {
           "slot": "G",
-          "name": "Anthony Edwards"
+          "name": "Tyrese Maxey"
         },
         {
           "slot": "F",
-          "name": "Collin Murray-Boyles"
+          "name": "Matas Buzelis"
         },
         {
           "slot": "UTIL",
@@ -2930,11 +2926,11 @@
         },
         {
           "slot": "UTIL",
-          "name": "Matas Buzelis"
+          "name": "Keegan Murray"
         },
         {
           "slot": "UTIL",
-          "name": "Paul Reed"
+          "name": "Collin Murray-Boyles"
         }
       ],
       "players": [
@@ -3363,8 +3359,8 @@
       ],
       "net_qualifying": -53.9,
       "n_qualifying": 16,
-      "net_starters": -14.1,
-      "n_starters_qualifying": 9
+      "net_starters": -33.2,
+      "n_starters_qualifying": 8
     },
     {
       "roster_id": 10,
@@ -3388,7 +3384,7 @@
         },
         {
           "slot": "SG",
-          "name": "Paul George"
+          "name": "Dejounte Murray"
         },
         {
           "slot": "SF",
@@ -3396,15 +3392,15 @@
         },
         {
           "slot": "PF",
-          "name": "Julius Randle"
+          "name": "Onyeka Okongwu"
         },
         {
           "slot": "G",
-          "name": "Daniss Jenkins"
+          "name": "De'Aaron Fox"
         },
         {
           "slot": "F",
-          "name": "Onyeka Okongwu"
+          "name": "Julius Randle"
         },
         {
           "slot": "UTIL",
@@ -3412,11 +3408,11 @@
         },
         {
           "slot": "UTIL",
-          "name": "Jabari Smith Jr."
+          "name": "Cameron Boozer"
         },
         {
           "slot": "UTIL",
-          "name": "OG Anunoby"
+          "name": "Ryan Rollins"
         }
       ],
       "players": [
@@ -3805,7 +3801,7 @@
       "ghosts": [],
       "net_qualifying": -54.9,
       "n_qualifying": 16,
-      "net_starters": -17.1,
+      "net_starters": -50.9,
       "n_starters_qualifying": 10
     },
     {
@@ -3818,11 +3814,13 @@
       "pa": 4794.5,
       "record": "7-13",
       "power_rank": 9,
-      "gaps": [],
+      "gaps": [
+        "flex"
+      ],
       "lineup": [
         {
           "slot": "C",
-          "name": "Daniel Gafford"
+          "name": "Jalen Duren"
         },
         {
           "slot": "PG",
@@ -3830,11 +3828,11 @@
         },
         {
           "slot": "SG",
-          "name": "Cam Spencer"
+          "name": "Trey Murphy III"
         },
         {
           "slot": "SF",
-          "name": "Dylan Harper"
+          "name": "Jaylen Brown"
         },
         {
           "slot": "PF",
@@ -3846,11 +3844,7 @@
         },
         {
           "slot": "F",
-          "name": "Trey Murphy III"
-        },
-        {
-          "slot": "UTIL",
-          "name": "Mark Williams"
+          "name": "Dylan Harper"
         },
         {
           "slot": "UTIL",
@@ -3858,7 +3852,11 @@
         },
         {
           "slot": "UTIL",
-          "name": "Jaylen Brown"
+          "name": "Mark Williams"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Saddiq Bey"
         }
       ],
       "players": [
@@ -4314,8 +4312,8 @@
       ],
       "net_qualifying": -35.7,
       "n_qualifying": 15,
-      "net_starters": -12.7,
-      "n_starters_qualifying": 8
+      "net_starters": -27.8,
+      "n_starters_qualifying": 7
     },
     {
       "roster_id": 4,
@@ -4327,11 +4325,13 @@
       "pa": 4800.0,
       "record": "4-16",
       "power_rank": 10,
-      "gaps": [],
+      "gaps": [
+        "flex"
+      ],
       "lineup": [
         {
           "slot": "C",
-          "name": "Pascal Siakam"
+          "name": "Evan Mobley"
         },
         {
           "slot": "PG",
@@ -4339,7 +4339,7 @@
         },
         {
           "slot": "SG",
-          "name": "AJ Dybantsa"
+          "name": "Mikal Bridges"
         },
         {
           "slot": "SF",
@@ -4347,7 +4347,7 @@
         },
         {
           "slot": "PF",
-          "name": "Evan Mobley"
+          "name": "Pascal Siakam"
         },
         {
           "slot": "G",
@@ -4355,19 +4355,19 @@
         },
         {
           "slot": "F",
+          "name": "Chet Holmgren"
+        },
+        {
+          "slot": "UTIL",
           "name": "Miles Bridges"
         },
         {
           "slot": "UTIL",
-          "name": "Jeremiah Fears"
-        },
-        {
-          "slot": "UTIL",
-          "name": "Fred VanVleet"
-        },
-        {
-          "slot": "UTIL",
           "name": "Kyrie Irving"
+        },
+        {
+          "slot": "UTIL",
+          "name": "Damian Lillard"
         }
       ],
       "players": [
@@ -4745,8 +4745,8 @@
       ],
       "net_qualifying": -7.9,
       "n_qualifying": 13,
-      "net_starters": -1.5,
-      "n_starters_qualifying": 10
+      "net_starters": -24.6,
+      "n_starters_qualifying": 9
     }
   ],
   "trades": [
