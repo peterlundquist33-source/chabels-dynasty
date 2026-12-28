@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Half Season Report &mdash; Chabels Dynasty</title>
+  <meta name="description" content="The halfway point of the 2026-27 Chabels Dynasty season: every team's real over- and underperformers measured against their preseason projections, all six trades of the season re-graded, and the preseason preview held to account at week 10.">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=20261202a">
+<style>
+.hs-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.5rem;}
+@media(max-width:820px){.hs-grid{grid-template-columns:1fr;}}
+.hs-card{background:var(--surface);border:var(--hair);border-radius:14px;padding:1rem 1.1rem;}
+.hs-head{display:flex;align-items:baseline;gap:0.6rem;flex-wrap:wrap;margin-bottom:0.15rem;}
+.hs-team{flex:1;font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--text);}
+.hs-rec{font-family:var(--font-mono);font-size:0.9rem;font-weight:600;color:var(--accent-bright);}
+.hs-meta{font-size:0.68rem;color:var(--text-3);font-family:var(--font-mono);letter-spacing:0.03em;margin-bottom:0.8rem;}
+.hs-meta b{color:var(--text-2);}
+.hs-ledger{margin:0.9rem 0 0.2rem;border-top:1px dashed var(--surface-3);padding-top:0.7rem;}
+.hs-ledger-h{font-size:0.62rem;text-transform:uppercase;letter-spacing:0.09em;color:var(--text-3);margin-bottom:0.35rem;}
+.hs-ledger-h.pos{color:var(--pos);} .hs-ledger-h.neg{color:var(--neg);}
+.hs-row{display:flex;align-items:baseline;gap:0.5rem;font-size:0.76rem;padding:0.2rem 0;border-bottom:1px solid rgba(43,49,61,.5);}
+.hs-row:last-child{border-bottom:0;}
+.hs-row .nm{flex:1;color:var(--text);min-width:9rem;}
+.hs-row .num{font-family:var(--font-mono);font-size:0.72rem;color:var(--text-2);white-space:nowrap;}
+.hs-row .d{font-family:var(--font-mono);font-size:0.72rem;font-weight:600;white-space:nowrap;min-width:3.6rem;text-align:right;}
+.hs-row .d.pos{color:var(--pos);} .hs-row .d.neg{color:var(--neg);}
+.hs-none{font-size:0.74rem;color:var(--text-3);font-style:italic;padding:0.2rem 0;}
+.hs-trade{background:var(--surface);border:var(--hair);border-left:2px solid var(--accent);border-radius:var(--r);padding:1.1rem 1.3rem;margin-bottom:1rem;}
+.hs-trade-h{display:flex;align-items:baseline;gap:0.7rem;flex-wrap:wrap;margin-bottom:0.2rem;}
+.hs-trade-n{font-family:var(--font-mono);font-size:0.7rem;color:var(--accent);letter-spacing:0.08em;}
+.hs-trade-t{font-family:var(--font-display);font-size:1.15rem;font-weight:600;color:var(--text);flex:1;}
+.hs-trade-d{font-family:var(--font-mono);font-size:0.68rem;color:var(--text-3);}
+.hs-sides{display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;margin:0.8rem 0;}
+@media(max-width:720px){.hs-sides{grid-template-columns:1fr;}}
+.hs-side{background:var(--bg-2);border:var(--hair);border-radius:var(--r-sm);padding:0.7rem 0.85rem;}
+.hs-side-h{font-size:0.66rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-3);margin-bottom:0.4rem;}
+.hs-side-h b{color:var(--accent-bright);text-transform:none;letter-spacing:0.02em;font-size:0.85rem;}
+.hs-asset{font-size:0.76rem;color:var(--text-2);padding:0.12rem 0;}
+.hs-asset .pick{font-family:var(--font-mono);font-size:0.7rem;color:var(--text-3);}
+.hs-asset .now{font-family:var(--font-mono);font-size:0.68rem;color:var(--text-3);}
+.hs-rc{width:100%;}
+.hs-rc .verdict{font-family:var(--font-display);font-size:1.5rem;font-weight:700;line-height:1;}
+.article-body{margin-top:0.75rem;font-size:0.82rem;line-height:1.6;color:var(--text-2);}
+.article-body .lead{color:var(--text);font-size:0.88rem;margin-bottom:0.7rem;}
+.article-body p{margin-bottom:0.7rem;}
+.article-body p:last-child{margin-bottom:0;}
+.hs-method{font-size:0.74rem;line-height:1.6;color:var(--text-3);}
+.hs-method b{color:var(--text-2);}
+.hs-method code{font-family:var(--font-mono);font-size:0.95em;color:var(--accent-bright);}
+</style>
+</head>
+<body>
+
+  <div id="site-nav"></div>
+
+  <section class="page-header">
+    <h1><span class="gold">HALF SEASON</span> REPORT</h1>
+    <p>Week 10. Eighteen games played, twenty-two to go &mdash; the actual
+       midpoint of the 20-week regular season. Every roster measured against
+       its own preseason projection again, now that the sample is twice as
+       large as it was at the
+       <a href="quarter-report.html" style="color:var(--gold-light);">quarter mark</a>.</p>
+  </section>
+  <section class="section">
+    <h2 class="section-title">The Lead</h2>
+    <div class="gold-line"></div>
+    <div class="article-body" style="max-width:74ch;">
+<p class="lead">Eighteen of forty games are in the books for every roster
+&mdash; the actual midpoint of the 20-week regular season &mdash; and the
+finding that framed the quarter report has only hardened. At the quarter mark,
+nine of ten teams were scoring under their own preseason forecast. Eighteen
+games in, it's all ten.</p>
+
+<p>The biggest mover is the team that was supposed to be proving the opposite
+point. Nolan was the only team in the league beating its own forecast at the
+quarter mark, up <strong>+9.5</strong> combined. Eighteen games in, Nolan is
+<strong>&minus;35.2</strong> &mdash; the single largest swing of any team in
+the league &mdash; after Jaren Jackson Jr.'s <strong>&minus;15.34</strong>
+became the worst miss on the roster. Nolan is still 13-5. The forecast just
+caught up with the record instead of the other way around.</p>
+
+<p>CJ remains the flattest team in the league relative to expectation
+(<strong>&minus;4.6</strong>, same as it was at the quarter mark) and has
+turned that into a share of first place and the best point differential in
+the league by a wide margin. Christian/Mitch still owns the worst net in the
+league (<strong>&minus;61.0</strong>, worse than the &minus;57.9 it carried at
+week 8) despite climbing from 6-8 to 9-9. Nobody is above water. Some teams
+are just closer to the surface than others.</p>
+</div>
+  </section>
+  <section class="section">
+    <h2 class="section-title">Standings Check-In</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Records and points straight from the league. <b>Grade</b> is that team's 2026 rookie-class grade from our own draft board. <b>Net vs proj</b> sums every qualifying player's per-game fantasy output minus his preseason projection &mdash; one number for how far a roster is from the season it was forecast to have.</p>
+    <div class="table-scroll"><table class="data-table">
+      <thead><tr><th>#</th><th>Team</th><th>Rec</th><th>PF</th><th>PA</th><th>Diff</th><th>Draft grade</th><th>Net vs proj</th></tr></thead>
+      <tbody><tr><td>1</td><td class="strong">Nolan</td><td>13-5</td><td>4470.0</td><td>4351.5</td><td>+118.5</td><td>B- <span style="color:var(--text-3)">(52.5)</span></td><td class="neg" style="color:var(--neg)">-35.2</td></tr><tr><td>2</td><td class="strong">CJ</td><td>13-5</td><td>4405.5</td><td>4065.5</td><td>+340.0</td><td>C- <span style="color:var(--text-3)">(32.2)</span></td><td class="neg" style="color:var(--neg)">-4.6</td></tr><tr><td>3</td><td class="strong">Peter</td><td>12-6</td><td>4507.5</td><td>4268.5</td><td>+239.0</td><td>B+ <span style="color:var(--text-3)">(70.4)</span></td><td class="neg" style="color:var(--neg)">-50.6</td></tr><tr><td>4</td><td class="strong">Noah</td><td>10-8</td><td>4359.5</td><td>4406.5</td><td>-47.0</td><td>B- <span style="color:var(--text-3)">(50.5)</span></td><td class="neg" style="color:var(--neg)">-29.8</td></tr><tr><td>5</td><td class="strong">Schommer</td><td>10-8</td><td>4347.5</td><td>4368.0</td><td>-20.5</td><td>B+ <span style="color:var(--text-3)">(70.3)</span></td><td class="neg" style="color:var(--neg)">-49.8</td></tr><tr><td>6</td><td class="strong">Christian/Mitch</td><td>9-9</td><td>4237.0</td><td>4022.5</td><td>+214.5</td><td>A+ <span style="color:var(--text-3)">(91.8)</span></td><td class="neg" style="color:var(--neg)">-61.0</td></tr><tr><td>7</td><td class="strong">Austin</td><td>7-11</td><td>4034.5</td><td>4184.5</td><td>-150.0</td><td>B+ <span style="color:var(--text-3)">(68.8)</span></td><td class="neg" style="color:var(--neg)">-54.9</td></tr><tr><td>8</td><td class="strong">Kaleb</td><td>7-11</td><td>4014.0</td><td>4339.5</td><td>-325.5</td><td>C <span style="color:var(--text-3)">(36.8)</span></td><td class="neg" style="color:var(--neg)">-35.7</td></tr><tr><td>9</td><td class="strong">Logan</td><td>6-12</td><td>3997.0</td><td>3954.5</td><td>+42.5</td><td>D+ <span style="color:var(--text-3)">(20.6)</span></td><td class="neg" style="color:var(--neg)">-58.1</td></tr><tr><td>10</td><td class="strong">Schu</td><td>3-15</td><td>3985.0</td><td>4396.5</td><td>-411.5</td><td>B+ <span style="color:var(--text-3)">(66.0)</span></td><td class="neg" style="color:var(--neg)">-7.9</td></tr></tbody>
+    </table></div>
+    <div class="article-body" style="max-width:74ch;">
+<p class="lead">We ran the correlation between 2026 draft grade and wins at
+the quarter mark and got <strong>r = &minus;0.002</strong> &mdash;
+statistically zero. Eighteen games later it's <strong>r = +0.003</strong>.
+Still zero. It just crossed to the other side of it on the way.</p>
+
+<p><strong>Christian/Mitch</strong>'s A+ (91.8) sits at <strong>9-9</strong>,
+up four games since the quarter report, and still dead last in
+production-versus-projection (<strong>&minus;61.0</strong>). <strong>CJ</strong>'s
+C&minus; (32.2) &mdash; the second-worst grade in the league &mdash; is now
+tied for the league's best record. The two teams that bookend the draft board
+are still the two teams that bookend this report.</p>
+
+<p><strong>Peter</strong> is outscoring the entire league: <strong>4507.5</strong>
+points for, the most of any roster, good for <strong>12-6</strong> and third
+place. He also carries the second-worst net in the field
+(<strong>&minus;50.6</strong>) and, same as the quarter report, not one
+qualifying overperformer. Alperen &#350;eng&uuml;n's +5.54 is still the best
+mark on the roster.</p>
+
+<p>And <strong>Logan</strong>, still last or second-last in nearly every
+column that matters, has quietly allowed fewer points than anyone in the
+league (<strong>3954.5</strong>) while sitting at <strong>6-12</strong>. The
+league's worst offense belongs to <strong>Schu</strong> (3985.0, 3-15); its
+stingiest defense belongs to a team buried in the bottom third of the
+standings. Points allowed and the standings are not telling the same story
+either.</p>
+</div>
+  </section>
+  <section class="section">
+    <h2 class="section-title">Team by Team</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">Every number below is a real per-game fantasy average in this league's scoring, set against that player's preseason per-game projection in the same scoring. A player needs 10 games played to appear at all; overperformers need a real production floor and underperformers a real preseason expectation, so nothing here rests on a short sample. Where a team has no standout, it says so.</p>
+    <div class="hs-grid">
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Nolan</div><div class="hs-rec">13-5</div></div>
+      <div class="hs-meta">PF <b>4470.0</b> &middot; PA <b>4351.5</b> &middot; power <b>#1</b> &middot; draft grade <b>B-</b> &middot; net vs proj <b>-35.2</b></div>
+      <div class="article-body">
+<p class="lead">The reversal of the season. Fourteen games ago Nolan was the
+only team in the league beating its own forecast. Eighteen games in, nobody
+is above water, and Nolan's own swing is the largest of any team in the
+league. Jaren Jackson Jr. has played just 11 games and produced
+<strong>24.21</strong> fantasy points a night against a <strong>39.55</strong>
+projection &mdash; a 15.34-point hole that alone outweighs almost everything
+else on this roster going right.</p>
+<p>Victor Wembanyama is still the headline: <strong>72.57</strong> a game
+against a <strong>61.30</strong> projection, still the highest actual output
+of any player in this league. Davion Mitchell is right behind at
+<strong>+11.38</strong> (<strong>38.53</strong> vs <strong>27.15</strong>)
+across 31 games, and Franz Wagner has joined the overperformer column at
+<strong>+6.98</strong>.</p>
+<p>Everywhere else has cooled. Kevin Porter Jr. (&minus;9.31), John Collins
+(&minus;8.32, over a full 31 games) and Darius Garland (&minus;7.40) are all
+underwater, and Tyrese Haliburton (8 games) and Cason Wallace (3 games),
+both still listed <strong>Out</strong>, remain largely unseen. Nolan is
+<strong>13-5</strong> anyway, tied for the league's best record.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Davion Mitchell</span><span class="num">38.53 vs 27.15 proj &middot; 31 GP</span><span class="d pos">+11.38</span></div><div class="hs-row"><span class="nm">Victor Wembanyama</span><span class="num">72.57 vs 61.30 proj &middot; 30 GP</span><span class="d pos">+11.27</span></div><div class="hs-row"><span class="nm">Franz Wagner</span><span class="num">47.23 vs 40.25 proj &middot; 23 GP</span><span class="d pos">+6.98</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Jaren Jackson Jr.</span><span class="num">24.21 vs 39.55 proj &middot; 11 GP</span><span class="d neg">-15.34</span></div><div class="hs-row"><span class="nm">Kevin Porter Jr.</span><span class="num">20.14 vs 29.45 proj &middot; 12 GP</span><span class="d neg">-9.31</span></div><div class="hs-row"><span class="nm">John Collins</span><span class="num">24.73 vs 33.05 proj &middot; 31 GP</span><span class="d neg">-8.32</span></div><div class="hs-row"><span class="nm">Darius Garland</span><span class="num">32.40 vs 39.80 proj &middot; 28 GP</span><span class="d neg">-7.40</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Tyrese Haliburton</span><span class="num">8 GP &middot; 47.85 proj &middot; Out</span><span class="d neg">&mdash;</span></div><div class="hs-row"><span class="nm">Cason Wallace</span><span class="num">3 GP &middot; 28.55 proj &middot; Out</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">CJ</div><div class="hs-rec">13-5</div></div>
+      <div class="hs-meta">PF <b>4405.5</b> &middot; PA <b>4065.5</b> &middot; power <b>#6</b> &middot; draft grade <b>C-</b> &middot; net vs proj <b>-4.6</b></div>
+      <div class="article-body">
+<p class="lead">Still the flattest roster in the league relative to
+expectation, and now with a share of first place to show for it. Thirteen
+wins, the best point differential in the league at <strong>+340.0</strong>
+&mdash; more than double anyone else's &mdash; built on a C&minus; draft
+grade.</p>
+<p>Cedric Coward is the only player clearing the bar in either direction:
+<strong>+6.28</strong> (<strong>37.23</strong> vs <strong>30.95</strong>)
+over 33 games. Derrick White is the one real miss, <strong>&minus;6.04</strong>
+(<strong>32.56</strong> vs <strong>38.60</strong>) across 29 games. Everyone
+else on this roster is within six points of forecast &mdash; exactly the
+profile of a team that hasn't needed a hero to win.</p>
+<p>Jimmy Butler III and Shaedon Sharpe are both still at zero games played,
+exactly as they were at the quarter mark &mdash; four more weeks, zero more
+appearances between them &mdash; and CJ hasn't needed either one.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Cedric Coward</span><span class="num">37.23 vs 30.95 proj &middot; 33 GP</span><span class="d pos">+6.28</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Derrick White</span><span class="num">32.56 vs 38.60 proj &middot; 29 GP</span><span class="d neg">-6.04</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Jimmy Butler III</span><span class="num">0 GP &middot; 36.50 proj &middot; Out</span><span class="d neg">&mdash;</span></div><div class="hs-row"><span class="nm">Shaedon Sharpe</span><span class="num">0 GP &middot; 25.60 proj &middot; Out</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Peter</div><div class="hs-rec">12-6</div></div>
+      <div class="hs-meta">PF <b>4507.5</b> &middot; PA <b>4268.5</b> &middot; power <b>#2</b> &middot; draft grade <b>B+</b> &middot; net vs proj <b>-50.6</b></div>
+      <div class="article-body">
+<p class="lead"><strong>12-6</strong>, the most points scored in the league
+(<strong>4507.5</strong>), and still not one player beating his preseason
+projection by six points a game. Dyson Daniels (<strong>+5.30</strong>) and
+Alperen &#350;eng&uuml;n (<strong>+5.54</strong>) are the closest anyone on
+this roster gets.</p>
+<p>The misses have only grown since the quarter report. Zach Edey:
+<strong>24.04</strong> against a <strong>37.20</strong> projection over 28
+games (<strong>&minus;13.16</strong>). Deandre Ayton: <strong>11.76</strong>
+against <strong>24.90</strong> over 25 games (<strong>&minus;13.14</strong>)
+&mdash; a top pick producing less than half his forecast, available all
+season. Reed Sheppard (&minus;9.06) and Allen Graves (&minus;7.27) pile on.</p>
+<p>Giannis Antetokounmpo is at <strong>59.64</strong> against a
+<strong>65.85</strong> projection &mdash; still the fourth-highest actual
+output in the league, behind Wembanyama, Jokić and Dončić, the same order as
+the quarter report. A great player having a very good season, on a team
+that's somehow still outscoring everyone anyway.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-none">No qualifying overperformer. Best mark: &#350;eng&uuml;n, +5.54.</div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Zach Edey</span><span class="num">24.04 vs 37.20 proj &middot; 28 GP</span><span class="d neg">-13.16</span></div><div class="hs-row"><span class="nm">Deandre Ayton</span><span class="num">11.76 vs 24.90 proj &middot; 25 GP</span><span class="d neg">-13.14</span></div><div class="hs-row"><span class="nm">Reed Sheppard</span><span class="num">19.54 vs 28.60 proj &middot; 28 GP</span><span class="d neg">-9.06</span></div><div class="hs-row"><span class="nm">Allen Graves</span><span class="num">15.73 vs 23.00 proj &middot; 31 GP</span><span class="d neg">-7.27</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Kon Knueppel</span><span class="num">1 GP &middot; 34.10 proj &middot; Out</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Noah</div><div class="hs-rec">10-8</div></div>
+      <div class="hs-meta">PF <b>4359.5</b> &middot; PA <b>4406.5</b> &middot; power <b>#5</b> &middot; draft grade <b>B-</b> &middot; net vs proj <b>-29.8</b></div>
+      <div class="article-body">
+<p class="lead"><strong>10-8</strong>, propped up by the same names that
+saved the quarter report. Yaxel Lendeborg, his own 1.10 rookie, is now tied
+for the single biggest overperformer in the league: <strong>+14.03</strong>
+(<strong>36.83</strong> vs <strong>22.80</strong>) across 32 games.</p>
+<p>Ayo Dosunmu (<strong>+7.46</strong>) and Kyshawn George
+(<strong>+7.42</strong>) round out a trio the preview filed under "depth at
+best." The top of the roster is still the problem: Josh Giddey
+(<strong>34.77</strong> vs <strong>45.80</strong>), Ivica Zubac
+(<strong>30.59</strong> vs <strong>41.45</strong>), Trae Young
+(<strong>&minus;7.97</strong> across 33 games) and Scoot Henderson &mdash;
+acquired in April for a pick upgrade &mdash; still short of his forecast at
+<strong>17.09</strong> against <strong>24.75</strong> over 32 games.</p>
+<p>Kawhi Leonard (2 games, still <strong>Out</strong>) is the one real
+unknown left on this roster.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Yaxel Lendeborg</span><span class="num">36.83 vs 22.80 proj &middot; 32 GP</span><span class="d pos">+14.03</span></div><div class="hs-row"><span class="nm">Ayo Dosunmu</span><span class="num">34.26 vs 26.80 proj &middot; 33 GP</span><span class="d pos">+7.46</span></div><div class="hs-row"><span class="nm">Kyshawn George</span><span class="num">35.22 vs 27.80 proj &middot; 31 GP</span><span class="d pos">+7.42</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Josh Giddey</span><span class="num">34.77 vs 45.80 proj &middot; 29 GP</span><span class="d neg">-11.03</span></div><div class="hs-row"><span class="nm">Ivica Zubac</span><span class="num">30.59 vs 41.45 proj &middot; 27 GP</span><span class="d neg">-10.86</span></div><div class="hs-row"><span class="nm">Trae Young</span><span class="num">39.43 vs 47.40 proj &middot; 33 GP</span><span class="d neg">-7.97</span></div><div class="hs-row"><span class="nm">Scoot Henderson</span><span class="num">17.09 vs 24.75 proj &middot; 32 GP</span><span class="d neg">-7.66</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Kawhi Leonard</span><span class="num">2 GP &middot; 41.60 proj &middot; Out</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Schommer</div><div class="hs-rec">10-8</div></div>
+      <div class="hs-meta">PF <b>4347.5</b> &middot; PA <b>4368.0</b> &middot; power <b>#3</b> &middot; draft grade <b>B+</b> &middot; net vs proj <b>-49.8</b></div>
+      <div class="article-body">
+<p class="lead"><strong>10-8</strong>, third in points scored, and the damage
+keeps growing. Nikola Jokić is producing <strong>62.34</strong> against a
+<strong>77.85</strong> projection &mdash; still the second-best actual output
+in the league, and now a <strong>15.51</strong>-point hole, the single worst
+individual miss in the league this week.</p>
+<p>Darius Acuff Jr., the 1.05 pick we graded a reach, keeps climbing:
+<strong>39.80</strong> against a <strong>26.85</strong> projection
+(<strong>+12.95</strong>) over 30 games, now the third-biggest overperformer
+in the league. Ausar Thompson (<strong>+6.13</strong>) is the only other
+player clearing the bar.</p>
+<p>Santi Aldama (<strong>&minus;13.54</strong>), Brandon Ingram
+(<strong>&minus;11.44</strong>, over just 14 games) and Josh Hart
+(<strong>&minus;8.63</strong>) make up the rest of the damage. Payton
+Pritchard &mdash; the preview's one instruction, "fix the point guard spot"
+&mdash; is at <strong>25.84</strong> against a <strong>34.15</strong>
+projection over 28 games. Still not fixed. Schommer has made zero trades
+this season.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Darius Acuff Jr.</span><span class="num">39.80 vs 26.85 proj &middot; 30 GP</span><span class="d pos">+12.95</span></div><div class="hs-row"><span class="nm">Ausar Thompson</span><span class="num">41.28 vs 35.15 proj &middot; 31 GP</span><span class="d pos">+6.13</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Nikola Jokić</span><span class="num">62.34 vs 77.85 proj &middot; 30 GP</span><span class="d neg">-15.51</span></div><div class="hs-row"><span class="nm">Santi Aldama</span><span class="num">16.11 vs 29.65 proj &middot; 21 GP</span><span class="d neg">-13.54</span></div><div class="hs-row"><span class="nm">Brandon Ingram</span><span class="num">25.71 vs 37.15 proj &middot; 14 GP</span><span class="d neg">-11.44</span></div><div class="hs-row"><span class="nm">Josh Hart</span><span class="num">28.52 vs 37.15 proj &middot; 27 GP</span><span class="d neg">-8.63</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-none">None &mdash; every player with a 22+ projection has played 10 or more games.</div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Christian/Mitch</div><div class="hs-rec">9-9</div></div>
+      <div class="hs-meta">PF <b>4237.0</b> &middot; PA <b>4022.5</b> &middot; power <b>#4</b> &middot; draft grade <b>A+</b> &middot; net vs proj <b>-61.0</b></div>
+      <div class="article-body">
+<p class="lead">Up four games since the quarter report &mdash; 6-8 to
+<strong>9-9</strong> &mdash; and still carrying the worst production gap in
+the league: 19 qualifying players a combined <strong>&minus;61.0</strong>
+under projection, worse than the &minus;57.9 it carried at week 8. The A+
+draft class isn't the problem on paper; the real players wearing it are.</p>
+<p>Andrew Wiggins has gotten worse, not better: <strong>17.44</strong> against
+a <strong>34.55</strong> projection (<strong>&minus;17.11</strong>) over 30
+games, now the second-worst single miss in the league. Bobby Portis Jr.
+(<strong>&minus;12.26</strong>) and Shai Gilgeous-Alexander &mdash; still a
+top-ten real producer at <strong>48.97</strong>, but <strong>9.58</strong>
+under his own forecast &mdash; pile on, with Collin Sexton
+(<strong>&minus;7.15</strong>) behind them.</p>
+<p>Anthony Davis is still the one preseason bet that's paying off
+(<strong>53.07</strong> vs <strong>52.00</strong>). Moussa Diabat&eacute;
+remains the name nobody wrote about: <strong>+7.10</strong>
+(<strong>34.50</strong> vs <strong>27.40</strong>) on an offensive-rebounding
+profile this format pays for.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Moussa Diabaté</span><span class="num">34.50 vs 27.40 proj &middot; 25 GP</span><span class="d pos">+7.10</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Andrew Wiggins</span><span class="num">17.44 vs 34.55 proj &middot; 30 GP</span><span class="d neg">-17.11</span></div><div class="hs-row"><span class="nm">Bobby Portis Jr.</span><span class="num">17.64 vs 29.90 proj &middot; 32 GP</span><span class="d neg">-12.26</span></div><div class="hs-row"><span class="nm">Shai Gilgeous-Alexander</span><span class="num">48.97 vs 58.55 proj &middot; 30 GP</span><span class="d neg">-9.58</span></div><div class="hs-row"><span class="nm">Collin Sexton</span><span class="num">16.70 vs 23.85 proj &middot; 31 GP</span><span class="d neg">-7.15</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Tobias Harris</span><span class="num">7 GP &middot; 25.80 proj</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Austin</div><div class="hs-rec">7-11</div></div>
+      <div class="hs-meta">PF <b>4034.5</b> &middot; PA <b>4184.5</b> &middot; power <b>#8</b> &middot; draft grade <b>B+</b> &middot; net vs proj <b>-54.9</b></div>
+      <div class="article-body">
+<p class="lead">Still the cleanest diagnosis in the league, and it has only
+gotten bleaker. Zero qualifying overperformers again &mdash; the best anyone
+can point to is Isaiah Joe at <strong>+3.74</strong> (<strong>28.04</strong>
+vs <strong>24.30</strong>), under the bar this report sets. Austin's players
+have been available all season; they've just kept producing less than
+forecast.</p>
+<p>Dejounte Murray is now the single worst miss in the entire league:
+<strong>22.84</strong> against a <strong>40.75</strong> projection, a
+<strong>17.91</strong>-point hole across 18 games. De'Aaron Fox
+(<strong>&minus;8.32</strong>), Amen Thompson (<strong>&minus;7.58</strong>)
+and Ryan Rollins (<strong>&minus;7.19</strong>) round out a starting lineup
+that is, at <strong>&minus;50.9</strong>, the worst in the league relative to
+forecast. Austin has made no trades this season.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-none">No qualifying overperformer. Best mark: Isaiah Joe, +3.74 (21 games).</div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Dejounte Murray</span><span class="num">22.84 vs 40.75 proj &middot; 18 GP</span><span class="d neg">-17.91</span></div><div class="hs-row"><span class="nm">De'Aaron Fox</span><span class="num">29.23 vs 37.55 proj &middot; 22 GP</span><span class="d neg">-8.32</span></div><div class="hs-row"><span class="nm">Amen Thompson</span><span class="num">35.57 vs 43.15 proj &middot; 30 GP</span><span class="d neg">-7.58</span></div><div class="hs-row"><span class="nm">Ryan Rollins</span><span class="num">27.06 vs 34.25 proj &middot; 31 GP</span><span class="d neg">-7.19</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-none">None &mdash; every player with a 22+ projection has played 10 or more games.</div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Kaleb</div><div class="hs-rec">7-11</div></div>
+      <div class="hs-meta">PF <b>4014.0</b> &middot; PA <b>4339.5</b> &middot; power <b>#7</b> &middot; draft grade <b>C</b> &middot; net vs proj <b>-35.7</b></div>
+      <div class="article-body">
+<p class="lead"><strong>7-11</strong>, but Kaleb finally has one player
+clearing the bar: Cam Spencer, a waiver add, at <strong>34.35</strong> against
+a <strong>27.50</strong> projection (<strong>+6.85</strong>) over 34 games
+&mdash; the first qualifying overperformer this roster has had all season.</p>
+<p>It isn't close to enough. Anfernee Simons (<strong>&minus;9.07</strong>),
+Rudy Gobert (<strong>&minus;8.05</strong>) and Trey Murphy III
+(<strong>&minus;7.83</strong>) are all still well under. And the December 6th
+trade still hasn't paid off: Jalen Duren has played exactly one more game
+(<strong>3</strong>, still listed <strong>GTD</strong>) than he had when the
+quarter report went to press, carrying a <strong>43.05</strong> projection
+that remains almost entirely theoretical. Paolo Banchero (2 games), Mark
+Williams (0) and Dereck Lively II (0, now <strong>DTD</strong>) round out four
+players projected for 26-plus points a night with a combined
+<strong>five</strong> games played between them, four weeks later.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Cam Spencer</span><span class="num">34.35 vs 27.50 proj &middot; 34 GP</span><span class="d pos">+6.85</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Anfernee Simons</span><span class="num">15.53 vs 24.60 proj &middot; 32 GP</span><span class="d neg">-9.07</span></div><div class="hs-row"><span class="nm">Rudy Gobert</span><span class="num">29.55 vs 37.60 proj &middot; 31 GP</span><span class="d neg">-8.05</span></div><div class="hs-row"><span class="nm">Trey Murphy III</span><span class="num">32.12 vs 39.95 proj &middot; 23 GP</span><span class="d neg">-7.83</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Jalen Duren</span><span class="num">3 GP &middot; 43.05 proj &middot; GTD</span><span class="d neg">&mdash;</span></div><div class="hs-row"><span class="nm">Paolo Banchero</span><span class="num">2 GP &middot; 41.80 proj &middot; Out</span><span class="d neg">&mdash;</span></div><div class="hs-row"><span class="nm">Mark Williams</span><span class="num">0 GP &middot; 34.90 proj &middot; Out</span><span class="d neg">&mdash;</span></div><div class="hs-row"><span class="nm">Dereck Lively II</span><span class="num">0 GP &middot; 26.75 proj &middot; DTD</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Logan</div><div class="hs-rec">6-12</div></div>
+      <div class="hs-meta">PF <b>3997.0</b> &middot; PA <b>3954.5</b> &middot; power <b>#9</b> &middot; draft grade <b>D+</b> &middot; net vs proj <b>-58.1</b></div>
+      <div class="article-body">
+<p class="lead">The defending champion is <strong>6-12</strong>, up two wins
+since the quarter report, but still allowing fewer points than any team in
+the league (<strong>3954.5</strong>) while scoring the second-fewest. Anthony
+Edwards and Jalen Williams &mdash; the two pieces this roster and the trade
+below were built around &mdash; have played <strong>4</strong> games and
+<strong>3</strong> games respectively, exactly the same as they had at the
+quarter mark. Neither has suited up since.</p>
+<p>Scottie Barnes is still the bright spot, but has cooled just enough to
+fall out of qualifying range: <strong>53.12</strong> against a
+<strong>47.45</strong> projection (<strong>+5.67</strong>), under this
+report's +6 bar for the first time. That makes Logan a zero-overperformer
+team for the first time this season.</p>
+<p>Nikola Vu&#269;evi&#263; (<strong>&minus;13.57</strong>), Keegan Murray
+(<strong>&minus;12.09</strong>, over just 17 games) and Egor D&euml;min
+(<strong>&minus;8.45</strong>) make up the rest of the collapse. Kevin Durant
+is <strong>7.34</strong> under across 31 games. The preview's warning about
+defending a title with no 2026 draft capital hasn't gotten any less true.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-none">No qualifying overperformer. Best mark: Scottie Barnes, +5.67 — just under the bar.</div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Nikola Vučević</span><span class="num">14.88 vs 28.45 proj &middot; 28 GP</span><span class="d neg">-13.57</span></div><div class="hs-row"><span class="nm">Keegan Murray</span><span class="num">21.91 vs 34.00 proj &middot; 17 GP</span><span class="d neg">-12.09</span></div><div class="hs-row"><span class="nm">Egor Dëmin</span><span class="num">18.50 vs 26.95 proj &middot; 25 GP</span><span class="d neg">-8.45</span></div><div class="hs-row"><span class="nm">Kevin Durant</span><span class="num">35.76 vs 43.10 proj &middot; 31 GP</span><span class="d neg">-7.34</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Anthony Edwards</span><span class="num">4 GP &middot; 45.65 proj &middot; Out</span><span class="d neg">&mdash;</span></div><div class="hs-row"><span class="nm">Jalen Williams</span><span class="num">3 GP &middot; 41.05 proj &middot; Out</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    <div class="hs-card">
+      <div class="hs-head"><div class="hs-team">Schu</div><div class="hs-rec">3-15</div></div>
+      <div class="hs-meta">PF <b>3985.0</b> &middot; PA <b>4396.5</b> &middot; power <b>#10</b> &middot; draft grade <b>B+</b> &middot; net vs proj <b>-7.9</b></div>
+      <div class="article-body">
+<p class="lead"><strong>3-15</strong>, last place, and still the
+second-closest roster to its own forecast in the entire league
+(<strong>&minus;7.9</strong>, behind only CJ). The tank keeps working exactly
+as advertised: Cooper Flagg is now at <strong>59.37</strong> against a
+<strong>45.35</strong> projection, a <strong>14.02</strong>-point
+overperformance that's grown since the quarter report and ties Yaxel
+Lendeborg for the single biggest miss, in either direction, in the league.</p>
+<p>AJ Dybantsa (<strong>+7.61</strong>) and Jeremiah Fears
+(<strong>+6.50</strong>) are both still clearing the bar too &mdash; the
+deepest cluster of over-projection young talent on any roster in the league,
+for a second straight report.</p>
+<p>The veterans Schu keeps collecting remain the drag, though less of one than
+they looked four weeks ago. Evan Mobley is at <strong>37.09</strong> against a
+<strong>46.85</strong> projection (<strong>&minus;9.76</strong>). Jalen Johnson
+is <strong>8.29</strong> under. Kyrie Irving, Damian Lillard, Miles Bridges and
+Mikal Bridges are all within six points of their own projections now &mdash;
+none of them qualifies as a miss by this report's own bar, about as clean a
+verdict as a five-player, two-first-round-pick trade gets this early. Chet
+Holmgren (3 games, still <strong>Out</strong>) is the one true unknown left on
+this roster.</p>
+</div>
+      <div class="hs-ledger"><div class="hs-ledger-h pos">Beating the projection</div><div class="hs-row"><span class="nm">Cooper Flagg</span><span class="num">59.37 vs 45.35 proj &middot; 29 GP</span><span class="d pos">+14.02</span></div><div class="hs-row"><span class="nm">AJ Dybantsa</span><span class="num">31.06 vs 23.45 proj &middot; 29 GP</span><span class="d pos">+7.61</span></div><div class="hs-row"><span class="nm">Jeremiah Fears</span><span class="num">31.05 vs 24.55 proj &middot; 33 GP</span><span class="d pos">+6.50</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h neg">Missing the projection</div><div class="hs-row"><span class="nm">Evan Mobley</span><span class="num">37.09 vs 46.85 proj &middot; 21 GP</span><span class="d neg">-9.76</span></div><div class="hs-row"><span class="nm">Jalen Johnson</span><span class="num">42.16 vs 50.45 proj &middot; 21 GP</span><span class="d neg">-8.29</span></div></div>
+      <div class="hs-ledger"><div class="hs-ledger-h">Projected to matter, hasn't played</div><div class="hs-row"><span class="nm">Chet Holmgren</span><span class="num">3 GP &middot; 41.75 proj &middot; Out</span><span class="d neg">&mdash;</span></div></div>
+    </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2 class="section-title">The Trade Desk</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">All <b>6</b> trades of the 2026 season, oldest first &mdash; the same six trades as the quarter report, re-graded with twice the sample. (The league's all-time ledger runs to 32 trades across four seasons.) <b>Schu is a party to five of the six.</b> Five teams &mdash; Schommer, CJ, Christian/Mitch, Austin and Logan &mdash; still haven't made one.</p>
+    <div class="hs-trade">
+      <div class="hs-trade-h"><span class="hs-trade-n">TRADE 1/6</span><span class="hs-trade-t">The First Domino</span><span class="hs-trade-d">28 Apr 2026</span></div>
+      <div class="hs-sides"><div class="hs-side"><div class="hs-side-h"><b>Noah</b> receives</div><div class="hs-asset">Scoot Henderson <span class="now">&mdash; now on Noah</span></div><div class="hs-asset"><span class="pick">2026 R1 (via Schu)</span></div></div><div class="hs-side"><div class="hs-side-h"><b>Schu</b> receives</div><div class="hs-asset"><span class="pick">2026 R1 (via Noah)</span></div></div></div>
+      <div class="article-body">
+<p>Still hasn't worked, four weeks more than it hadn't at the quarter mark.
+Scoot Henderson has played <strong>32</strong> of Noah's games this season at
+<strong>17.09</strong> fantasy points a night against a <strong>24.75</strong>
+preseason projection &mdash; a wider gap than at week 8, not a narrower one.
+<strong>The signal:</strong> Noah's swing on a young guard still hasn't
+produced, and Noah is 10-8 despite it rather than because of it. Schu, now
+3-15, is exactly where a team that gave up only a body for pick position
+should expect to be.</p>
+</div>
+    </div>
+    <div class="hs-trade">
+      <div class="hs-trade-h"><span class="hs-trade-n">TRADE 2/6</span><span class="hs-trade-t">The Free Player</span><span class="hs-trade-d">30 Jun 2026</span></div>
+      <div class="hs-sides"><div class="hs-side"><div class="hs-side-h"><b>Nolan</b> receives</div><div class="hs-asset">Jaime Jaquez Jr. <span class="now">&mdash; now on Nolan</span></div><div class="hs-asset"><span class="pick">2026 R1 (via Schu)</span></div><div class="hs-asset"><span class="pick">2026 R2 (via Schu)</span></div></div><div class="hs-side"><div class="hs-side-h"><b>Schu</b> receives</div><div class="hs-asset"><span class="pick">2026 R1 (via Nolan)</span></div><div class="hs-asset"><span class="pick">2026 R2 (via Nolan)</span></div></div></div>
+      <div class="article-body">
+<p>Jaime Jaquez Jr. is at <strong>26.70</strong> per game against a
+<strong>31.15</strong> projection (<strong>&minus;4.45</strong>) across 24
+games &mdash; a cleaner trade in hindsight than it looked at the quarter mark,
+since the gap has actually narrowed as he's played more. It still hasn't
+mattered: Nolan is <strong>13-5</strong>, tied for the league's best record,
+with or without him. <strong>The signal:</strong> same as it was &mdash; a
+footnote, not a cause, for the best team in the league.</p>
+</div>
+    </div>
+    <div class="hs-trade">
+      <div class="hs-trade-h"><span class="hs-trade-n">TRADE 3/6</span><span class="hs-trade-t">Picks for Picks</span><span class="hs-trade-d">09 Jul 2026</span></div>
+      <div class="hs-sides"><div class="hs-side"><div class="hs-side-h"><b>Noah</b> receives</div><div class="hs-asset"><span class="pick">2026 R2 (via Peter)</span></div><div class="hs-asset"><span class="pick">2026 R1 (via Peter)</span></div></div><div class="hs-side"><div class="hs-side-h"><b>Peter</b> receives</div><div class="hs-asset"><span class="pick">2026 R1 (via Noah)</span></div></div></div>
+      <div class="article-body">
+<p>No players, so no numbers to re-run on this trade itself &mdash; only the
+standings behind it. Noah is <strong>10-8</strong> and still carrying one of
+the league's larger starting-lineup gaps (<strong>&minus;38.0</strong>);
+Peter is <strong>12-6</strong>, the league's highest-scoring team, with the
+second-worst net in the league (<strong>&minus;50.6</strong>).
+<strong>The signal:</strong> four weeks on, neither pure-picks approach has
+definitively outperformed the other &mdash; both teams are still searching
+for the production the picks were supposed to buy time toward.</p>
+</div>
+    </div>
+    <div class="hs-trade">
+      <div class="hs-trade-h"><span class="hs-trade-n">TRADE 4/6</span><span class="hs-trade-t">The 41-Year-Old Rebuild Piece</span><span class="hs-trade-d">20 Oct 2026</span></div>
+      <div class="hs-sides"><div class="hs-side"><div class="hs-side-h"><b>Noah</b> receives</div><div class="hs-asset">RJ Barrett <span class="now">&mdash; now on Noah</span></div><div class="hs-asset"><span class="pick">2028 R2 (via Schu)</span></div></div><div class="hs-side"><div class="hs-side-h"><b>Schu</b> receives</div><div class="hs-asset">LeBron James <span class="now">&mdash; now on Schu</span></div></div></div>
+      <div class="article-body">
+<p>LeBron James is producing <strong>42.39</strong> fantasy points a game
+over 24 games against a <strong>46.10</strong> projection
+(<strong>&minus;3.71</strong>) &mdash; down slightly from where he stood at
+the quarter mark, but still real, useful output for a 3-15 team. RJ Barrett is
+at <strong>32.16</strong> against a <strong>36.10</strong> projection
+(<strong>&minus;3.94</strong>) over 22 games for Noah. <strong>The
+signal:</strong> both sides have drifted a little further under water since
+week 8; neither has changed who actually won the deal.</p>
+</div>
+    </div>
+    <div class="hs-trade">
+      <div class="hs-trade-h"><span class="hs-trade-n">TRADE 5/6</span><span class="hs-trade-t">Peter Buys the Format, Not the Name</span><span class="hs-trade-d">02 Nov 2026</span></div>
+      <div class="hs-sides"><div class="hs-side"><div class="hs-side-h"><b>Peter</b> receives</div><div class="hs-asset">DeMar DeRozan <span class="now">&mdash; no longer rostered</span></div><div class="hs-asset">Dyson Daniels <span class="now">&mdash; now on Peter</span></div><div class="hs-asset">Khaman Maluach <span class="now">&mdash; now on Peter</span></div><div class="hs-asset"><span class="pick">2028 R1 (via Schu)</span></div></div><div class="hs-side"><div class="hs-side-h"><b>Schu</b> receives</div><div class="hs-asset">Jaylen Brown <span class="now">&mdash; now on Kaleb</span></div><div class="hs-asset">Fred VanVleet <span class="now">&mdash; now on Schu</span></div></div></div>
+      <div class="article-body">
+<p>Still Peter's best player trade of the season. Dyson Daniels is at
+<strong>41.90</strong> per game against a <strong>36.60</strong> projection
+(<strong>+5.30</strong>) over 31 games &mdash; one of only two players on
+Peter's roster within shouting distance of this report's +6 bar, and the
+closest anyone gets. Khaman Maluach has no preseason projection to be measured
+against (<strong>21.47</strong> a night and counting). DeMar DeRozan, the
+third player in the deal, is no longer rostered anywhere in the league.
+<strong>The signal:</strong> Fred VanVleet is modestly over for Schu
+(<strong>+1.05</strong>); Jaylen Brown has since moved again &mdash; see
+below.</p>
+</div>
+    </div>
+    <div class="hs-trade">
+      <div class="hs-trade-h"><span class="hs-trade-n">TRADE 6/6</span><span class="hs-trade-t">Kaleb Sells the Next Three Drafts</span><span class="hs-trade-d">06 Dec 2026</span></div>
+      <div class="hs-sides"><div class="hs-side"><div class="hs-side-h"><b>Kaleb</b> receives</div><div class="hs-asset">Jaylen Brown <span class="now">&mdash; now on Kaleb</span></div><div class="hs-asset">Jalen Duren <span class="now">&mdash; now on Kaleb</span></div><div class="hs-asset"><span class="pick">2027 R2 (via Schu)</span></div></div><div class="hs-side"><div class="hs-side-h"><b>Schu</b> receives</div><div class="hs-asset">Kyrie Irving <span class="now">&mdash; now on Schu</span></div><div class="hs-asset">Damian Lillard <span class="now">&mdash; now on Schu</span></div><div class="hs-asset">Miles Bridges <span class="now">&mdash; now on Schu</span></div><div class="hs-asset">Mikal Bridges <span class="now">&mdash; now on Schu</span></div><div class="hs-asset">Evan Mobley <span class="now">&mdash; now on Schu</span></div><div class="hs-asset"><span class="pick">2027 R1 (via Kaleb)</span></div><div class="hs-asset"><span class="pick">2029 R1 (via Kaleb)</span></div></div></div>
+      <div class="article-body">
+<p>Still too lopsided to defend on the numbers, four weeks in. Kaleb received
+Jaylen Brown, who is at <strong>34.70</strong> against a <strong>37.55</strong>
+projection (<strong>&minus;2.85</strong>) over 21 games, and Jalen Duren, who
+has played exactly <strong>one more game</strong> (3, still listed
+<strong>GTD</strong>) than he had when the quarter report went to press,
+still carrying the highest unmet projection on the roster
+(<strong>43.05</strong>). <strong>The signal from the other side:</strong>
+Schu's half has actually held up better than it looked at the time &mdash;
+Kyrie Irving (<strong>&minus;2.68</strong>), Damian Lillard
+(<strong>&minus;3.25</strong>), Miles Bridges (<strong>&minus;0.45</strong>)
+and Mikal Bridges (<strong>&minus;4.60</strong>) are all within six points of
+their own forecasts now, and only Evan Mobley
+(<strong>&minus;9.76</strong>) is a real miss. Kaleb is 7-11. Schu is 3-15 and
+still holding two future first-round picks for the trouble.</p>
+</div>
+    </div>
+  </section>
+  <section class="section">
+    <h2 class="section-title">Preview Report Card</h2>
+    <div class="gold-line"></div>
+    <p class="section-sub">We published a <a href="preview.html" style="color:var(--accent-bright)">season preview</a> in the fall and closed every team's section with a verdict. Here are the same seven, graded again against eighteen games of reality &mdash; up from fourteen at the quarter mark.</p>
+    <div class="table-scroll"><table class="data-table hs-rc">
+      <thead><tr><th>Team</th><th>Grade</th><th>What we said</th><th>What happened</th></tr></thead>
+      <tbody><tr><td class="strong">Nolan</td><td class="verdict" style="color:var(--pos)">A+</td><td style="color:var(--text-2)">&ldquo;Wemby buys this franchise patience either way.&rdquo;</td><td style="color:var(--text-2)">Doubled down and then some. Wembanyama is at <strong>72.57</strong> against a <strong>61.30</strong> projection &mdash; still the highest actual output in the league &mdash; but the quarter report's momentum reversed hard: Jaren Jackson Jr. (11 games, <strong>&minus;15.34</strong>) turned Nolan from the league's only team above projection into one of its worst (<strong>&minus;35.2</strong>). Nolan is 13-5 anyway.</td></tr><tr><td class="strong">Schommer</td><td class="verdict" style="color:var(--pos)">A</td><td style="color:var(--text-2)">&ldquo;Fix the point guard spot and this team's ceiling is as high as anyone's.&rdquo;</td><td style="color:var(--text-2)">Still unfixed, four weeks later. Payton Pritchard is at <strong>25.84</strong> against a <strong>34.15</strong> projection over 28 games. Schommer has made zero trades all season and is 10-8, with the single worst individual miss in the league this week: Jokić at <strong>62.34</strong> against a <strong>77.85</strong> projection.</td></tr><tr><td class="strong">Schu</td><td class="verdict" style="color:var(--pos)">A</td><td style="color:var(--text-2)">&ldquo;The tank worked. Now comes the part where the picks actually have to hit.&rdquo;</td><td style="color:var(--text-2)">They're hitting harder. Cooper Flagg is <strong>+14.02</strong> over projection, AJ Dybantsa <strong>+7.61</strong>, Jeremiah Fears <strong>+6.50</strong> &mdash; the deepest over-projection young core in the league for a second straight report. It has produced three wins in eighteen games. Both halves of that sentence are still the point.</td></tr><tr><td class="strong">Logan</td><td class="verdict" style="color:var(--accent-bright)">B</td><td style="color:var(--text-2)">&ldquo;Repeat or reload &mdash; and reload isn't really an option this year.&rdquo;</td><td style="color:var(--text-2)">The risk was undersold, not overstated. Anthony Edwards (4 games) and Jalen Williams (3 games) have each played exactly as many games as they had at the quarter mark &mdash; zero more, both still &ldquo;Out.&rdquo; Logan is 6-12, has the league's lowest points allowed (3954.5), and still hasn't gotten either of its two best players back.</td></tr><tr><td class="strong">Peter</td><td class="verdict" style="color:var(--accent-bright)">B-</td><td style="color:var(--text-2)">&ldquo;Giannis might be the single most dominant format fit in the whole league.&rdquo;</td><td style="color:var(--text-2)">Still not quite &mdash; Giannis is at <strong>59.64</strong> against a <strong>65.85</strong> projection, the fourth-highest actual output in the league behind Wembanyama, Jokić and Dončić, the same order as the quarter report. Peter is 12-6 with the most points scored in the league and, again, not one player beating projection by six or more.</td></tr><tr><td class="strong">Christian/Mitch</td><td class="verdict" style="color:var(--accent)">C</td><td style="color:var(--text-2)">&ldquo;SGA and AD are still good enough to answer &lsquo;retool or rebuild?&rsquo; with retool.&rdquo;</td><td style="color:var(--text-2)">Half credit, same as before. Anthony Davis is still holding up (<strong>53.07</strong> vs <strong>52.00</strong>). Shai Gilgeous-Alexander is still not (<strong>48.97</strong> vs <strong>58.55</strong>, <strong>&minus;9.58</strong>). The team has climbed to 9-9 but still owns the worst production gap in the league (<strong>&minus;61.0</strong>, worse than it was at week 8).</td></tr><tr><td class="strong">CJ</td><td class="verdict" style="color:var(--neg)">D</td><td style="color:var(--text-2)">&ldquo;The foundation is there. The house hasn't been built yet.&rdquo;</td><td style="color:var(--text-2)">The house has a second floor now. CJ is tied for the league's best record (13-5) with the best point differential in the league by a wide margin (<strong>+340.0</strong>) &mdash; still on the league's second-worst draft grade, still without a single enormous overperformance to point to. Jimmy Butler III and Shaedon Sharpe remain at zero games played between them, exactly as they were at the quarter mark.</td></tr></tbody>
+    </table></div>
+  </section>
+  <section class="section">
+    <h2 class="section-title">How This Was Measured</h2>
+    <div class="gold-line"></div>
+    <div class="hs-method" style="max-width:80ch;">
+      <p><b>Actual</b> &mdash; Sleeper /stats/nba/regular/2026 season aggregate / gp. Real NBA regular-season totals through today, divided by games played. Not projections.</p>
+      <p><b>Projected</b> &mdash; Hashtag Basketball 2026-27 points-league projections (updated 5 Sep 2026), per game, recomputed here from the raw stat categories rather than read off a stored total, so the arithmetic is auditable.</p>
+      <p><b>Scoring</b> &mdash; this league's own settings applied identically to both sides: <code>PTS 1 &middot; REB 1 &middot; OREB +0.5 &middot; AST 2 &middot; STL 4 &middot; BLK 4 &middot; 3PM 1 &middot; FGM 2 &middot; FGA &minus;1 &middot; FTM 1 &middot; FTA &minus;1 &middot; TO &minus;2 &middot; DD 5 &middot; TD 10</code>. The 40- and 50-point game bonuses are single-game events and cannot be applied to a per-game average, so they are excluded from both sides.</p>
+      <p><b>Thresholds</b> &mdash; identical to the quarter report, so the two are directly comparable: a player needs 10 games played before any per-game number is quoted. To be called an overperformer he must also be producing at least 24 points a game; to be called an underperformer he must have been projected for at least 22. Either way the gap has to be at least 6 points a game. Players under the games-played line are listed separately &mdash; hasn't played is a different story from playing badly.</p>
+      <p><b>Trades</b> &mdash; filtered to season 2026: 6 trades, not the 32 in the all-time ledger.</p>
+      <p><b>Why week 10</b> &mdash; the regular season runs league weeks 1-20 before the playoffs (<code>playoff_week_start: 21</code> in data/league.json), so week 10 is the actual numerical midpoint, not a round-number guess.</p>
+      <p>Every figure on this page is re-derived from source by <code>tools/check-half-season-report.py</code>.</p>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+  <script src="js/site.js?v=20261202a"></script>
+</body>
+</html>
