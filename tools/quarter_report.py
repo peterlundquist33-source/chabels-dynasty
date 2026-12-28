@@ -10,8 +10,18 @@ WHAT IT COMPARES
 For every player on every current roster we line up two per-game fantasy
 point numbers in the league's OWN scoring (data/league.json scoring_settings):
 
-  PROJECTED  data/projections.json — Hashtag Basketball 2026-27 points-league
-             per-game projections (updated 5 Sep 2026, preseason, top 200).
+  PROJECTED  data/projections-preseason-2026.json — Hashtag Basketball 2026-27
+             points-league per-game projections (updated 5 Sep 2026, preseason,
+             top 200), PINNED. This is deliberately NOT data/projections.json:
+             as of 28 Dec 2026 that file is refreshed to current in-season
+             data for tools/power.py's win-now roster_score, which would make
+             an "actual vs. projected" drift story meaningless (for most
+             players "projected" would just be their own current-season pace,
+             so actual - projected collapses to ~0 by construction). Quarter/
+             half-season reports need a projection fixed BEFORE the season
+             started so drift from it is a real signal over time — hence the
+             separate pinned snapshot. See data/projections.json's own
+             "source" string for the refresh/paywall history.
              Recomputed here from the raw per-game categories, NOT read off
              the file's own `total` field, so the formula is visible and
              auditable (the two agree to ~0.15 pt, pure display rounding).
@@ -108,7 +118,7 @@ def build():
     scoring = scoring_from_league(league)
     standings = load("standings.json")
     rosters = load("rosters.json")
-    projections = load("projections.json")
+    projections = load("projections-preseason-2026.json")
     players = load("players.json")
     transactions = load("transactions.json")
     power_board = load("power.json")

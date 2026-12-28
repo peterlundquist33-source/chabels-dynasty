@@ -111,7 +111,7 @@ def fp(line):
     return round(sum(float(line.get(k) or 0) * w for k, w in SCORING.items()), 2)
 
 
-proj_file = load("projections.json")
+proj_file = load("projections-preseason-2026.json")
 print(f'\n   projections source: {proj_file["as_of"]}')
 diffs = []
 for p in proj_file["players"]:

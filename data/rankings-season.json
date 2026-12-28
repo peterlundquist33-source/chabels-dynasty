@@ -1,1607 +1,4087 @@
 {
-  "as_of": "Hashtag Basketball 2026-27 points-league projections (updated 5 Sep 2026) — weekly Lock-In value (tools/power.py model)",
-  "source": "hashtagbasketball.com/fantasy-basketball-points-league-projections — 2026-27 Rest of Season Projections, per-game, GP penalty OFF. 'total' = projected fantasy points/game in Chabels scoring (PTS 1 / TREB 1 / OREB +0.5 / AST 2 / STL 4 / BLK 4 / TO -2 / 3PM 1 / FGM 2 / FGA -1 / FTM 1 / FTA -1 / DD 5 / TD 10).",
-  "count": 200,
+  "as_of": "Hashtag Basketball 2026-27 projections (refreshed 28 Dec 2026) — weekly Lock-In value (tools/power.py model)",
+  "source": "hashtagbasketball.com/fantasy-basketball-points-league-projections — 2026-27 Rest of Season Projections, per-game, GP penalty OFF, for the site's free-tier Top 30 (src=ros_top30; 'gp' is Hashtag's own projected full-season games). The site added a Patreon paywall ($2.50/mo) since the original Sept 2026 pull restricting 'Show'/Position/Team filters on that tool to subscribers, so the remaining player pool instead comes from the free, unlocked hashtagbasketball.com/fantasy-basketball-points-league-rankings — 2026-27 NBA Regular Season season-to-date per-game stats, same custom scoring weights (src=season_to_date_pace; 'gp' is pace-extrapolated to an 82-game scale from each player's games-played rate vs. their team's games played so far, since the site's own GP here is just games played to date, not a forward projection). A handful of rostered players with zero games played all season (long-term injury / not yet debuted) have no current data on either page and keep their Sept 2026 preseason row instead of being dropped (src=preseason_fallback_sept2026_injured_or_inactive). 'total' = projected/current fantasy points per game in Chabels scoring (PTS 1 / TREB 1 / OREB +0.5 / AST 2 / STL 4 / BLK 4 / TO -2 / 3PM 1 / FGM 2 / FGA -1 / FTM 1 / FTA -1 / DD 5 / TD 10).",
+  "count": 510,
   "players": [
     {
-      "name": "Nikola Jokic",
+      "name": "Victor Wembanyama",
       "rank": 1,
-      "weekly": 90.74,
-      "mu": 78.0,
-      "sigma": 21.4,
-      "gp": 72.0
+      "weekly": 79.43,
+      "mu": 72.3,
+      "sigma": 20.2,
+      "gp": 66.0
     },
     {
-      "name": "Giannis Antetokounmpo",
+      "name": "Nikola Jokic",
       "rank": 2,
-      "weekly": 75.14,
-      "mu": 65.3,
-      "sigma": 20.0,
-      "gp": 69.0
+      "weekly": 75.36,
+      "mu": 64.1,
+      "sigma": 18.7,
+      "gp": 72.0
     },
     {
       "name": "Luka Doncic",
       "rank": 3,
-      "weekly": 73.33,
-      "mu": 63.8,
-      "sigma": 20.7,
+      "weekly": 70.77,
+      "mu": 60.8,
+      "sigma": 21.1,
       "gp": 68.0
     },
     {
-      "name": "Shai Gilgeous-Alexander",
+      "name": "Giannis Antetokounmpo",
       "rank": 4,
-      "weekly": 69.75,
-      "mu": 58.1,
-      "sigma": 20.1,
-      "gp": 71.0
-    },
-    {
-      "name": "Victor Wembanyama",
-      "rank": 5,
-      "weekly": 68.36,
-      "mu": 61.6,
-      "sigma": 18.3,
-      "gp": 66.0
-    },
-    {
-      "name": "Cade Cunningham",
-      "rank": 6,
-      "weekly": 62.97,
-      "mu": 54.4,
-      "sigma": 18.2,
-      "gp": 68.0
-    },
-    {
-      "name": "Jalen Johnson",
-      "rank": 7,
-      "weekly": 60.39,
-      "mu": 50.5,
-      "sigma": 16.2,
-      "gp": 72.0
-    },
-    {
-      "name": "Jayson Tatum",
-      "rank": 8,
-      "weekly": 60.11,
-      "mu": 51.9,
-      "sigma": 17.5,
-      "gp": 68.0
-    },
-    {
-      "name": "Alperen Sengün",
-      "rank": 9,
-      "weekly": 58.32,
-      "mu": 48.8,
-      "sigma": 15.7,
-      "gp": 72.0
-    },
-    {
-      "name": "Anthony Edwards",
-      "rank": 10,
-      "weekly": 58.17,
-      "mu": 46.0,
+      "weekly": 67.84,
+      "mu": 59.0,
       "sigma": 18.0,
-      "gp": 74.0
+      "gp": 69.0
     },
     {
       "name": "Karl-Anthony Towns",
-      "rank": 11,
-      "weekly": 58.0,
-      "mu": 48.0,
-      "sigma": 15.5,
+      "rank": 5,
+      "weekly": 66.73,
+      "mu": 56.1,
+      "sigma": 16.5,
       "gp": 73.0
+    },
+    {
+      "name": "Alperen Sengün",
+      "rank": 6,
+      "weekly": 65.18,
+      "mu": 54.9,
+      "sigma": 17.0,
+      "gp": 72.0
     },
     {
       "name": "Scottie Barnes",
-      "rank": 12,
-      "weekly": 57.91,
-      "mu": 47.4,
-      "sigma": 15.4,
+      "rank": 7,
+      "weekly": 64.81,
+      "mu": 52.9,
+      "sigma": 17.5,
       "gp": 80.0
     },
     {
-      "name": "Anthony Davis",
-      "rank": 13,
-      "weekly": 57.76,
-      "mu": 52.4,
-      "sigma": 16.0,
-      "gp": 65.0
-    },
-    {
-      "name": "Donovan Mitchell",
-      "rank": 14,
-      "weekly": 56.72,
-      "mu": 46.1,
-      "sigma": 17.2,
-      "gp": 72.0
-    },
-    {
-      "name": "Trae Young",
-      "rank": 15,
-      "weekly": 56.57,
-      "mu": 47.1,
-      "sigma": 17.2,
-      "gp": 70.0
-    },
-    {
-      "name": "Evan Mobley",
-      "rank": 16,
-      "weekly": 56.3,
-      "mu": 47.1,
-      "sigma": 15.1,
-      "gp": 72.0
-    },
-    {
-      "name": "Domantas Sabonis",
-      "rank": 17,
-      "weekly": 55.28,
-      "mu": 47.5,
-      "sigma": 14.7,
-      "gp": 70.0
+      "name": "Shai Gilgeous-Alexander",
+      "rank": 8,
+      "weekly": 61.49,
+      "mu": 50.9,
+      "sigma": 18.3,
+      "gp": 71.0
     },
     {
       "name": "Cooper Flagg",
-      "rank": 18,
-      "weekly": 55.25,
-      "mu": 45.6,
-      "sigma": 15.7,
-      "gp": 72.0
+      "rank": 9,
+      "weekly": 61.3,
+      "mu": 58.2,
+      "sigma": 18.8,
+      "gp": 60.0
     },
     {
-      "name": "Tyrese Maxey",
-      "rank": 19,
-      "weekly": 54.83,
-      "mu": 45.7,
-      "sigma": 16.6,
-      "gp": 70.0
+      "name": "Jayson Tatum",
+      "rank": 10,
+      "weekly": 60.84,
+      "mu": 52.3,
+      "sigma": 18.1,
+      "gp": 68.0
     },
     {
       "name": "Jamal Murray",
-      "rank": 20,
-      "weekly": 54.8,
-      "mu": 44.3,
-      "sigma": 16.2,
+      "rank": 11,
+      "weekly": 58.42,
+      "mu": 47.1,
+      "sigma": 17.4,
       "gp": 73.0
     },
     {
-      "name": "Josh Giddey",
-      "rank": 21,
-      "weekly": 53.98,
-      "mu": 45.7,
-      "sigma": 15.3,
-      "gp": 70.0
-    },
-    {
-      "name": "Amen Thompson",
-      "rank": 22,
-      "weekly": 53.54,
-      "mu": 43.7,
-      "sigma": 14.5,
-      "gp": 76.0
-    },
-    {
-      "name": "Jalen Brunson",
-      "rank": 23,
-      "weekly": 53.52,
-      "mu": 43.3,
-      "sigma": 16.6,
+      "name": "Donovan Mitchell",
+      "rank": 12,
+      "weekly": 54.63,
+      "mu": 44.4,
+      "sigma": 16.5,
       "gp": 72.0
     },
     {
       "name": "Bam Adebayo",
-      "rank": 24,
-      "weekly": 53.22,
-      "mu": 43.5,
-      "sigma": 14.3,
-      "gp": 74.0
-    },
-    {
-      "name": "James Harden",
-      "rank": 25,
-      "weekly": 52.99,
-      "mu": 43.4,
-      "sigma": 15.6,
-      "gp": 72.0
-    },
-    {
-      "name": "Kevin Durant",
-      "rank": 26,
-      "weekly": 52.03,
-      "mu": 42.7,
-      "sigma": 16.8,
-      "gp": 70.0
-    },
-    {
-      "name": "Pascal Siakam",
-      "rank": 27,
-      "weekly": 51.87,
-      "mu": 42.4,
-      "sigma": 15.5,
-      "gp": 72.0
-    },
-    {
-      "name": "Paolo Banchero",
-      "rank": 28,
-      "weekly": 51.64,
-      "mu": 41.6,
-      "sigma": 15.5,
-      "gp": 73.0
-    },
-    {
-      "name": "Jalen Duren",
-      "rank": 29,
-      "weekly": 51.03,
-      "mu": 43.3,
-      "sigma": 14.4,
-      "gp": 70.0
-    },
-    {
-      "name": "Tyrese Haliburton",
-      "rank": 30,
-      "weekly": 50.36,
-      "mu": 47.6,
-      "sigma": 15.7,
-      "gp": 60.0
-    },
-    {
-      "name": "Ivica Zubac",
-      "rank": 31,
-      "weekly": 49.64,
-      "mu": 41.5,
-      "sigma": 13.4,
-      "gp": 72.0
-    },
-    {
-      "name": "Chet Holmgren",
-      "rank": 32,
-      "weekly": 49.59,
-      "mu": 41.8,
-      "sigma": 14.3,
-      "gp": 70.0
-    },
-    {
-      "name": "LeBron James",
-      "rank": 33,
-      "weekly": 49.26,
-      "mu": 46.1,
-      "sigma": 16.1,
-      "gp": 60.0
-    },
-    {
-      "name": "Austin Reaves",
-      "rank": 34,
-      "weekly": 48.51,
-      "mu": 40.0,
-      "sigma": 15.4,
-      "gp": 70.0
-    },
-    {
-      "name": "Devin Booker",
-      "rank": 35,
-      "weekly": 48.47,
-      "mu": 40.6,
-      "sigma": 16.0,
-      "gp": 68.0
-    },
-    {
-      "name": "Jalen Williams",
-      "rank": 36,
-      "weekly": 48.01,
-      "mu": 40.8,
-      "sigma": 14.9,
-      "gp": 68.0
-    },
-    {
-      "name": "Desmond Bane",
-      "rank": 37,
-      "weekly": 47.87,
-      "mu": 38.0,
-      "sigma": 14.6,
-      "gp": 76.0
-    },
-    {
-      "name": "Trey Murphy III",
-      "rank": 38,
-      "weekly": 47.68,
-      "mu": 40.3,
-      "sigma": 15.2,
-      "gp": 68.0
-    },
-    {
-      "name": "Darius Garland",
-      "rank": 39,
-      "weekly": 47.29,
-      "mu": 39.6,
-      "sigma": 15.6,
-      "gp": 68.0
-    },
-    {
-      "name": "Derrick White",
-      "rank": 40,
-      "weekly": 47.26,
-      "mu": 37.8,
-      "sigma": 13.9,
-      "gp": 75.0
-    },
-    {
-      "name": "Stephen Curry",
-      "rank": 41,
-      "weekly": 46.94,
-      "mu": 42.8,
-      "sigma": 17.1,
-      "gp": 60.0
-    },
-    {
-      "name": "Onyeka Okongwu",
-      "rank": 42,
-      "weekly": 46.87,
-      "mu": 37.9,
-      "sigma": 13.2,
-      "gp": 74.0
-    },
-    {
-      "name": "Jaren Jackson Jr.",
-      "rank": 43,
-      "weekly": 46.61,
-      "mu": 39.7,
-      "sigma": 15.1,
-      "gp": 67.0
-    },
-    {
-      "name": "Dejounte Murray",
-      "rank": 44,
-      "weekly": 46.51,
-      "mu": 40.9,
-      "sigma": 14.8,
-      "gp": 65.0
-    },
-    {
-      "name": "Walker Kessler",
-      "rank": 45,
-      "weekly": 46.48,
-      "mu": 40.4,
-      "sigma": 13.2,
-      "gp": 68.0
-    },
-    {
-      "name": "Brandon Ingram",
-      "rank": 46,
-      "weekly": 46.47,
-      "mu": 37.2,
-      "sigma": 15.0,
-      "gp": 72.0
-    },
-    {
-      "name": "LaMelo Ball",
-      "rank": 47,
-      "weekly": 46.26,
-      "mu": 40.4,
-      "sigma": 15.1,
-      "gp": 65.0
-    },
-    {
-      "name": "Julius Randle",
-      "rank": 48,
-      "weekly": 46.26,
-      "mu": 36.6,
-      "sigma": 14.2,
-      "gp": 75.0
-    },
-    {
-      "name": "De'Aaron Fox",
-      "rank": 49,
-      "weekly": 46.18,
-      "mu": 37.3,
-      "sigma": 14.4,
-      "gp": 72.0
-    },
-    {
-      "name": "Rudy Gobert",
-      "rank": 50,
-      "weekly": 45.86,
-      "mu": 37.5,
-      "sigma": 12.3,
-      "gp": 74.0
-    },
-    {
-      "name": "Jaylen Brown",
-      "rank": 51,
-      "weekly": 45.8,
-      "mu": 37.4,
-      "sigma": 15.0,
-      "gp": 70.0
-    },
-    {
-      "name": "Donovan Clingan",
-      "rank": 52,
-      "weekly": 45.5,
-      "mu": 37.1,
-      "sigma": 12.3,
-      "gp": 74.0
-    },
-    {
-      "name": "Kel'el Ware",
-      "rank": 53,
-      "weekly": 45.41,
-      "mu": 36.8,
-      "sigma": 12.7,
-      "gp": 74.0
-    },
-    {
-      "name": "Kawhi Leonard",
-      "rank": 54,
-      "weekly": 45.29,
-      "mu": 41.7,
-      "sigma": 15.9,
-      "gp": 60.0
-    },
-    {
-      "name": "Franz Wagner",
-      "rank": 55,
-      "weekly": 45.1,
-      "mu": 39.6,
-      "sigma": 15.2,
-      "gp": 64.0
-    },
-    {
-      "name": "Dyson Daniels",
-      "rank": 56,
-      "weekly": 45.1,
-      "mu": 36.5,
-      "sigma": 12.7,
-      "gp": 75.0
-    },
-    {
-      "name": "Zion Williamson",
-      "rank": 57,
-      "weekly": 44.96,
-      "mu": 41.5,
-      "sigma": 15.5,
-      "gp": 60.0
-    },
-    {
-      "name": "Nickeil Alexander-Walker",
-      "rank": 58,
-      "weekly": 44.8,
-      "mu": 35.1,
-      "sigma": 14.2,
-      "gp": 76.0
-    },
-    {
-      "name": "Lauri Markkanen",
-      "rank": 59,
-      "weekly": 44.66,
-      "mu": 38.6,
-      "sigma": 15.1,
-      "gp": 65.0
-    },
-    {
-      "name": "Immanuel Quickley",
-      "rank": 60,
-      "weekly": 44.55,
-      "mu": 36.9,
-      "sigma": 13.8,
-      "gp": 70.0
-    },
-    {
-      "name": "Deni Avdija",
-      "rank": 61,
-      "weekly": 44.4,
-      "mu": 37.4,
-      "sigma": 14.3,
-      "gp": 68.0
-    },
-    {
-      "name": "Naz Reid",
-      "rank": 62,
-      "weekly": 44.29,
-      "mu": 35.3,
-      "sigma": 13.2,
-      "gp": 74.0
-    },
-    {
-      "name": "Kon Knueppel",
-      "rank": 63,
-      "weekly": 44.08,
-      "mu": 34.5,
-      "sigma": 14.1,
-      "gp": 74.0
-    },
-    {
-      "name": "Matas Buzelis",
-      "rank": 64,
-      "weekly": 44.03,
-      "mu": 34.8,
-      "sigma": 13.6,
-      "gp": 75.0
-    },
-    {
-      "name": "Tyler Herro",
-      "rank": 65,
-      "weekly": 43.61,
-      "mu": 38.0,
-      "sigma": 15.1,
-      "gp": 64.0
-    },
-    {
-      "name": "Josh Hart",
-      "rank": 66,
-      "weekly": 43.5,
-      "mu": 37.4,
-      "sigma": 12.9,
-      "gp": 68.0
-    },
-    {
-      "name": "Jarrett Allen",
-      "rank": 67,
-      "weekly": 43.33,
-      "mu": 36.4,
-      "sigma": 12.7,
-      "gp": 70.0
-    },
-    {
-      "name": "Cameron Boozer",
-      "rank": 68,
-      "weekly": 43.31,
-      "mu": 35.8,
-      "sigma": 13.6,
-      "gp": 70.0
-    },
-    {
-      "name": "Brandon Miller",
-      "rank": 69,
-      "weekly": 43.24,
-      "mu": 35.5,
-      "sigma": 14.6,
-      "gp": 69.0
-    },
-    {
-      "name": "Payton Pritchard",
-      "rank": 70,
-      "weekly": 43.0,
-      "mu": 33.9,
-      "sigma": 13.5,
-      "gp": 77.0
-    },
-    {
-      "name": "VJ Edgecombe",
-      "rank": 71,
-      "weekly": 42.98,
-      "mu": 34.2,
-      "sigma": 12.9,
+      "rank": 13,
+      "weekly": 53.81,
+      "mu": 43.9,
+      "sigma": 14.7,
       "gp": 74.0
     },
     {
       "name": "Ausar Thompson",
-      "rank": 72,
-      "weekly": 42.93,
-      "mu": 34.5,
-      "sigma": 12.4,
+      "rank": 14,
+      "weekly": 52.82,
+      "mu": 43.4,
+      "sigma": 13.8,
       "gp": 74.0
     },
     {
-      "name": "Jaden McDaniels",
-      "rank": 73,
-      "weekly": 42.77,
-      "mu": 33.9,
-      "sigma": 13.0,
-      "gp": 74.0
-    },
-    {
-      "name": "Isaiah Hartenstein",
-      "rank": 74,
-      "weekly": 42.71,
-      "mu": 37.0,
-      "sigma": 12.2,
+      "name": "Jalen Johnson",
+      "rank": 15,
+      "weekly": 51.05,
+      "mu": 43.9,
+      "sigma": 15.1,
       "gp": 68.0
     },
     {
-      "name": "Ryan Rollins",
-      "rank": 75,
-      "weekly": 42.46,
-      "mu": 34.1,
+      "name": "Darius Acuff Jr.",
+      "rank": 16,
+      "weekly": 50.35,
+      "mu": 39.5,
+      "sigma": 15.9,
+      "gp": 82.0
+    },
+    {
+      "name": "Pascal Siakam",
+      "rank": 17,
+      "weekly": 50.17,
+      "mu": 40.8,
+      "sigma": 15.3,
+      "gp": 72.0
+    },
+    {
+      "name": "Jalen Brunson",
+      "rank": 18,
+      "weekly": 50.16,
+      "mu": 39.5,
+      "sigma": 15.6,
+      "gp": 79.4
+    },
+    {
+      "name": "Devin Booker",
+      "rank": 19,
+      "weekly": 49.92,
+      "mu": 39.0,
+      "sigma": 16.1,
+      "gp": 82.0
+    },
+    {
+      "name": "Anthony Davis",
+      "rank": 20,
+      "weekly": 49.89,
+      "mu": 51.1,
+      "sigma": 16.3,
+      "gp": 54.0
+    },
+    {
+      "name": "Trae Young",
+      "rank": 21,
+      "weekly": 49.87,
+      "mu": 39.9,
+      "sigma": 14.7,
+      "gp": 82.0
+    },
+    {
+      "name": "Domantas Sabonis",
+      "rank": 22,
+      "weekly": 49.69,
+      "mu": 40.5,
       "sigma": 13.5,
-      "gp": 72.0
+      "gp": 79.3
     },
     {
-      "name": "Keyonte George",
-      "rank": 76,
-      "weekly": 42.3,
-      "mu": 34.3,
-      "sigma": 14.3,
+      "name": "Tyrese Maxey",
+      "rank": 23,
+      "weekly": 49.58,
+      "mu": 40.9,
+      "sigma": 15.6,
       "gp": 70.0
     },
     {
-      "name": "Miles Bridges",
-      "rank": 77,
-      "weekly": 42.25,
-      "mu": 34.1,
-      "sigma": 13.1,
-      "gp": 72.0
-    },
-    {
-      "name": "Stephon Castle",
-      "rank": 78,
-      "weekly": 42.06,
-      "mu": 34.5,
-      "sigma": 13.6,
-      "gp": 70.0
-    },
-    {
-      "name": "Zach Edey",
-      "rank": 79,
-      "weekly": 41.9,
-      "mu": 37.0,
-      "sigma": 13.1,
-      "gp": 65.0
-    },
-    {
-      "name": "Dylan Harper",
-      "rank": 80,
-      "weekly": 41.67,
-      "mu": 33.6,
-      "sigma": 13.1,
-      "gp": 72.0
-    },
-    {
-      "name": "Alexandre Sarr",
-      "rank": 81,
-      "weekly": 41.66,
-      "mu": 35.4,
+      "name": "Dyson Daniels",
+      "rank": 24,
+      "weekly": 49.35,
+      "mu": 40.6,
       "sigma": 12.9,
-      "gp": 68.0
-    },
-    {
-      "name": "CJ McCollum",
-      "rank": 82,
-      "weekly": 41.47,
-      "mu": 32.6,
-      "sigma": 13.6,
-      "gp": 73.0
-    },
-    {
-      "name": "Keegan Murray",
-      "rank": 83,
-      "weekly": 41.37,
-      "mu": 33.5,
-      "sigma": 12.8,
-      "gp": 72.0
-    },
-    {
-      "name": "Coby White",
-      "rank": 84,
-      "weekly": 40.99,
-      "mu": 32.3,
-      "sigma": 13.9,
-      "gp": 72.0
-    },
-    {
-      "name": "Zach LaVine",
-      "rank": 85,
-      "weekly": 40.86,
-      "mu": 33.3,
-      "sigma": 14.8,
-      "gp": 68.0
-    },
-    {
-      "name": "Day'Ron Sharpe",
-      "rank": 86,
-      "weekly": 40.84,
-      "mu": 34.9,
-      "sigma": 12.4,
-      "gp": 68.0
-    },
-    {
-      "name": "Andrew Wiggins",
-      "rank": 87,
-      "weekly": 40.63,
-      "mu": 34.1,
-      "sigma": 13.3,
-      "gp": 68.0
-    },
-    {
-      "name": "John Collins",
-      "rank": 88,
-      "weekly": 40.54,
-      "mu": 33.1,
-      "sigma": 13.2,
-      "gp": 70.0
-    },
-    {
-      "name": "Caleb Wilson",
-      "rank": 89,
-      "weekly": 40.48,
-      "mu": 32.8,
-      "sigma": 12.5,
-      "gp": 72.0
-    },
-    {
-      "name": "Ja Morant",
-      "rank": 90,
-      "weekly": 40.36,
-      "mu": 35.8,
-      "sigma": 14.5,
-      "gp": 62.0
-    },
-    {
-      "name": "Brandin Podziemski",
-      "rank": 91,
-      "weekly": 40.36,
-      "mu": 32.0,
-      "sigma": 12.3,
-      "gp": 78.0
-    },
-    {
-      "name": "Derik Queen",
-      "rank": 92,
-      "weekly": 40.15,
-      "mu": 31.9,
-      "sigma": 12.2,
-      "gp": 80.0
-    },
-    {
-      "name": "OG Anunoby",
-      "rank": 93,
-      "weekly": 40.03,
-      "mu": 33.4,
-      "sigma": 13.3,
-      "gp": 68.0
-    },
-    {
-      "name": "Mikal Bridges",
-      "rank": 94,
-      "weekly": 39.99,
-      "mu": 31.4,
-      "sigma": 12.6,
-      "gp": 80.0
-    },
-    {
-      "name": "Jabari Smith Jr.",
-      "rank": 95,
-      "weekly": 39.89,
-      "mu": 31.5,
-      "sigma": 12.3,
       "gp": 75.0
     },
     {
-      "name": "Nicolas Claxton",
-      "rank": 96,
-      "weekly": 39.76,
-      "mu": 33.3,
-      "sigma": 11.9,
-      "gp": 70.0
+      "name": "Cade Cunningham",
+      "rank": 25,
+      "weekly": 49.03,
+      "mu": 51.5,
+      "sigma": 17.9,
+      "gp": 51.0
     },
     {
-      "name": "Kyrie Irving",
-      "rank": 97,
-      "weekly": 39.75,
-      "mu": 38.8,
-      "sigma": 14.9,
-      "gp": 55.0
-    },
-    {
-      "name": "Michael Porter Jr.",
-      "rank": 98,
-      "weekly": 39.53,
-      "mu": 36.0,
+      "name": "Davion Mitchell",
+      "rank": 26,
+      "weekly": 48.68,
+      "mu": 38.9,
       "sigma": 14.4,
+      "gp": 79.4
+    },
+    {
+      "name": "Donovan Clingan",
+      "rank": 27,
+      "weekly": 48.51,
+      "mu": 39.9,
+      "sigma": 12.7,
+      "gp": 82.0
+    },
+    {
+      "name": "Stephon Castle",
+      "rank": 28,
+      "weekly": 48.27,
+      "mu": 38.6,
+      "sigma": 14.2,
+      "gp": 79.6
+    },
+    {
+      "name": "Deni Avdija",
+      "rank": 29,
+      "weekly": 48.18,
+      "mu": 40.9,
+      "sigma": 15.0,
+      "gp": 68.0
+    },
+    {
+      "name": "Walker Kessler",
+      "rank": 30,
+      "weekly": 48.17,
+      "mu": 42.2,
+      "sigma": 13.1,
+      "gp": 68.0
+    },
+    {
+      "name": "Jaden McDaniels",
+      "rank": 31,
+      "weekly": 47.93,
+      "mu": 38.2,
+      "sigma": 14.2,
+      "gp": 79.5
+    },
+    {
+      "name": "Austin Reaves",
+      "rank": 32,
+      "weekly": 47.89,
+      "mu": 40.2,
+      "sigma": 16.6,
+      "gp": 66.6
+    },
+    {
+      "name": "James Harden",
+      "rank": 33,
+      "weekly": 47.63,
+      "mu": 37.5,
+      "sigma": 14.8,
+      "gp": 79.4
+    },
+    {
+      "name": "Keyonte George",
+      "rank": 34,
+      "weekly": 47.57,
+      "mu": 37.3,
+      "sigma": 15.1,
+      "gp": 79.5
+    },
+    {
+      "name": "Cedric Coward",
+      "rank": 35,
+      "weekly": 46.95,
+      "mu": 37.4,
+      "sigma": 14.0,
+      "gp": 79.6
+    },
+    {
+      "name": "Evan Mobley",
+      "rank": 36,
+      "weekly": 46.61,
+      "mu": 40.0,
+      "sigma": 13.9,
+      "gp": 68.0
+    },
+    {
+      "name": "Yaxel Lendeborg",
+      "rank": 37,
+      "weekly": 46.42,
+      "mu": 37.0,
+      "sigma": 13.9,
+      "gp": 82.0
+    },
+    {
+      "name": "Kevin Durant",
+      "rank": 38,
+      "weekly": 46.14,
+      "mu": 36.0,
+      "sigma": 14.8,
+      "gp": 82.0
+    },
+    {
+      "name": "Anthony Edwards",
+      "rank": 39,
+      "weekly": 46.11,
+      "mu": 46.8,
+      "sigma": 18.0,
+      "gp": 52.0
+    },
+    {
+      "name": "Julius Randle",
+      "rank": 40,
+      "weekly": 46.06,
+      "mu": 35.9,
+      "sigma": 15.0,
+      "gp": 82.0
+    },
+    {
+      "name": "Immanuel Quickley",
+      "rank": 41,
+      "weekly": 45.76,
+      "mu": 36.5,
+      "sigma": 13.6,
+      "gp": 74.1
+    },
+    {
+      "name": "Onyeka Okongwu",
+      "rank": 42,
+      "weekly": 45.58,
+      "mu": 36.6,
+      "sigma": 13.1,
+      "gp": 82.0
+    },
+    {
+      "name": "Zion Williamson",
+      "rank": 43,
+      "weekly": 45.24,
+      "mu": 41.7,
+      "sigma": 15.7,
       "gp": 60.0
     },
     {
-      "name": "Sandro Mamukelashvili",
-      "rank": 99,
-      "weekly": 39.23,
-      "mu": 31.1,
-      "sigma": 12.0,
-      "gp": 74.0
-    },
-    {
-      "name": "Jalen Green",
-      "rank": 100,
-      "weekly": 38.63,
-      "mu": 31.3,
-      "sigma": 13.6,
-      "gp": 69.0
-    },
-    {
-      "name": "RJ Barrett",
-      "rank": 101,
-      "weekly": 38.58,
-      "mu": 36.1,
+      "name": "Kyshawn George",
+      "rank": 44,
+      "weekly": 44.96,
+      "mu": 35.4,
       "sigma": 14.1,
-      "gp": 58.0
+      "gp": 77.0
     },
     {
-      "name": "Jaime Jaquez Jr.",
-      "rank": 102,
-      "weekly": 38.53,
-      "mu": 30.8,
+      "name": "Franz Wagner",
+      "rank": 45,
+      "weekly": 44.7,
+      "mu": 47.3,
+      "sigma": 17.0,
+      "gp": 50.0
+    },
+    {
+      "name": "Desmond Bane",
+      "rank": 46,
+      "weekly": 44.44,
+      "mu": 34.6,
+      "sigma": 14.5,
+      "gp": 82.0
+    },
+    {
+      "name": "LeBron James",
+      "rank": 47,
+      "weekly": 44.42,
+      "mu": 44.9,
+      "sigma": 15.4,
+      "gp": 54.0
+    },
+    {
+      "name": "Amen Thompson",
+      "rank": 48,
+      "weekly": 44.11,
+      "mu": 35.1,
+      "sigma": 13.2,
+      "gp": 79.4
+    },
+    {
+      "name": "Ayo Dosunmu",
+      "rank": 49,
+      "weekly": 43.59,
+      "mu": 34.1,
+      "sigma": 13.9,
+      "gp": 82.0
+    },
+    {
+      "name": "Josh Giddey",
+      "rank": 50,
+      "weekly": 43.46,
+      "mu": 34.5,
+      "sigma": 13.2,
+      "gp": 76.7
+    },
+    {
+      "name": "Jarrett Allen",
+      "rank": 51,
+      "weekly": 43.33,
+      "mu": 34.9,
       "sigma": 12.4,
-      "gp": 72.0
+      "gp": 76.7
+    },
+    {
+      "name": "Cam Spencer",
+      "rank": 52,
+      "weekly": 43.17,
+      "mu": 34.1,
+      "sigma": 13.3,
+      "gp": 82.0
+    },
+    {
+      "name": "Brandin Podziemski",
+      "rank": 53,
+      "weekly": 43.12,
+      "mu": 34.0,
+      "sigma": 13.4,
+      "gp": 76.9
+    },
+    {
+      "name": "VJ Edgecombe",
+      "rank": 54,
+      "weekly": 43.0,
+      "mu": 34.5,
+      "sigma": 12.5,
+      "gp": 79.4
+    },
+    {
+      "name": "Michael Porter Jr.",
+      "rank": 55,
+      "weekly": 42.85,
+      "mu": 33.5,
+      "sigma": 13.7,
+      "gp": 74.5
+    },
+    {
+      "name": "Darius Garland",
+      "rank": 56,
+      "weekly": 42.74,
+      "mu": 32.8,
+      "sigma": 14.6,
+      "gp": 74.1
+    },
+    {
+      "name": "LaMelo Ball",
+      "rank": 57,
+      "weekly": 42.36,
+      "mu": 36.6,
+      "sigma": 14.6,
+      "gp": 64.6
+    },
+    {
+      "name": "Day'Ron Sharpe",
+      "rank": 58,
+      "weekly": 42.01,
+      "mu": 34.0,
+      "sigma": 11.7,
+      "gp": 79.4
+    },
+    {
+      "name": "Anthony Black",
+      "rank": 59,
+      "weekly": 41.68,
+      "mu": 33.0,
+      "sigma": 12.8,
+      "gp": 73.8
+    },
+    {
+      "name": "Miles Bridges",
+      "rank": 60,
+      "weekly": 41.41,
+      "mu": 32.9,
+      "sigma": 12.5,
+      "gp": 82.0
+    },
+    {
+      "name": "Naz Reid",
+      "rank": 61,
+      "weekly": 41.33,
+      "mu": 32.5,
+      "sigma": 13.1,
+      "gp": 82.0
+    },
+    {
+      "name": "Paolo Banchero",
+      "rank": 62,
+      "weekly": 41.22,
+      "mu": 42.9,
+      "sigma": 15.5,
+      "gp": 51.0
+    },
+    {
+      "name": "Derrick White",
+      "rank": 63,
+      "weekly": 41.18,
+      "mu": 32.7,
+      "sigma": 12.5,
+      "gp": 76.7
+    },
+    {
+      "name": "Paul George",
+      "rank": 64,
+      "weekly": 40.95,
+      "mu": 34.8,
+      "sigma": 14.1,
+      "gp": 66.1
+    },
+    {
+      "name": "Dylan Harper",
+      "rank": 65,
+      "weekly": 40.84,
+      "mu": 35.2,
+      "sigma": 13.9,
+      "gp": 65.1
+    },
+    {
+      "name": "Joel Embiid",
+      "rank": 66,
+      "weekly": 40.76,
+      "mu": 39.8,
+      "sigma": 14.0,
+      "gp": 56.4
+    },
+    {
+      "name": "Brandon Miller",
+      "rank": 67,
+      "weekly": 40.7,
+      "mu": 31.6,
+      "sigma": 13.3,
+      "gp": 79.3
+    },
+    {
+      "name": "Nickeil Alexander-Walker",
+      "rank": 68,
+      "weekly": 40.68,
+      "mu": 31.6,
+      "sigma": 13.4,
+      "gp": 82.0
+    },
+    {
+      "name": "Isaiah Hartenstein",
+      "rank": 69,
+      "weekly": 40.64,
+      "mu": 32.8,
+      "sigma": 11.5,
+      "gp": 74.3
+    },
+    {
+      "name": "Stephen Curry",
+      "rank": 70,
+      "weekly": 40.59,
+      "mu": 45.0,
+      "sigma": 18.4,
+      "gp": 45.0
+    },
+    {
+      "name": "Tyler Herro",
+      "rank": 71,
+      "weekly": 40.42,
+      "mu": 33.5,
+      "sigma": 14.3,
+      "gp": 67.1
+    },
+    {
+      "name": "Moussa Diabaté",
+      "rank": 72,
+      "weekly": 40.37,
+      "mu": 34.6,
+      "sigma": 11.8,
+      "gp": 68.3
+    },
+    {
+      "name": "Aday Mara",
+      "rank": 73,
+      "weekly": 39.78,
+      "mu": 33.4,
+      "sigma": 12.2,
+      "gp": 69.2
+    },
+    {
+      "name": "Jabari Smith Jr.",
+      "rank": 74,
+      "weekly": 39.55,
+      "mu": 31.2,
+      "sigma": 12.2,
+      "gp": 79.4
+    },
+    {
+      "name": "Ace Bailey",
+      "rank": 75,
+      "weekly": 39.5,
+      "mu": 30.9,
+      "sigma": 12.6,
+      "gp": 82.0
+    },
+    {
+      "name": "Daniel Gafford",
+      "rank": 76,
+      "weekly": 39.16,
+      "mu": 31.1,
+      "sigma": 11.9,
+      "gp": 82.0
+    },
+    {
+      "name": "AJ Dybantsa",
+      "rank": 77,
+      "weekly": 39.0,
+      "mu": 31.1,
+      "sigma": 12.6,
+      "gp": 72.1
+    },
+    {
+      "name": "Kel'el Ware",
+      "rank": 78,
+      "weekly": 38.99,
+      "mu": 31.1,
+      "sigma": 11.6,
+      "gp": 82.0
+    },
+    {
+      "name": "Jeremiah Fears",
+      "rank": 79,
+      "weekly": 38.98,
+      "mu": 30.5,
+      "sigma": 12.5,
+      "gp": 82.0
     },
     {
       "name": "Mark Williams",
-      "rank": 103,
+      "rank": 80,
       "weekly": 38.44,
       "mu": 35.1,
       "sigma": 12.3,
       "gp": 62.0
     },
     {
-      "name": "Paul George",
-      "rank": 104,
+      "name": "Ivica Zubac",
+      "rank": 81,
       "weekly": 38.38,
-      "mu": 36.1,
-      "sigma": 13.8,
-      "gp": 58.0
-    },
-    {
-      "name": "Neemias Queta",
-      "rank": 105,
-      "weekly": 38.27,
-      "mu": 30.6,
+      "mu": 30.8,
       "sigma": 11.3,
-      "gp": 75.0
+      "gp": 73.8
     },
     {
-      "name": "Quentin Grimes",
-      "rank": 106,
-      "weekly": 38.08,
-      "mu": 29.5,
-      "sigma": 12.6,
-      "gp": 74.0
+      "name": "Zach LaVine",
+      "rank": 82,
+      "weekly": 38.06,
+      "mu": 33.0,
+      "sigma": 14.2,
+      "gp": 62.9
     },
     {
-      "name": "Cedric Coward",
-      "rank": 107,
-      "weekly": 38.0,
-      "mu": 31.0,
-      "sigma": 12.6,
-      "gp": 70.0
-    },
-    {
-      "name": "Joel Embiid",
-      "rank": 108,
-      "weekly": 37.97,
-      "mu": 38.4,
-      "sigma": 15.1,
-      "gp": 52.0
-    },
-    {
-      "name": "Myles Turner",
-      "rank": 109,
-      "weekly": 37.96,
-      "mu": 31.1,
-      "sigma": 12.3,
-      "gp": 70.0
-    },
-    {
-      "name": "Norman Powell",
-      "rank": 110,
-      "weekly": 37.57,
+      "name": "Fred VanVleet",
+      "rank": 83,
+      "weekly": 37.88,
       "mu": 31.6,
-      "sigma": 14.1,
-      "gp": 65.0
-    },
-    {
-      "name": "Ajay Mitchell",
-      "rank": 111,
-      "weekly": 37.53,
-      "mu": 31.3,
-      "sigma": 12.5,
-      "gp": 68.0
-    },
-    {
-      "name": "Ty Jerome",
-      "rank": 112,
-      "weekly": 37.38,
-      "mu": 34.2,
-      "sigma": 13.4,
-      "gp": 60.0
-    },
-    {
-      "name": "Saddiq Bey",
-      "rank": 113,
-      "weekly": 37.29,
-      "mu": 29.8,
       "sigma": 12.1,
-      "gp": 72.0
+      "gp": 68.8
     },
     {
-      "name": "Christian Braun",
-      "rank": 114,
-      "weekly": 37.17,
-      "mu": 29.7,
-      "sigma": 12.0,
-      "gp": 72.0
-    },
-    {
-      "name": "Collin Murray-Boyles",
-      "rank": 115,
-      "weekly": 37.03,
-      "mu": 31.4,
-      "sigma": 11.7,
-      "gp": 68.0
-    },
-    {
-      "name": "Toumani Camara",
-      "rank": 116,
-      "weekly": 37.0,
-      "mu": 29.0,
-      "sigma": 11.8,
-      "gp": 80.0
-    },
-    {
-      "name": "Jalen Suggs",
-      "rank": 117,
-      "weekly": 36.97,
-      "mu": 33.7,
-      "sigma": 13.4,
-      "gp": 60.0
-    },
-    {
-      "name": "Jakob Poeltl",
-      "rank": 118,
-      "weekly": 36.95,
-      "mu": 35.3,
-      "sigma": 12.6,
-      "gp": 58.0
-    },
-    {
-      "name": "P.J. Washington",
-      "rank": 119,
-      "weekly": 36.93,
-      "mu": 30.9,
-      "sigma": 12.1,
-      "gp": 68.0
-    },
-    {
-      "name": "Gui Santos",
-      "rank": 120,
-      "weekly": 36.56,
-      "mu": 29.2,
-      "sigma": 11.8,
-      "gp": 72.0
-    },
-    {
-      "name": "Collin Gillespie",
-      "rank": 121,
-      "weekly": 36.55,
-      "mu": 28.7,
-      "sigma": 11.6,
-      "gp": 75.0
-    },
-    {
-      "name": "Reed Sheppard",
-      "rank": 122,
-      "weekly": 36.19,
-      "mu": 28.1,
-      "sigma": 11.9,
-      "gp": 74.0
-    },
-    {
-      "name": "Tre Jones",
-      "rank": 123,
-      "weekly": 36.12,
-      "mu": 30.2,
-      "sigma": 11.9,
-      "gp": 68.0
-    },
-    {
-      "name": "Cason Wallace",
-      "rank": 124,
-      "weekly": 36.02,
-      "mu": 28.4,
-      "sigma": 11.2,
-      "gp": 78.0
-    },
-    {
-      "name": "Draymond Green",
-      "rank": 125,
-      "weekly": 35.96,
-      "mu": 30.1,
-      "sigma": 11.9,
-      "gp": 68.0
-    },
-    {
-      "name": "Bobby Portis",
-      "rank": 126,
-      "weekly": 35.78,
-      "mu": 29.9,
-      "sigma": 11.8,
-      "gp": 68.0
-    },
-    {
-      "name": "Devin Vassell",
-      "rank": 127,
-      "weekly": 35.39,
+      "name": "Daniss Jenkins",
+      "rank": 84,
+      "weekly": 37.71,
       "mu": 29.3,
-      "sigma": 12.1,
-      "gp": 68.0
+      "sigma": 12.4,
+      "gp": 82.0
+    },
+    {
+      "name": "Wendell Carter Jr.",
+      "rank": 85,
+      "weekly": 37.51,
+      "mu": 29.7,
+      "sigma": 11.5,
+      "gp": 82.0
+    },
+    {
+      "name": "Kyrie Irving",
+      "rank": 86,
+      "weekly": 37.26,
+      "mu": 36.6,
+      "sigma": 13.8,
+      "gp": 54.7
+    },
+    {
+      "name": "Jrue Holiday",
+      "rank": 87,
+      "weekly": 37.06,
+      "mu": 30.4,
+      "sigma": 12.5,
+      "gp": 69.2
+    },
+    {
+      "name": "Alex Sarr",
+      "rank": 88,
+      "weekly": 37.03,
+      "mu": 29.3,
+      "sigma": 11.4,
+      "gp": 79.5
     },
     {
       "name": "Andrew Nembhard",
-      "rank": 128,
-      "weekly": 35.07,
-      "mu": 30.4,
-      "sigma": 12.5,
-      "gp": 64.0
+      "rank": 89,
+      "weekly": 37.02,
+      "mu": 28.7,
+      "sigma": 12.2,
+      "gp": 76.5
     },
     {
-      "name": "Anthony Black",
-      "rank": 129,
-      "weekly": 35.07,
+      "name": "Rudy Gobert",
+      "rank": 90,
+      "weekly": 36.83,
+      "mu": 29.6,
+      "sigma": 10.6,
+      "gp": 77.0
+    },
+    {
+      "name": "Devin Vassell",
+      "rank": 91,
+      "weekly": 36.74,
       "mu": 29.0,
-      "sigma": 12.1,
-      "gp": 68.0
+      "sigma": 11.4,
+      "gp": 74.8
     },
     {
-      "name": "Naji Marshall",
-      "rank": 130,
-      "weekly": 34.96,
-      "mu": 27.6,
-      "sigma": 11.8,
-      "gp": 72.0
+      "name": "Jalen Smith",
+      "rank": 92,
+      "weekly": 36.69,
+      "mu": 32.5,
+      "sigma": 12.2,
+      "gp": 63.5
     },
     {
-      "name": "DeMar DeRozan",
-      "rank": 131,
-      "weekly": 34.89,
-      "mu": 27.4,
+      "name": "OG Anunoby",
+      "rank": 93,
+      "weekly": 36.6,
+      "mu": 30.9,
+      "sigma": 12.4,
+      "gp": 66.6
+    },
+    {
+      "name": "Darryn Peterson",
+      "rank": 94,
+      "weekly": 36.6,
+      "mu": 30.8,
+      "sigma": 12.4,
+      "gp": 67.1
+    },
+    {
+      "name": "Neemias Queta",
+      "rank": 95,
+      "weekly": 36.6,
+      "mu": 28.8,
+      "sigma": 11.5,
+      "gp": 74.1
+    },
+    {
+      "name": "Collin Murray-Boyles",
+      "rank": 96,
+      "weekly": 36.47,
+      "mu": 31.3,
       "sigma": 12.0,
-      "gp": 72.0
+      "gp": 66.1
+    },
+    {
+      "name": "Ajay Mitchell",
+      "rank": 97,
+      "weekly": 36.42,
+      "mu": 31.4,
+      "sigma": 13.0,
+      "gp": 64.1
+    },
+    {
+      "name": "Matas Buzelis",
+      "rank": 98,
+      "weekly": 36.42,
+      "mu": 27.9,
+      "sigma": 12.5,
+      "gp": 82.0
+    },
+    {
+      "name": "Brook Lopez",
+      "rank": 99,
+      "weekly": 36.21,
+      "mu": 28.1,
+      "sigma": 11.8,
+      "gp": 82.0
+    },
+    {
+      "name": "Christian Braun",
+      "rank": 100,
+      "weekly": 35.98,
+      "mu": 28.1,
+      "sigma": 11.7,
+      "gp": 79.3
+    },
+    {
+      "name": "Paul Reed",
+      "rank": 101,
+      "weekly": 35.6,
+      "mu": 30.5,
+      "sigma": 11.5,
+      "gp": 66.6
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "rank": 102,
+      "weekly": 35.34,
+      "mu": 27.4,
+      "sigma": 11.7,
+      "gp": 77.0
+    },
+    {
+      "name": "Tari Eason",
+      "rank": 103,
+      "weekly": 35.31,
+      "mu": 27.6,
+      "sigma": 11.4,
+      "gp": 82.0
+    },
+    {
+      "name": "Trey Murphy III",
+      "rank": 104,
+      "weekly": 34.98,
+      "mu": 32.1,
+      "sigma": 13.1,
+      "gp": 58.9
+    },
+    {
+      "name": "Jaylen Brown",
+      "rank": 105,
+      "weekly": 34.95,
+      "mu": 34.4,
+      "sigma": 13.7,
+      "gp": 53.8
+    },
+    {
+      "name": "Ryan Rollins",
+      "rank": 106,
+      "weekly": 34.89,
+      "mu": 26.9,
+      "sigma": 11.7,
+      "gp": 77.0
+    },
+    {
+      "name": "Toumani Camara",
+      "rank": 107,
+      "weekly": 34.78,
+      "mu": 26.8,
+      "sigma": 11.8,
+      "gp": 82.0
+    },
+    {
+      "name": "RJ Barrett",
+      "rank": 108,
+      "weekly": 34.74,
+      "mu": 32.1,
+      "sigma": 13.2,
+      "gp": 58.2
+    },
+    {
+      "name": "Saddiq Bey",
+      "rank": 109,
+      "weekly": 34.7,
+      "mu": 27.1,
+      "sigma": 11.2,
+      "gp": 82.0
+    },
+    {
+      "name": "Brayden Burries",
+      "rank": 110,
+      "weekly": 34.57,
+      "mu": 27.0,
+      "sigma": 11.1,
+      "gp": 82.0
+    },
+    {
+      "name": "Derik Queen",
+      "rank": 111,
+      "weekly": 34.55,
+      "mu": 26.9,
+      "sigma": 11.3,
+      "gp": 82.0
+    },
+    {
+      "name": "Jakob Poeltl",
+      "rank": 112,
+      "weekly": 34.2,
+      "mu": 28.4,
+      "sigma": 11.2,
+      "gp": 68.8
+    },
+    {
+      "name": "Dillon Brooks",
+      "rank": 113,
+      "weekly": 34.16,
+      "mu": 26.5,
+      "sigma": 12.5,
+      "gp": 71.4
+    },
+    {
+      "name": "Tre Jones",
+      "rank": 114,
+      "weekly": 34.01,
+      "mu": 26.3,
+      "sigma": 11.3,
+      "gp": 82.0
+    },
+    {
+      "name": "Jared McCain",
+      "rank": 115,
+      "weekly": 34.0,
+      "mu": 25.8,
+      "sigma": 12.1,
+      "gp": 82.0
+    },
+    {
+      "name": "Mikal Bridges",
+      "rank": 116,
+      "weekly": 33.97,
+      "mu": 26.4,
+      "sigma": 11.2,
+      "gp": 82.0
+    },
+    {
+      "name": "Grayson Allen",
+      "rank": 117,
+      "weekly": 33.84,
+      "mu": 26.6,
+      "sigma": 12.1,
+      "gp": 71.1
+    },
+    {
+      "name": "Jaxson Hayes",
+      "rank": 118,
+      "weekly": 33.65,
+      "mu": 26.8,
+      "sigma": 11.0,
+      "gp": 72.1
+    },
+    {
+      "name": "Jalen Suggs",
+      "rank": 119,
+      "weekly": 33.61,
+      "mu": 29.3,
+      "sigma": 12.3,
+      "gp": 62.9
+    },
+    {
+      "name": "Kelly Oubre Jr.",
+      "rank": 120,
+      "weekly": 33.53,
+      "mu": 25.9,
+      "sigma": 11.3,
+      "gp": 82.0
+    },
+    {
+      "name": "Payton Pritchard",
+      "rank": 121,
+      "weekly": 33.5,
+      "mu": 25.8,
+      "sigma": 11.4,
+      "gp": 74.1
+    },
+    {
+      "name": "Josh Hart",
+      "rank": 122,
+      "weekly": 33.35,
+      "mu": 27.6,
+      "sigma": 10.7,
+      "gp": 69.2
+    },
+    {
+      "name": "Derrick Jones Jr.",
+      "rank": 123,
+      "weekly": 33.06,
+      "mu": 25.6,
+      "sigma": 11.0,
+      "gp": 79.3
+    },
+    {
+      "name": "Cameron Boozer",
+      "rank": 124,
+      "weekly": 33.05,
+      "mu": 35.5,
+      "sigma": 13.5,
+      "gp": 48.2
+    },
+    {
+      "name": "Bones Hyland",
+      "rank": 125,
+      "weekly": 32.93,
+      "mu": 25.6,
+      "sigma": 11.6,
+      "gp": 72.1
+    },
+    {
+      "name": "Ty Jerome",
+      "rank": 126,
+      "weekly": 32.92,
+      "mu": 36.0,
+      "sigma": 14.9,
+      "gp": 45.8
+    },
+    {
+      "name": "Tristan da Silva",
+      "rank": 127,
+      "weekly": 32.66,
+      "mu": 24.8,
+      "sigma": 11.6,
+      "gp": 79.3
+    },
+    {
+      "name": "Klay Thompson",
+      "rank": 128,
+      "weekly": 32.42,
+      "mu": 24.6,
+      "sigma": 11.4,
+      "gp": 79.4
+    },
+    {
+      "name": "John Collins",
+      "rank": 129,
+      "weekly": 32.29,
+      "mu": 24.6,
+      "sigma": 11.2,
+      "gp": 79.4
+    },
+    {
+      "name": "Rui Hachimura",
+      "rank": 130,
+      "weekly": 32.27,
+      "mu": 26.4,
+      "sigma": 11.4,
+      "gp": 68.3
+    },
+    {
+      "name": "Cameron Johnson",
+      "rank": 131,
+      "weekly": 32.13,
+      "mu": 24.7,
+      "sigma": 11.0,
+      "gp": 73.8
     },
     {
       "name": "De'Andre Hunter",
       "rank": 132,
-      "weekly": 34.88,
-      "mu": 29.4,
-      "sigma": 13.0,
-      "gp": 65.0
+      "weekly": 32.11,
+      "mu": 24.4,
+      "sigma": 11.3,
+      "gp": 76.5
     },
     {
-      "name": "Jusuf Nurkic",
+      "name": "P.J. Washington",
       "rank": 133,
-      "weekly": 34.84,
-      "mu": 33.1,
-      "sigma": 12.1,
-      "gp": 58.0
-    },
-    {
-      "name": "Jonathan Kuminga",
-      "rank": 134,
-      "weekly": 34.81,
-      "mu": 28.1,
+      "weekly": 31.72,
+      "mu": 28.6,
       "sigma": 11.9,
-      "gp": 70.0
-    },
-    {
-      "name": "Mitchell Robinson",
-      "rank": 135,
-      "weekly": 34.67,
-      "mu": 30.7,
-      "sigma": 10.7,
-      "gp": 65.0
-    },
-    {
-      "name": "Wendell Carter Jr.",
-      "rank": 136,
-      "weekly": 34.63,
-      "mu": 28.5,
-      "sigma": 11.1,
-      "gp": 70.0
-    },
-    {
-      "name": "Kristaps Porzingis",
-      "rank": 137,
-      "weekly": 34.56,
-      "mu": 35.7,
-      "sigma": 13.4,
-      "gp": 51.0
-    },
-    {
-      "name": "Ayo Dosunmu",
-      "rank": 138,
-      "weekly": 34.52,
-      "mu": 27.0,
-      "sigma": 11.6,
-      "gp": 73.0
+      "gp": 60.1
     },
     {
       "name": "Peyton Watson",
-      "rank": 139,
-      "weekly": 34.49,
-      "mu": 28.0,
-      "sigma": 11.6,
-      "gp": 70.0
+      "rank": 134,
+      "weekly": 31.61,
+      "mu": 25.0,
+      "sigma": 10.9,
+      "gp": 71.4
     },
     {
-      "name": "Davion Mitchell",
-      "rank": 140,
-      "weekly": 34.24,
-      "mu": 26.8,
-      "sigma": 11.4,
-      "gp": 73.0
-    },
-    {
-      "name": "Darius Acuff Jr.",
-      "rank": 141,
-      "weekly": 34.19,
-      "mu": 26.8,
-      "sigma": 11.8,
-      "gp": 72.0
-    },
-    {
-      "name": "Moussa Diabaté",
-      "rank": 142,
-      "weekly": 34.04,
-      "mu": 27.6,
-      "sigma": 10.4,
-      "gp": 72.0
-    },
-    {
-      "name": "Damian Lillard",
-      "rank": 143,
-      "weekly": 34.01,
-      "mu": 35.2,
-      "sigma": 14.1,
-      "gp": 50.0
-    },
-    {
-      "name": "Malik Monk",
-      "rank": 144,
-      "weekly": 33.97,
-      "mu": 27.8,
-      "sigma": 12.2,
-      "gp": 68.0
-    },
-    {
-      "name": "Santi Aldama",
-      "rank": 145,
-      "weekly": 33.85,
-      "mu": 29.4,
-      "sigma": 11.8,
-      "gp": 64.0
-    },
-    {
-      "name": "Egor Demin",
-      "rank": 146,
-      "weekly": 33.7,
-      "mu": 27.3,
-      "sigma": 11.9,
-      "gp": 69.0
-    },
-    {
-      "name": "Paul Reed",
-      "rank": 147,
-      "weekly": 33.47,
-      "mu": 27.7,
-      "sigma": 11.0,
-      "gp": 69.0
-    },
-    {
-      "name": "Cameron Johnson",
-      "rank": 148,
-      "weekly": 33.43,
-      "mu": 30.2,
-      "sigma": 12.5,
-      "gp": 60.0
-    },
-    {
-      "name": "Ace Bailey",
-      "rank": 149,
-      "weekly": 33.32,
-      "mu": 26.1,
-      "sigma": 11.6,
-      "gp": 72.0
-    },
-    {
-      "name": "Kyshawn George",
-      "rank": 150,
-      "weekly": 33.25,
-      "mu": 27.4,
-      "sigma": 11.6,
-      "gp": 68.0
-    },
-    {
-      "name": "Fred VanVleet",
-      "rank": 151,
-      "weekly": 33.04,
-      "mu": 30.2,
-      "sigma": 11.9,
-      "gp": 60.0
-    },
-    {
-      "name": "Daniss Jenkins",
-      "rank": 152,
-      "weekly": 33.04,
-      "mu": 25.9,
-      "sigma": 11.4,
-      "gp": 72.0
+      "name": "Collin Gillespie",
+      "rank": 135,
+      "weekly": 31.58,
+      "mu": 25.6,
+      "sigma": 11.2,
+      "gp": 68.8
     },
     {
       "name": "Aaron Nesmith",
-      "rank": 153,
-      "weekly": 33.03,
-      "mu": 26.6,
-      "sigma": 11.9,
-      "gp": 69.0
-    },
-    {
-      "name": "Kevin Porter Jr.",
-      "rank": 154,
-      "weekly": 32.55,
-      "mu": 29.5,
-      "sigma": 12.1,
-      "gp": 60.0
-    },
-    {
-      "name": "Nikola Vucevic",
-      "rank": 155,
-      "weekly": 32.39,
-      "mu": 28.5,
-      "sigma": 10.9,
-      "gp": 64.0
-    },
-    {
-      "name": "Jeremiah Fears",
-      "rank": 156,
-      "weekly": 32.32,
-      "mu": 24.6,
-      "sigma": 11.4,
-      "gp": 74.0
-    },
-    {
-      "name": "Darryn Peterson",
-      "rank": 157,
-      "weekly": 32.22,
-      "mu": 26.0,
-      "sigma": 12.0,
-      "gp": 68.0
-    },
-    {
-      "name": "Cam Spencer",
-      "rank": 158,
-      "weekly": 31.82,
-      "mu": 27.1,
-      "sigma": 11.4,
-      "gp": 65.0
-    },
-    {
-      "name": "Jaylin Williams",
-      "rank": 159,
-      "weekly": 31.77,
-      "mu": 26.3,
-      "sigma": 10.9,
-      "gp": 68.0
-    },
-    {
-      "name": "Dillon Brooks",
-      "rank": 160,
-      "weekly": 31.73,
-      "mu": 27.1,
-      "sigma": 12.4,
-      "gp": 63.0
-    },
-    {
-      "name": "Aaron Gordon",
-      "rank": 161,
-      "weekly": 31.63,
-      "mu": 29.2,
-      "sigma": 12.2,
-      "gp": 58.0
-    },
-    {
-      "name": "Jared McCain",
-      "rank": 162,
-      "weekly": 31.42,
-      "mu": 24.2,
-      "sigma": 11.5,
-      "gp": 72.0
-    },
-    {
-      "name": "Duncan Robinson",
-      "rank": 163,
-      "weekly": 31.31,
-      "mu": 23.7,
-      "sigma": 11.1,
-      "gp": 76.0
-    },
-    {
-      "name": "Keldon Johnson",
-      "rank": 164,
-      "weekly": 30.93,
+      "rank": 136,
+      "weekly": 31.17,
       "mu": 23.6,
-      "sigma": 10.7,
-      "gp": 76.0
+      "sigma": 11.1,
+      "gp": 76.5
+    },
+    {
+      "name": "Kris Dunn",
+      "rank": 137,
+      "weekly": 31.08,
+      "mu": 24.1,
+      "sigma": 10.2,
+      "gp": 82.0
     },
     {
       "name": "Julian Champagnie",
-      "rank": 165,
-      "weekly": 30.78,
-      "mu": 23.6,
-      "sigma": 10.6,
-      "gp": 75.0
-    },
-    {
-      "name": "Collin Sexton",
-      "rank": 166,
-      "weekly": 30.73,
-      "mu": 24.0,
-      "sigma": 11.7,
-      "gp": 70.0
-    },
-    {
-      "name": "Joan Beringer",
-      "rank": 167,
-      "weekly": 30.7,
-      "mu": 25.2,
+      "rank": 138,
+      "weekly": 31.04,
+      "mu": 23.9,
       "sigma": 10.4,
-      "gp": 69.0
+      "gp": 82.0
     },
     {
-      "name": "Anfernee Simons",
-      "rank": 168,
-      "weekly": 30.68,
-      "mu": 24.9,
-      "sigma": 11.7,
-      "gp": 67.0
+      "name": "Jalen Green",
+      "rank": 139,
+      "weekly": 31.01,
+      "mu": 23.4,
+      "sigma": 11.1,
+      "gp": 74.5
     },
     {
-      "name": "Kelly Oubre Jr.",
-      "rank": 169,
-      "weekly": 30.45,
+      "name": "Duncan Robinson",
+      "rank": 140,
+      "weekly": 30.98,
       "mu": 26.1,
-      "sigma": 11.3,
-      "gp": 64.0
+      "sigma": 12.0,
+      "gp": 64.1
     },
     {
-      "name": "Tobias Harris",
-      "rank": 170,
-      "weekly": 30.4,
-      "mu": 25.9,
+      "name": "Coby White",
+      "rank": 141,
+      "weekly": 30.87,
+      "mu": 28.0,
+      "sigma": 13.1,
+      "gp": 57.4
+    },
+    {
+      "name": "Precious Achiuwa",
+      "rank": 142,
+      "weekly": 30.82,
+      "mu": 23.9,
+      "sigma": 10.3,
+      "gp": 73.8
+    },
+    {
+      "name": "Norman Powell",
+      "rank": 143,
+      "weekly": 30.77,
+      "mu": 28.4,
+      "sigma": 13.5,
+      "gp": 55.5
+    },
+    {
+      "name": "Kevin Huerter",
+      "rank": 144,
+      "weekly": 30.74,
+      "mu": 23.4,
+      "sigma": 10.7,
+      "gp": 79.4
+    },
+    {
+      "name": "Charles Bassey",
+      "rank": 145,
+      "weekly": 30.68,
+      "mu": 23.6,
+      "sigma": 10.3,
+      "gp": 76.9
+    },
+    {
+      "name": "Mikel Brown Jr.",
+      "rank": 146,
+      "weekly": 30.6,
+      "mu": 24.0,
+      "sigma": 11.9,
+      "gp": 69.2
+    },
+    {
+      "name": "Aaron Wiggins",
+      "rank": 147,
+      "weekly": 30.48,
+      "mu": 24.2,
+      "sigma": 11.5,
+      "gp": 68.8
+    },
+    {
+      "name": "Quentin Grimes",
+      "rank": 148,
+      "weekly": 30.18,
+      "mu": 22.7,
+      "sigma": 11.0,
+      "gp": 76.9
+    },
+    {
+      "name": "Jaime Jaquez Jr.",
+      "rank": 149,
+      "weekly": 29.98,
+      "mu": 26.9,
+      "sigma": 11.8,
+      "gp": 59.6
+    },
+    {
+      "name": "Zaccharie Risacher",
+      "rank": 150,
+      "weekly": 29.92,
+      "mu": 22.9,
+      "sigma": 10.3,
+      "gp": 82.0
+    },
+    {
+      "name": "Buddy Hield",
+      "rank": 151,
+      "weekly": 29.69,
+      "mu": 22.4,
+      "sigma": 10.7,
+      "gp": 76.7
+    },
+    {
+      "name": "Matisse Thybulle",
+      "rank": 152,
+      "weekly": 29.32,
+      "mu": 22.3,
+      "sigma": 10.3,
+      "gp": 79.4
+    },
+    {
+      "name": "Zach Edey",
+      "rank": 153,
+      "weekly": 29.29,
+      "mu": 24.2,
+      "sigma": 10.4,
+      "gp": 67.5
+    },
+    {
+      "name": "Kingston Flemings",
+      "rank": 154,
+      "weekly": 29.18,
+      "mu": 22.6,
+      "sigma": 10.7,
+      "gp": 71.4
+    },
+    {
+      "name": "Damian Lillard",
+      "rank": 155,
+      "weekly": 29.14,
+      "mu": 31.3,
+      "sigma": 13.7,
+      "gp": 46.1
+    },
+    {
+      "name": "De'Aaron Fox",
+      "rank": 156,
+      "weekly": 29.07,
+      "mu": 28.4,
+      "sigma": 12.1,
+      "gp": 53.1
+    },
+    {
+      "name": "Ja Morant",
+      "rank": 157,
+      "weekly": 29.05,
+      "mu": 34.1,
+      "sigma": 14.4,
+      "gp": 41.0
+    },
+    {
+      "name": "Kyle Kuzma",
+      "rank": 158,
+      "weekly": 28.99,
+      "mu": 24.4,
       "sigma": 10.9,
-      "gp": 65.0
+      "gp": 64.6
     },
     {
       "name": "Isaiah Joe",
-      "rank": 171,
-      "weekly": 30.4,
-      "mu": 24.1,
-      "sigma": 11.1,
-      "gp": 70.0
+      "rank": 159,
+      "weekly": 28.95,
+      "mu": 27.9,
+      "sigma": 12.1,
+      "gp": 53.8
     },
     {
-      "name": "Deandre Ayton",
-      "rank": 172,
-      "weekly": 30.13,
-      "mu": 24.9,
-      "sigma": 10.4,
-      "gp": 68.0
-    },
-    {
-      "name": "Max Strus",
-      "rank": 173,
-      "weekly": 30.05,
-      "mu": 24.7,
-      "sigma": 10.6,
-      "gp": 68.0
-    },
-    {
-      "name": "Daniel Gafford",
-      "rank": 174,
-      "weekly": 30.04,
-      "mu": 26.0,
+      "name": "Pelle Larsson",
+      "rank": 160,
+      "weekly": 28.93,
+      "mu": 22.2,
       "sigma": 10.7,
-      "gp": 64.0
+      "gp": 71.8
     },
     {
-      "name": "Rui Hachimura",
-      "rank": 175,
-      "weekly": 29.98,
-      "mu": 23.7,
-      "sigma": 10.9,
-      "gp": 70.0
+      "name": "De'Anthony Melton",
+      "rank": 161,
+      "weekly": 28.9,
+      "mu": 25.4,
+      "sigma": 11.1,
+      "gp": 61.5
     },
     {
-      "name": "AJ Dybantsa",
-      "rank": 176,
-      "weekly": 29.94,
-      "mu": 23.4,
-      "sigma": 11.4,
-      "gp": 70.0
+      "name": "Brice Sensabaugh",
+      "rank": 162,
+      "weekly": 28.83,
+      "mu": 21.6,
+      "sigma": 10.7,
+      "gp": 82.0
     },
     {
-      "name": "Maxime Raynaud",
-      "rank": 177,
-      "weekly": 29.85,
-      "mu": 23.3,
-      "sigma": 10.5,
-      "gp": 72.0
+      "name": "Jamal Shead",
+      "rank": 163,
+      "weekly": 28.78,
+      "mu": 21.8,
+      "sigma": 10.3,
+      "gp": 82.0
     },
     {
-      "name": "Tari Eason",
-      "rank": 178,
-      "weekly": 29.79,
-      "mu": 27.1,
-      "sigma": 11.0,
-      "gp": 60.0
+      "name": "Ja'Kobe Walter",
+      "rank": 164,
+      "weekly": 28.63,
+      "mu": 21.9,
+      "sigma": 10.0,
+      "gp": 82.0
     },
     {
-      "name": "Jrue Holiday",
-      "rank": 179,
-      "weekly": 29.75,
-      "mu": 29.0,
-      "sigma": 11.9,
-      "gp": 54.0
+      "name": "Aaron Gordon",
+      "rank": 165,
+      "weekly": 28.57,
+      "mu": 22.5,
+      "sigma": 10.0,
+      "gp": 71.4
     },
     {
-      "name": "Dennis Schröder",
-      "rank": 180,
-      "weekly": 29.35,
-      "mu": 23.2,
-      "sigma": 10.8,
-      "gp": 70.0
+      "name": "Jordan Goodwin",
+      "rank": 166,
+      "weekly": 28.56,
+      "mu": 22.8,
+      "sigma": 9.6,
+      "gp": 71.4
     },
     {
-      "name": "Herbert Jones",
-      "rank": 181,
-      "weekly": 29.26,
-      "mu": 23.9,
-      "sigma": 10.5,
-      "gp": 68.0
-    },
-    {
-      "name": "Yaxel Lendeborg",
-      "rank": 182,
-      "weekly": 28.94,
-      "mu": 22.9,
+      "name": "Khaman Maluach",
+      "rank": 167,
+      "weekly": 28.48,
+      "mu": 21.8,
       "sigma": 9.8,
-      "gp": 72.0
+      "gp": 82.0
     },
     {
-      "name": "Yves Missi",
-      "rank": 183,
-      "weekly": 28.74,
-      "mu": 23.8,
-      "sigma": 9.9,
-      "gp": 68.0
+      "name": "Obi Toppin",
+      "rank": 168,
+      "weekly": 28.36,
+      "mu": 21.2,
+      "sigma": 10.5,
+      "gp": 79.3
     },
     {
-      "name": "Isaiah Stewart",
-      "rank": 184,
-      "weekly": 28.64,
-      "mu": 24.6,
+      "name": "Naji Marshall",
+      "rank": 169,
+      "weekly": 27.85,
+      "mu": 21.6,
       "sigma": 10.4,
-      "gp": 64.0
+      "gp": 71.1
     },
     {
-      "name": "Allen Graves",
-      "rank": 185,
-      "weekly": 28.41,
-      "mu": 22.9,
-      "sigma": 9.8,
-      "gp": 70.0
-    },
-    {
-      "name": "Scoot Henderson",
-      "rank": 186,
-      "weekly": 28.4,
-      "mu": 25.0,
-      "sigma": 11.6,
-      "gp": 60.0
-    },
-    {
-      "name": "Royce O'Neale",
-      "rank": 187,
-      "weekly": 28.4,
-      "mu": 22.6,
-      "sigma": 10.1,
-      "gp": 70.0
-    },
-    {
-      "name": "Andre Drummond",
-      "rank": 188,
-      "weekly": 28.3,
-      "mu": 23.4,
-      "sigma": 9.7,
-      "gp": 68.0
-    },
-    {
-      "name": "Grayson Allen",
-      "rank": 189,
-      "weekly": 28.28,
-      "mu": 23.8,
-      "sigma": 11.0,
-      "gp": 64.0
-    },
-    {
-      "name": "Luke Kornet",
-      "rank": 190,
-      "weekly": 27.88,
-      "mu": 23.2,
-      "sigma": 9.4,
-      "gp": 68.0
+      "name": "Lauri Markkanen",
+      "rank": 170,
+      "weekly": 27.82,
+      "mu": 32.2,
+      "sigma": 13.3,
+      "gp": 42.2
     },
     {
       "name": "Dereck Lively II",
-      "rank": 191,
+      "rank": 171,
       "weekly": 27.56,
       "mu": 26.8,
       "sigma": 10.5,
       "gp": 55.0
     },
     {
-      "name": "Obi Toppin",
-      "rank": 192,
-      "weekly": 27.42,
-      "mu": 24.3,
-      "sigma": 10.9,
-      "gp": 60.0
+      "name": "Tyrese Haliburton",
+      "rank": 172,
+      "weekly": 27.55,
+      "mu": 41.6,
+      "sigma": 15.0,
+      "gp": 30.0
+    },
+    {
+      "name": "Sam Merrill",
+      "rank": 173,
+      "weekly": 27.5,
+      "mu": 22.1,
+      "sigma": 10.0,
+      "gp": 68.8
+    },
+    {
+      "name": "Jake LaRavia",
+      "rank": 174,
+      "weekly": 27.41,
+      "mu": 20.9,
+      "sigma": 9.5,
+      "gp": 79.4
+    },
+    {
+      "name": "Kenrich Williams",
+      "rank": 175,
+      "weekly": 27.24,
+      "mu": 20.9,
+      "sigma": 9.4,
+      "gp": 82.0
+    },
+    {
+      "name": "Landry Shamet",
+      "rank": 176,
+      "weekly": 27.18,
+      "mu": 20.7,
+      "sigma": 10.4,
+      "gp": 71.8
+    },
+    {
+      "name": "Luguentz Dort",
+      "rank": 177,
+      "weekly": 27.07,
+      "mu": 20.4,
+      "sigma": 9.8,
+      "gp": 76.7
+    },
+    {
+      "name": "Meleek Thomas",
+      "rank": 178,
+      "weekly": 27.02,
+      "mu": 20.7,
+      "sigma": 10.3,
+      "gp": 71.4
+    },
+    {
+      "name": "Isaiah Jackson",
+      "rank": 179,
+      "weekly": 26.75,
+      "mu": 21.5,
+      "sigma": 9.8,
+      "gp": 68.8
+    },
+    {
+      "name": "Reed Sheppard",
+      "rank": 180,
+      "weekly": 26.6,
+      "mu": 19.9,
+      "sigma": 9.8,
+      "gp": 74.1
+    },
+    {
+      "name": "Danny Wolf",
+      "rank": 181,
+      "weekly": 26.56,
+      "mu": 21.1,
+      "sigma": 9.8,
+      "gp": 69.2
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "rank": 182,
+      "weekly": 26.41,
+      "mu": 20.2,
+      "sigma": 9.1,
+      "gp": 82.0
+    },
+    {
+      "name": "Isaiah Stewart",
+      "rank": 183,
+      "weekly": 26.3,
+      "mu": 21.1,
+      "sigma": 10.2,
+      "gp": 67.5
+    },
+    {
+      "name": "Caleb Martin",
+      "rank": 184,
+      "weekly": 25.99,
+      "mu": 22.4,
+      "sigma": 10.0,
+      "gp": 62.9
+    },
+    {
+      "name": "Oso Ighodaro",
+      "rank": 185,
+      "weekly": 25.76,
+      "mu": 19.5,
+      "sigma": 9.2,
+      "gp": 76.7
+    },
+    {
+      "name": "Ziaire Williams",
+      "rank": 186,
+      "weekly": 25.71,
+      "mu": 19.2,
+      "sigma": 9.6,
+      "gp": 74.3
+    },
+    {
+      "name": "Gui Santos",
+      "rank": 187,
+      "weekly": 25.64,
+      "mu": 19.2,
+      "sigma": 9.4,
+      "gp": 74.3
+    },
+    {
+      "name": "Myles Turner",
+      "rank": 188,
+      "weekly": 25.49,
+      "mu": 27.4,
+      "sigma": 11.1,
+      "gp": 47.2
+    },
+    {
+      "name": "Jaylen Wells",
+      "rank": 189,
+      "weekly": 25.01,
+      "mu": 18.6,
+      "sigma": 9.4,
+      "gp": 82.0
     },
     {
       "name": "Robert Williams III",
+      "rank": 190,
+      "weekly": 24.98,
+      "mu": 21.3,
+      "sigma": 9.3,
+      "gp": 64.1
+    },
+    {
+      "name": "Bennett Stirtz",
+      "rank": 191,
+      "weekly": 24.88,
+      "mu": 18.5,
+      "sigma": 9.4,
+      "gp": 82.0
+    },
+    {
+      "name": "Draymond Green",
+      "rank": 192,
+      "weekly": 24.86,
+      "mu": 21.4,
+      "sigma": 10.2,
+      "gp": 61.5
+    },
+    {
+      "name": "Quenton Jackson",
       "rank": 193,
-      "weekly": 27.27,
-      "mu": 24.8,
-      "sigma": 10.0,
-      "gp": 60.0
+      "weekly": 24.68,
+      "mu": 22.5,
+      "sigma": 10.3,
+      "gp": 57.4
     },
     {
-      "name": "Bilal Coulibaly",
+      "name": "Morez Johnson Jr.",
       "rank": 194,
-      "weekly": 26.96,
-      "mu": 24.0,
-      "sigma": 10.6,
-      "gp": 60.0
+      "weekly": 24.68,
+      "mu": 18.6,
+      "sigma": 9.0,
+      "gp": 79.3
     },
     {
-      "name": "De'Anthony Melton",
+      "name": "Scoot Henderson",
       "rank": 195,
-      "weekly": 26.23,
-      "mu": 24.7,
-      "sigma": 11.2,
-      "gp": 55.0
+      "weekly": 24.34,
+      "mu": 17.6,
+      "sigma": 9.9,
+      "gp": 82.0
     },
     {
-      "name": "Bradley Beal",
+      "name": "Nic Claxton",
       "rank": 196,
-      "weekly": 25.55,
-      "mu": 25.7,
-      "sigma": 11.7,
-      "gp": 50.0
+      "weekly": 24.32,
+      "mu": 22.9,
+      "sigma": 10.0,
+      "gp": 55.5
     },
     {
-      "name": "Scotty Pippen Jr.",
+      "name": "Terrence Shannon Jr.",
       "rank": 197,
-      "weekly": 25.27,
-      "mu": 25.7,
-      "sigma": 11.1,
-      "gp": 50.0
+      "weekly": 24.29,
+      "mu": 21.6,
+      "sigma": 10.9,
+      "gp": 57.2
+    },
+    {
+      "name": "Alex Caruso",
+      "rank": 198,
+      "weekly": 24.23,
+      "mu": 23.2,
+      "sigma": 10.4,
+      "gp": 53.8
+    },
+    {
+      "name": "Max Strus",
+      "rank": 199,
+      "weekly": 24.16,
+      "mu": 19.8,
+      "sigma": 9.4,
+      "gp": 66.1
+    },
+    {
+      "name": "Jordan Poole",
+      "rank": 200,
+      "weekly": 24.07,
+      "mu": 17.9,
+      "sigma": 9.8,
+      "gp": 71.8
+    },
+    {
+      "name": "Mitchell Robinson",
+      "rank": 201,
+      "weekly": 23.93,
+      "mu": 20.4,
+      "sigma": 9.1,
+      "gp": 63.5
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "rank": 202,
+      "weekly": 23.86,
+      "mu": 17.8,
+      "sigma": 9.0,
+      "gp": 82.0
+    },
+    {
+      "name": "Joan Beringer",
+      "rank": 203,
+      "weekly": 23.84,
+      "mu": 20.8,
+      "sigma": 9.1,
+      "gp": 62.1
+    },
+    {
+      "name": "Keaton Wagler",
+      "rank": 204,
+      "weekly": 23.84,
+      "mu": 17.5,
+      "sigma": 9.3,
+      "gp": 79.4
+    },
+    {
+      "name": "Goga Bitadze",
+      "rank": 205,
+      "weekly": 23.83,
+      "mu": 19.1,
+      "sigma": 8.9,
+      "gp": 68.3
+    },
+    {
+      "name": "Sam Hauser",
+      "rank": 206,
+      "weekly": 23.82,
+      "mu": 17.8,
+      "sigma": 8.9,
+      "gp": 82.0
+    },
+    {
+      "name": "Trey Lyles",
+      "rank": 207,
+      "weekly": 23.69,
+      "mu": 17.7,
+      "sigma": 8.8,
+      "gp": 82.0
     },
     {
       "name": "Shaedon Sharpe",
-      "rank": 198,
+      "rank": 208,
       "weekly": 23.68,
       "mu": 25.8,
       "sigma": 12.2,
       "gp": 44.0
     },
     {
-      "name": "Jerami Grant",
-      "rank": 199,
+      "name": "Sidy Cissoko",
+      "rank": 209,
+      "weekly": 23.68,
+      "mu": 17.7,
+      "sigma": 8.8,
+      "gp": 82.0
+    },
+    {
+      "name": "Isaac Okoro",
+      "rank": 210,
       "weekly": 23.62,
-      "mu": 23.4,
-      "sigma": 11.3,
-      "gp": 50.0
+      "mu": 17.6,
+      "sigma": 8.9,
+      "gp": 82.0
+    },
+    {
+      "name": "Andrew Wiggins",
+      "rank": 211,
+      "weekly": 23.49,
+      "mu": 17.4,
+      "sigma": 9.0,
+      "gp": 76.9
+    },
+    {
+      "name": "Egor Demin",
+      "rank": 212,
+      "weekly": 23.21,
+      "mu": 18.6,
+      "sigma": 10.3,
+      "gp": 64.1
+    },
+    {
+      "name": "Javon Small",
+      "rank": 213,
+      "weekly": 23.19,
+      "mu": 19.6,
+      "sigma": 9.5,
+      "gp": 62.7
+    },
+    {
+      "name": "Baylor Scheierman",
+      "rank": 214,
+      "weekly": 23.18,
+      "mu": 17.1,
+      "sigma": 8.9,
+      "gp": 79.4
+    },
+    {
+      "name": "Bobby Portis Jr.",
+      "rank": 215,
+      "weekly": 23.11,
+      "mu": 17.2,
+      "sigma": 8.6,
+      "gp": 82.0
+    },
+    {
+      "name": "Bilal Coulibaly",
+      "rank": 216,
+      "weekly": 23.11,
+      "mu": 17.1,
+      "sigma": 8.8,
+      "gp": 79.5
+    },
+    {
+      "name": "Collin Sexton",
+      "rank": 217,
+      "weekly": 23.0,
+      "mu": 16.6,
+      "sigma": 9.5,
+      "gp": 79.4
+    },
+    {
+      "name": "Jamison Battle",
+      "rank": 218,
+      "weekly": 22.96,
+      "mu": 17.1,
+      "sigma": 9.4,
+      "gp": 71.4
+    },
+    {
+      "name": "Ron Holland II",
+      "rank": 219,
+      "weekly": 22.82,
+      "mu": 16.9,
+      "sigma": 8.6,
+      "gp": 74.3
+    },
+    {
+      "name": "CJ McCollum",
+      "rank": 220,
+      "weekly": 22.72,
+      "mu": 28.6,
+      "sigma": 12.2,
+      "gp": 37.0
+    },
+    {
+      "name": "Brandon Williams",
+      "rank": 221,
+      "weekly": 22.61,
+      "mu": 18.4,
+      "sigma": 9.7,
+      "gp": 64.1
+    },
+    {
+      "name": "Jerami Grant",
+      "rank": 222,
+      "weekly": 22.41,
+      "mu": 19.8,
+      "sigma": 10.1,
+      "gp": 57.9
+    },
+    {
+      "name": "Noah Clowney",
+      "rank": 223,
+      "weekly": 22.39,
+      "mu": 16.5,
+      "sigma": 8.7,
+      "gp": 82.0
+    },
+    {
+      "name": "DeMar DeRozan",
+      "rank": 224,
+      "weekly": 22.12,
+      "mu": 16.6,
+      "sigma": 9.0,
+      "gp": 71.1
+    },
+    {
+      "name": "Dejounte Murray",
+      "rank": 225,
+      "weekly": 22.1,
+      "mu": 22.6,
+      "sigma": 11.0,
+      "gp": 47.6
+    },
+    {
+      "name": "Jalen Slawson",
+      "rank": 226,
+      "weekly": 22.05,
+      "mu": 16.2,
+      "sigma": 8.5,
+      "gp": 79.3
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "rank": 227,
+      "weekly": 21.68,
+      "mu": 15.9,
+      "sigma": 8.5,
+      "gp": 82.0
+    },
+    {
+      "name": "Anfernee Simons",
+      "rank": 228,
+      "weekly": 21.66,
+      "mu": 15.6,
+      "sigma": 9.0,
+      "gp": 82.0
+    },
+    {
+      "name": "Caleb Wilson",
+      "rank": 229,
+      "weekly": 21.64,
+      "mu": 32.6,
+      "sigma": 13.2,
+      "gp": 29.1
+    },
+    {
+      "name": "T.J. McConnell",
+      "rank": 230,
+      "weekly": 21.45,
+      "mu": 21.8,
+      "sigma": 9.9,
+      "gp": 49.2
+    },
+    {
+      "name": "Keldon Johnson",
+      "rank": 231,
+      "weekly": 21.3,
+      "mu": 18.5,
+      "sigma": 8.9,
+      "gp": 60.3
+    },
+    {
+      "name": "Mo Bamba",
+      "rank": 232,
+      "weekly": 21.17,
+      "mu": 21.4,
+      "sigma": 9.6,
+      "gp": 49.7
+    },
+    {
+      "name": "Jusuf Nurkic",
+      "rank": 233,
+      "weekly": 21.13,
+      "mu": 31.6,
+      "sigma": 12.4,
+      "gp": 29.8
+    },
+    {
+      "name": "Kris Murray",
+      "rank": 234,
+      "weekly": 21.12,
+      "mu": 16.2,
+      "sigma": 8.5,
+      "gp": 69.9
+    },
+    {
+      "name": "Ryan Conwell",
+      "rank": 235,
+      "weekly": 21.06,
+      "mu": 15.1,
+      "sigma": 8.8,
+      "gp": 76.9
     },
     {
       "name": "Jimmy Butler III",
-      "rank": 200,
+      "rank": 236,
       "weekly": 21.01,
       "mu": 35.8,
       "sigma": 13.3,
       "gp": 25.0
+    },
+    {
+      "name": "Allen Graves",
+      "rank": 237,
+      "weekly": 21.01,
+      "mu": 15.6,
+      "sigma": 8.0,
+      "gp": 82.0
+    },
+    {
+      "name": "Brandon Ingram",
+      "rank": 238,
+      "weekly": 21.0,
+      "mu": 25.8,
+      "sigma": 12.2,
+      "gp": 37.0
+    },
+    {
+      "name": "Keegan Murray",
+      "rank": 239,
+      "weekly": 20.84,
+      "mu": 21.9,
+      "sigma": 10.2,
+      "gp": 46.5
+    },
+    {
+      "name": "Mario Hezonja",
+      "rank": 240,
+      "weekly": 20.75,
+      "mu": 17.1,
+      "sigma": 8.7,
+      "gp": 63.5
+    },
+    {
+      "name": "Dennis Schröder",
+      "rank": 241,
+      "weekly": 20.71,
+      "mu": 18.9,
+      "sigma": 9.8,
+      "gp": 54.7
+    },
+    {
+      "name": "Marcus Smart",
+      "rank": 242,
+      "weekly": 20.56,
+      "mu": 16.1,
+      "sigma": 9.1,
+      "gp": 66.1
+    },
+    {
+      "name": "Trevon Brazile",
+      "rank": 243,
+      "weekly": 20.56,
+      "mu": 16.0,
+      "sigma": 8.4,
+      "gp": 68.3
+    },
+    {
+      "name": "Taylor Hendricks",
+      "rank": 244,
+      "weekly": 20.54,
+      "mu": 15.4,
+      "sigma": 8.8,
+      "gp": 69.9
+    },
+    {
+      "name": "Al Horford",
+      "rank": 245,
+      "weekly": 20.43,
+      "mu": 15.4,
+      "sigma": 8.0,
+      "gp": 71.8
+    },
+    {
+      "name": "Nikola Vucevic",
+      "rank": 246,
+      "weekly": 20.42,
+      "mu": 15.2,
+      "sigma": 7.8,
+      "gp": 76.5
+    },
+    {
+      "name": "Walter Clayton Jr.",
+      "rank": 247,
+      "weekly": 20.37,
+      "mu": 14.4,
+      "sigma": 8.7,
+      "gp": 79.3
+    },
+    {
+      "name": "Christian Anderson",
+      "rank": 248,
+      "weekly": 20.35,
+      "mu": 14.4,
+      "sigma": 8.7,
+      "gp": 79.3
+    },
+    {
+      "name": "Yves Missi",
+      "rank": 249,
+      "weekly": 20.32,
+      "mu": 20.1,
+      "sigma": 8.7,
+      "gp": 52.2
+    },
+    {
+      "name": "Marvin Bagley III",
+      "rank": 250,
+      "weekly": 19.91,
+      "mu": 14.5,
+      "sigma": 8.0,
+      "gp": 82.0
+    },
+    {
+      "name": "Kobe Sanders",
+      "rank": 251,
+      "weekly": 19.82,
+      "mu": 14.1,
+      "sigma": 8.5,
+      "gp": 79.4
+    },
+    {
+      "name": "Leaky Black",
+      "rank": 252,
+      "weekly": 19.74,
+      "mu": 15.9,
+      "sigma": 8.2,
+      "gp": 65.6
+    },
+    {
+      "name": "Tidjane Salaün",
+      "rank": 253,
+      "weekly": 19.61,
+      "mu": 14.2,
+      "sigma": 8.1,
+      "gp": 73.8
+    },
+    {
+      "name": "Patrick Williams",
+      "rank": 254,
+      "weekly": 19.59,
+      "mu": 17.0,
+      "sigma": 9.1,
+      "gp": 58.2
+    },
+    {
+      "name": "Ryan Dunn",
+      "rank": 255,
+      "weekly": 19.55,
+      "mu": 14.3,
+      "sigma": 7.7,
+      "gp": 82.0
+    },
+    {
+      "name": "Nolan Traoré",
+      "rank": 256,
+      "weekly": 19.41,
+      "mu": 24.4,
+      "sigma": 11.5,
+      "gp": 35.9
+    },
+    {
+      "name": "Corey Kispert",
+      "rank": 257,
+      "weekly": 19.41,
+      "mu": 16.1,
+      "sigma": 9.0,
+      "gp": 60.8
+    },
+    {
+      "name": "Dean Wade",
+      "rank": 258,
+      "weekly": 19.34,
+      "mu": 19.1,
+      "sigma": 8.7,
+      "gp": 51.2
+    },
+    {
+      "name": "Luka Garza",
+      "rank": 259,
+      "weekly": 19.27,
+      "mu": 13.9,
+      "sigma": 7.9,
+      "gp": 74.1
+    },
+    {
+      "name": "Kasparas Jakucionis",
+      "rank": 260,
+      "weekly": 19.26,
+      "mu": 17.4,
+      "sigma": 9.4,
+      "gp": 54.7
+    },
+    {
+      "name": "Malik Monk",
+      "rank": 261,
+      "weekly": 19.26,
+      "mu": 13.8,
+      "sigma": 8.8,
+      "gp": 71.1
+    },
+    {
+      "name": "Tyrese Proctor",
+      "rank": 262,
+      "weekly": 19.14,
+      "mu": 14.1,
+      "sigma": 8.1,
+      "gp": 71.4
+    },
+    {
+      "name": "Zuby Ejiofor",
+      "rank": 263,
+      "weekly": 19.07,
+      "mu": 15.2,
+      "sigma": 8.1,
+      "gp": 66.1
+    },
+    {
+      "name": "Herbert Jones",
+      "rank": 264,
+      "weekly": 18.87,
+      "mu": 13.2,
+      "sigma": 8.3,
+      "gp": 77.0
+    },
+    {
+      "name": "Moritz Wagner",
+      "rank": 265,
+      "weekly": 18.77,
+      "mu": 15.9,
+      "sigma": 8.9,
+      "gp": 58.9
+    },
+    {
+      "name": "Will Richard",
+      "rank": 266,
+      "weekly": 18.76,
+      "mu": 13.3,
+      "sigma": 8.0,
+      "gp": 74.3
+    },
+    {
+      "name": "Jordan Walsh",
+      "rank": 267,
+      "weekly": 18.71,
+      "mu": 13.3,
+      "sigma": 7.9,
+      "gp": 76.7
+    },
+    {
+      "name": "Santi Aldama",
+      "rank": 268,
+      "weekly": 18.52,
+      "mu": 16.1,
+      "sigma": 8.8,
+      "gp": 57.4
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "rank": 269,
+      "weekly": 18.34,
+      "mu": 13.6,
+      "sigma": 8.2,
+      "gp": 69.6
+    },
+    {
+      "name": "Javonte Green",
+      "rank": 270,
+      "weekly": 18.33,
+      "mu": 13.8,
+      "sigma": 8.0,
+      "gp": 69.2
+    },
+    {
+      "name": "Gary Payton II",
+      "rank": 271,
+      "weekly": 18.28,
+      "mu": 12.8,
+      "sigma": 8.0,
+      "gp": 74.3
+    },
+    {
+      "name": "Keon Ellis",
+      "rank": 272,
+      "weekly": 18.06,
+      "mu": 12.7,
+      "sigma": 7.9,
+      "gp": 74.3
+    },
+    {
+      "name": "Carter Bryant",
+      "rank": 273,
+      "weekly": 17.99,
+      "mu": 12.7,
+      "sigma": 7.8,
+      "gp": 79.6
+    },
+    {
+      "name": "Max Christie",
+      "rank": 274,
+      "weekly": 17.93,
+      "mu": 12.4,
+      "sigma": 8.2,
+      "gp": 73.8
+    },
+    {
+      "name": "Ousmane Dieng",
+      "rank": 275,
+      "weekly": 17.83,
+      "mu": 16.2,
+      "sigma": 8.6,
+      "gp": 54.7
+    },
+    {
+      "name": "Jay Huff",
+      "rank": 276,
+      "weekly": 17.71,
+      "mu": 13.2,
+      "sigma": 8.2,
+      "gp": 68.3
+    },
+    {
+      "name": "Dominick Barlow",
+      "rank": 277,
+      "weekly": 17.44,
+      "mu": 22.1,
+      "sigma": 10.0,
+      "gp": 35.9
+    },
+    {
+      "name": "AJ Green",
+      "rank": 278,
+      "weekly": 17.44,
+      "mu": 12.1,
+      "sigma": 7.9,
+      "gp": 79.5
+    },
+    {
+      "name": "Luke Kornet",
+      "rank": 279,
+      "weekly": 17.38,
+      "mu": 12.5,
+      "sigma": 7.2,
+      "gp": 74.8
+    },
+    {
+      "name": "Gradey Dick",
+      "rank": 280,
+      "weekly": 17.27,
+      "mu": 13.8,
+      "sigma": 8.1,
+      "gp": 63.5
+    },
+    {
+      "name": "Sion James",
+      "rank": 281,
+      "weekly": 17.27,
+      "mu": 12.1,
+      "sigma": 7.6,
+      "gp": 82.0
+    },
+    {
+      "name": "Baba Miller",
+      "rank": 282,
+      "weekly": 17.12,
+      "mu": 13.0,
+      "sigma": 8.1,
+      "gp": 66.1
+    },
+    {
+      "name": "Tyler Kolek",
+      "rank": 283,
+      "weekly": 17.11,
+      "mu": 12.8,
+      "sigma": 7.5,
+      "gp": 69.2
+    },
+    {
+      "name": "Adem Bona",
+      "rank": 284,
+      "weekly": 17.06,
+      "mu": 14.1,
+      "sigma": 7.8,
+      "gp": 61.5
+    },
+    {
+      "name": "Jock Landale",
+      "rank": 285,
+      "weekly": 17.03,
+      "mu": 17.2,
+      "sigma": 8.7,
+      "gp": 47.6
+    },
+    {
+      "name": "Tre Johnson",
+      "rank": 286,
+      "weekly": 17.01,
+      "mu": 11.5,
+      "sigma": 8.1,
+      "gp": 74.5
+    },
+    {
+      "name": "Julian Strawther",
+      "rank": 287,
+      "weekly": 16.96,
+      "mu": 19.9,
+      "sigma": 10.3,
+      "gp": 38.3
+    },
+    {
+      "name": "Luke Kennard",
+      "rank": 288,
+      "weekly": 16.91,
+      "mu": 12.8,
+      "sigma": 8.0,
+      "gp": 66.1
+    },
+    {
+      "name": "Noa Essengue",
+      "rank": 289,
+      "weekly": 16.55,
+      "mu": 11.7,
+      "sigma": 7.7,
+      "gp": 71.4
+    },
+    {
+      "name": "Isaiah Collier",
+      "rank": 290,
+      "weekly": 16.42,
+      "mu": 14.5,
+      "sigma": 8.5,
+      "gp": 54.7
+    },
+    {
+      "name": "Jarace Walker",
+      "rank": 291,
+      "weekly": 16.33,
+      "mu": 12.5,
+      "sigma": 7.7,
+      "gp": 65.6
+    },
+    {
+      "name": "Miles McBride",
+      "rank": 292,
+      "weekly": 16.29,
+      "mu": 14.7,
+      "sigma": 8.3,
+      "gp": 53.8
+    },
+    {
+      "name": "Nate Ament",
+      "rank": 293,
+      "weekly": 16.27,
+      "mu": 12.1,
+      "sigma": 7.9,
+      "gp": 67.1
+    },
+    {
+      "name": "Nikola Jovic",
+      "rank": 294,
+      "weekly": 16.24,
+      "mu": 13.6,
+      "sigma": 8.0,
+      "gp": 58.9
+    },
+    {
+      "name": "Emanuel Sharp",
+      "rank": 295,
+      "weekly": 16.23,
+      "mu": 10.9,
+      "sigma": 7.8,
+      "gp": 82.0
+    },
+    {
+      "name": "Will Riley",
+      "rank": 296,
+      "weekly": 16.22,
+      "mu": 11.1,
+      "sigma": 7.6,
+      "gp": 74.5
+    },
+    {
+      "name": "Andre Drummond",
+      "rank": 297,
+      "weekly": 16.21,
+      "mu": 14.3,
+      "sigma": 7.7,
+      "gp": 56.4
+    },
+    {
+      "name": "Georges Niang",
+      "rank": 298,
+      "weekly": 16.06,
+      "mu": 10.8,
+      "sigma": 7.7,
+      "gp": 82.0
+    },
+    {
+      "name": "Grant Williams",
+      "rank": 299,
+      "weekly": 16.01,
+      "mu": 15.3,
+      "sigma": 8.8,
+      "gp": 49.2
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "rank": 300,
+      "weekly": 16.01,
+      "mu": 10.9,
+      "sigma": 7.4,
+      "gp": 79.3
+    },
+    {
+      "name": "Thomas Bryant",
+      "rank": 301,
+      "weekly": 15.71,
+      "mu": 13.3,
+      "sigma": 7.8,
+      "gp": 58.2
+    },
+    {
+      "name": "Hugo González",
+      "rank": 302,
+      "weekly": 15.59,
+      "mu": 10.6,
+      "sigma": 7.3,
+      "gp": 82.0
+    },
+    {
+      "name": "Josh Okogie",
+      "rank": 303,
+      "weekly": 15.57,
+      "mu": 10.5,
+      "sigma": 7.5,
+      "gp": 79.5
+    },
+    {
+      "name": "Jabari Walker",
+      "rank": 304,
+      "weekly": 15.52,
+      "mu": 11.8,
+      "sigma": 7.2,
+      "gp": 66.6
+    },
+    {
+      "name": "Kevin Porter Jr.",
+      "rank": 305,
+      "weekly": 15.51,
+      "mu": 20.4,
+      "sigma": 10.4,
+      "gp": 32.8
+    },
+    {
+      "name": "Jaren Jackson Jr.",
+      "rank": 306,
+      "weekly": 15.42,
+      "mu": 23.4,
+      "sigma": 11.1,
+      "gp": 27.3
+    },
+    {
+      "name": "Alijah Martin",
+      "rank": 307,
+      "weekly": 15.03,
+      "mu": 9.9,
+      "sigma": 7.5,
+      "gp": 76.7
+    },
+    {
+      "name": "Jose Alvarado",
+      "rank": 308,
+      "weekly": 14.94,
+      "mu": 11.7,
+      "sigma": 7.8,
+      "gp": 61.5
+    },
+    {
+      "name": "Deandre Ayton",
+      "rank": 309,
+      "weekly": 14.91,
+      "mu": 11.9,
+      "sigma": 7.3,
+      "gp": 62.1
+    },
+    {
+      "name": "Bub Carrington",
+      "rank": 310,
+      "weekly": 14.84,
+      "mu": 10.8,
+      "sigma": 7.4,
+      "gp": 67.1
+    },
+    {
+      "name": "Craig Porter Jr.",
+      "rank": 311,
+      "weekly": 14.59,
+      "mu": 12.1,
+      "sigma": 7.7,
+      "gp": 58.2
+    },
+    {
+      "name": "Karlo Matkovic",
+      "rank": 312,
+      "weekly": 14.58,
+      "mu": 13.7,
+      "sigma": 8.3,
+      "gp": 49.7
+    },
+    {
+      "name": "Jevon Carter",
+      "rank": 313,
+      "weekly": 14.53,
+      "mu": 10.4,
+      "sigma": 7.2,
+      "gp": 68.3
+    },
+    {
+      "name": "Leonard Miller",
+      "rank": 314,
+      "weekly": 14.28,
+      "mu": 13.9,
+      "sigma": 8.1,
+      "gp": 47.6
+    },
+    {
+      "name": "Dylan Cardwell",
+      "rank": 315,
+      "weekly": 14.23,
+      "mu": 12.4,
+      "sigma": 7.6,
+      "gp": 54.7
+    },
+    {
+      "name": "Braden Smith",
+      "rank": 316,
+      "weekly": 14.17,
+      "mu": 13.3,
+      "sigma": 8.2,
+      "gp": 49.2
+    },
+    {
+      "name": "Bryce McGowens",
+      "rank": 317,
+      "weekly": 14.16,
+      "mu": 13.7,
+      "sigma": 8.5,
+      "gp": 47.2
+    },
+    {
+      "name": "Trendon Watford",
+      "rank": 318,
+      "weekly": 13.94,
+      "mu": 13.6,
+      "sigma": 8.1,
+      "gp": 47.2
+    },
+    {
+      "name": "Cam Thomas",
+      "rank": 319,
+      "weekly": 13.87,
+      "mu": 19.6,
+      "sigma": 9.8,
+      "gp": 29.8
+    },
+    {
+      "name": "Jaylon Tyson",
+      "rank": 320,
+      "weekly": 13.43,
+      "mu": 13.3,
+      "sigma": 8.3,
+      "gp": 45.0
+    },
+    {
+      "name": "Bogdan Bogdanovic",
+      "rank": 321,
+      "weekly": 13.37,
+      "mu": 8.9,
+      "sigma": 7.1,
+      "gp": 71.4
+    },
+    {
+      "name": "Grant Nelson",
+      "rank": 322,
+      "weekly": 13.32,
+      "mu": 14.8,
+      "sigma": 7.8,
+      "gp": 41.0
+    },
+    {
+      "name": "Scotty Pippen Jr.",
+      "rank": 323,
+      "weekly": 13.28,
+      "mu": 15.6,
+      "sigma": 9.3,
+      "gp": 36.2
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "rank": 324,
+      "weekly": 13.17,
+      "mu": 10.8,
+      "sigma": 6.9,
+      "gp": 58.9
+    },
+    {
+      "name": "Jase Richardson",
+      "rank": 325,
+      "weekly": 12.99,
+      "mu": 11.5,
+      "sigma": 7.6,
+      "gp": 51.9
+    },
+    {
+      "name": "Jordan McLaughlin",
+      "rank": 326,
+      "weekly": 12.94,
+      "mu": 10.5,
+      "sigma": 7.2,
+      "gp": 57.9
+    },
+    {
+      "name": "Jordan Hawkins",
+      "rank": 327,
+      "weekly": 12.75,
+      "mu": 12.1,
+      "sigma": 7.8,
+      "gp": 47.6
+    },
+    {
+      "name": "Royce O'Neale",
+      "rank": 328,
+      "weekly": 12.66,
+      "mu": 10.7,
+      "sigma": 7.3,
+      "gp": 54.7
+    },
+    {
+      "name": "Mike Conley",
+      "rank": 329,
+      "weekly": 12.61,
+      "mu": 15.7,
+      "sigma": 8.6,
+      "gp": 34.4
+    },
+    {
+      "name": "Nique Clifford",
+      "rank": 330,
+      "weekly": 12.56,
+      "mu": 8.2,
+      "sigma": 6.5,
+      "gp": 74.3
+    },
+    {
+      "name": "Micah Peavy",
+      "rank": 331,
+      "weekly": 12.11,
+      "mu": 10.5,
+      "sigma": 6.8,
+      "gp": 53.8
+    },
+    {
+      "name": "Maxime Raynaud",
+      "rank": 332,
+      "weekly": 12.04,
+      "mu": 18.0,
+      "sigma": 9.1,
+      "gp": 27.3
+    },
+    {
+      "name": "Tobias Harris",
+      "rank": 333,
+      "weekly": 12.02,
+      "mu": 26.4,
+      "sigma": 10.8,
+      "gp": 16.9
+    },
+    {
+      "name": "Josh Green",
+      "rank": 334,
+      "weekly": 11.88,
+      "mu": 10.7,
+      "sigma": 7.3,
+      "gp": 49.7
+    },
+    {
+      "name": "James Wiseman",
+      "rank": 335,
+      "weekly": 11.78,
+      "mu": 9.8,
+      "sigma": 7.2,
+      "gp": 53.8
+    },
+    {
+      "name": "Tolu Smith",
+      "rank": 336,
+      "weekly": 11.65,
+      "mu": 10.8,
+      "sigma": 7.1,
+      "gp": 48.7
+    },
+    {
+      "name": "Zyon Pullin",
+      "rank": 337,
+      "weekly": 11.62,
+      "mu": 11.4,
+      "sigma": 7.5,
+      "gp": 44.7
+    },
+    {
+      "name": "Pete Nance",
+      "rank": 338,
+      "weekly": 11.39,
+      "mu": 12.3,
+      "sigma": 7.8,
+      "gp": 39.8
+    },
+    {
+      "name": "Trayce Jackson-Davis",
+      "rank": 339,
+      "weekly": 11.3,
+      "mu": 12.4,
+      "sigma": 7.5,
+      "gp": 39.7
+    },
+    {
+      "name": "Zach Collins",
+      "rank": 340,
+      "weekly": 11.28,
+      "mu": 10.1,
+      "sigma": 7.0,
+      "gp": 50.3
+    },
+    {
+      "name": "Clint Capela",
+      "rank": 341,
+      "weekly": 11.18,
+      "mu": 13.9,
+      "sigma": 7.6,
+      "gp": 34.4
+    },
+    {
+      "name": "Graham Ike",
+      "rank": 342,
+      "weekly": 11.09,
+      "mu": 11.1,
+      "sigma": 7.3,
+      "gp": 43.6
+    },
+    {
+      "name": "Harrison Barnes",
+      "rank": 343,
+      "weekly": 10.85,
+      "mu": 7.1,
+      "sigma": 6.2,
+      "gp": 69.9
+    },
+    {
+      "name": "LJ Cryer",
+      "rank": 344,
+      "weekly": 10.65,
+      "mu": 9.9,
+      "sigma": 7.3,
+      "gp": 46.1
+    },
+    {
+      "name": "Kyle Filipowski",
+      "rank": 345,
+      "weekly": 10.53,
+      "mu": 8.8,
+      "sigma": 6.9,
+      "gp": 52.2
+    },
+    {
+      "name": "Jamaree Bouyea",
+      "rank": 346,
+      "weekly": 10.38,
+      "mu": 9.8,
+      "sigma": 7.1,
+      "gp": 45.0
+    },
+    {
+      "name": "Myron Gardner",
+      "rank": 347,
+      "weekly": 10.38,
+      "mu": 7.9,
+      "sigma": 6.8,
+      "gp": 56.4
+    },
+    {
+      "name": "Jaylen Clark",
+      "rank": 348,
+      "weekly": 10.37,
+      "mu": 10.5,
+      "sigma": 7.1,
+      "gp": 42.2
+    },
+    {
+      "name": "Jamal Cain",
+      "rank": 349,
+      "weekly": 10.33,
+      "mu": 6.8,
+      "sigma": 6.5,
+      "gp": 65.6
+    },
+    {
+      "name": "Tarris Reed Jr.",
+      "rank": 350,
+      "weekly": 10.27,
+      "mu": 8.4,
+      "sigma": 6.6,
+      "gp": 53.1
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "rank": 351,
+      "weekly": 10.24,
+      "mu": 10.6,
+      "sigma": 7.7,
+      "gp": 39.8
+    },
+    {
+      "name": "Jayson Kent",
+      "rank": 352,
+      "weekly": 10.04,
+      "mu": 7.8,
+      "sigma": 6.9,
+      "gp": 53.8
+    },
+    {
+      "name": "Khris Middleton",
+      "rank": 353,
+      "weekly": 10.03,
+      "mu": 7.3,
+      "sigma": 6.9,
+      "gp": 57.2
+    },
+    {
+      "name": "Ebuka Okorie",
+      "rank": 354,
+      "weekly": 9.88,
+      "mu": 10.4,
+      "sigma": 7.6,
+      "gp": 38.4
+    },
+    {
+      "name": "Chaney Johnson",
+      "rank": 355,
+      "weekly": 9.81,
+      "mu": 8.4,
+      "sigma": 7.0,
+      "gp": 48.7
+    },
+    {
+      "name": "Jaylin Sellers",
+      "rank": 356,
+      "weekly": 9.78,
+      "mu": 15.7,
+      "sigma": 8.7,
+      "gp": 23.8
+    },
+    {
+      "name": "Chet Holmgren",
+      "rank": 357,
+      "weekly": 9.62,
+      "mu": 38.2,
+      "sigma": 12.7,
+      "gp": 7.7
+    },
+    {
+      "name": "Dru Smith",
+      "rank": 358,
+      "weekly": 9.52,
+      "mu": 9.5,
+      "sigma": 7.2,
+      "gp": 41.0
+    },
+    {
+      "name": "Norchad Omier",
+      "rank": 359,
+      "weekly": 9.51,
+      "mu": 12.3,
+      "sigma": 7.2,
+      "gp": 31.7
+    },
+    {
+      "name": "Steven Adams",
+      "rank": 360,
+      "weekly": 9.48,
+      "mu": 11.4,
+      "sigma": 7.1,
+      "gp": 34.4
+    },
+    {
+      "name": "Ryan Nembhard",
+      "rank": 361,
+      "weekly": 9.36,
+      "mu": 9.2,
+      "sigma": 7.2,
+      "gp": 41.0
+    },
+    {
+      "name": "GG Jackson",
+      "rank": 362,
+      "weekly": 9.3,
+      "mu": 12.4,
+      "sigma": 8.1,
+      "gp": 28.9
+    },
+    {
+      "name": "Jahmai Mashack",
+      "rank": 363,
+      "weekly": 9.29,
+      "mu": 8.1,
+      "sigma": 6.6,
+      "gp": 48.2
+    },
+    {
+      "name": "Hannes Steinbach",
+      "rank": 364,
+      "weekly": 9.26,
+      "mu": 12.4,
+      "sigma": 7.3,
+      "gp": 30.1
+    },
+    {
+      "name": "Olivier-Maxence Prosper",
+      "rank": 365,
+      "weekly": 9.1,
+      "mu": 6.8,
+      "sigma": 6.4,
+      "gp": 55.5
+    },
+    {
+      "name": "Micah Potter",
+      "rank": 366,
+      "weekly": 9.02,
+      "mu": 7.3,
+      "sigma": 6.4,
+      "gp": 51.2
+    },
+    {
+      "name": "Adou Thiero",
+      "rank": 367,
+      "weekly": 8.86,
+      "mu": 9.2,
+      "sigma": 7.0,
+      "gp": 38.4
+    },
+    {
+      "name": "Nikola Topic",
+      "rank": 368,
+      "weekly": 8.77,
+      "mu": 10.6,
+      "sigma": 8.2,
+      "gp": 30.8
+    },
+    {
+      "name": "Yanic Konan Niederhauser",
+      "rank": 369,
+      "weekly": 8.76,
+      "mu": 12.4,
+      "sigma": 8.1,
+      "gp": 26.5
+    },
+    {
+      "name": "Elijah Harkless",
+      "rank": 370,
+      "weekly": 8.59,
+      "mu": 10.1,
+      "sigma": 7.2,
+      "gp": 33.3
+    },
+    {
+      "name": "Jordan Clarkson",
+      "rank": 371,
+      "weekly": 8.41,
+      "mu": 8.7,
+      "sigma": 6.8,
+      "gp": 38.4
+    },
+    {
+      "name": "Daeqwon Plowden",
+      "rank": 372,
+      "weekly": 8.26,
+      "mu": 5.8,
+      "sigma": 6.0,
+      "gp": 57.4
+    },
+    {
+      "name": "Labaron Philon Jr.",
+      "rank": 373,
+      "weekly": 8.25,
+      "mu": 5.8,
+      "sigma": 6.2,
+      "gp": 56.4
+    },
+    {
+      "name": "Tyus Jones",
+      "rank": 374,
+      "weekly": 8.25,
+      "mu": 5.5,
+      "sigma": 6.0,
+      "gp": 60.1
+    },
+    {
+      "name": "Jalen Pickett",
+      "rank": 375,
+      "weekly": 8.15,
+      "mu": 10.8,
+      "sigma": 7.2,
+      "gp": 29.1
+    },
+    {
+      "name": "Mohamed Diawara",
+      "rank": 376,
+      "weekly": 8.12,
+      "mu": 7.9,
+      "sigma": 6.4,
+      "gp": 41.0
+    },
+    {
+      "name": "Tim Hardaway Jr.",
+      "rank": 377,
+      "weekly": 8.11,
+      "mu": 7.3,
+      "sigma": 6.5,
+      "gp": 43.6
+    },
+    {
+      "name": "Spencer Jones",
+      "rank": 378,
+      "weekly": 8.01,
+      "mu": 8.7,
+      "sigma": 7.0,
+      "gp": 35.5
+    },
+    {
+      "name": "Ron Harper Jr.",
+      "rank": 379,
+      "weekly": 7.96,
+      "mu": 6.2,
+      "sigma": 6.3,
+      "gp": 50.3
+    },
+    {
+      "name": "Ja'Kobi Gillespie",
+      "rank": 380,
+      "weekly": 7.87,
+      "mu": 9.0,
+      "sigma": 6.8,
+      "gp": 33.8
+    },
+    {
+      "name": "Simone Fontecchio",
+      "rank": 381,
+      "weekly": 7.83,
+      "mu": 7.4,
+      "sigma": 6.5,
+      "gp": 41.0
+    },
+    {
+      "name": "Marcus Sasser",
+      "rank": 382,
+      "weekly": 7.83,
+      "mu": 6.5,
+      "sigma": 6.3,
+      "gp": 46.5
+    },
+    {
+      "name": "Justin Champagnie",
+      "rank": 383,
+      "weekly": 7.76,
+      "mu": 25.1,
+      "sigma": 9.7,
+      "gp": 9.9
+    },
+    {
+      "name": "Oscar Tshiebwe",
+      "rank": 384,
+      "weekly": 7.76,
+      "mu": 8.8,
+      "sigma": 6.5,
+      "gp": 34.4
+    },
+    {
+      "name": "RayJ Dennis",
+      "rank": 385,
+      "weekly": 7.73,
+      "mu": 10.0,
+      "sigma": 7.2,
+      "gp": 29.1
+    },
+    {
+      "name": "Jalen Duren",
+      "rank": 386,
+      "weekly": 7.66,
+      "mu": 29.6,
+      "sigma": 11.5,
+      "gp": 7.7
+    },
+    {
+      "name": "Pacôme Dadiet",
+      "rank": 387,
+      "weekly": 7.65,
+      "mu": 6.8,
+      "sigma": 6.3,
+      "gp": 43.6
+    },
+    {
+      "name": "DeAndre Jordan",
+      "rank": 388,
+      "weekly": 7.63,
+      "mu": 12.7,
+      "sigma": 7.2,
+      "gp": 22.4
+    },
+    {
+      "name": "Nate Bittle",
+      "rank": 389,
+      "weekly": 7.63,
+      "mu": 12.7,
+      "sigma": 8.2,
+      "gp": 21.2
+    },
+    {
+      "name": "Kawhi Leonard",
+      "rank": 390,
+      "weekly": 7.58,
+      "mu": 38.8,
+      "sigma": 13.6,
+      "gp": 5.3
+    },
+    {
+      "name": "Quinten Post",
+      "rank": 391,
+      "weekly": 7.45,
+      "mu": 6.9,
+      "sigma": 6.4,
+      "gp": 41.0
+    },
+    {
+      "name": "Brooks Barnhizer",
+      "rank": 392,
+      "weekly": 7.33,
+      "mu": 5.5,
+      "sigma": 5.9,
+      "gp": 51.2
+    },
+    {
+      "name": "Josh Dix",
+      "rank": 393,
+      "weekly": 7.29,
+      "mu": 7.0,
+      "sigma": 6.0,
+      "gp": 41.0
+    },
+    {
+      "name": "Isaiah Crawford",
+      "rank": 394,
+      "weekly": 7.26,
+      "mu": 5.2,
+      "sigma": 5.8,
+      "gp": 52.9
+    },
+    {
+      "name": "Chaz Lanier",
+      "rank": 395,
+      "weekly": 7.25,
+      "mu": 5.9,
+      "sigma": 6.2,
+      "gp": 46.1
+    },
+    {
+      "name": "Jaylin Williams",
+      "rank": 396,
+      "weekly": 7.24,
+      "mu": 8.8,
+      "sigma": 6.7,
+      "gp": 30.8
+    },
+    {
+      "name": "Gabe Vincent",
+      "rank": 397,
+      "weekly": 7.22,
+      "mu": 7.3,
+      "sigma": 7.0,
+      "gp": 35.5
+    },
+    {
+      "name": "Jericho Sims",
+      "rank": 398,
+      "weekly": 7.15,
+      "mu": 5.7,
+      "sigma": 6.1,
+      "gp": 47.2
+    },
+    {
+      "name": "Branden Carlson",
+      "rank": 399,
+      "weekly": 7.1,
+      "mu": 5.4,
+      "sigma": 6.1,
+      "gp": 48.7
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "rank": 400,
+      "weekly": 7.03,
+      "mu": 7.9,
+      "sigma": 6.8,
+      "gp": 32.3
+    },
+    {
+      "name": "Josh Minott",
+      "rank": 401,
+      "weekly": 7.01,
+      "mu": 6.3,
+      "sigma": 6.3,
+      "gp": 41.0
+    },
+    {
+      "name": "Jalen Williams",
+      "rank": 402,
+      "weekly": 7.0,
+      "mu": 26.6,
+      "sigma": 11.1,
+      "gp": 7.7
+    },
+    {
+      "name": "Malachi Smith",
+      "rank": 403,
+      "weekly": 6.91,
+      "mu": 8.1,
+      "sigma": 6.6,
+      "gp": 31.7
+    },
+    {
+      "name": "Yang Hansen",
+      "rank": 404,
+      "weekly": 6.87,
+      "mu": 7.0,
+      "sigma": 6.6,
+      "gp": 35.9
+    },
+    {
+      "name": "Tyler Bilodeau",
+      "rank": 405,
+      "weekly": 6.77,
+      "mu": 13.0,
+      "sigma": 7.8,
+      "gp": 17.9
+    },
+    {
+      "name": "Bryce Hopkins",
+      "rank": 406,
+      "weekly": 6.52,
+      "mu": 7.7,
+      "sigma": 6.7,
+      "gp": 30.1
+    },
+    {
+      "name": "Justin Edwards",
+      "rank": 407,
+      "weekly": 6.38,
+      "mu": 5.5,
+      "sigma": 6.2,
+      "gp": 41.0
+    },
+    {
+      "name": "Tacko Fall",
+      "rank": 408,
+      "weekly": 6.36,
+      "mu": 6.7,
+      "sigma": 6.6,
+      "gp": 33.3
+    },
+    {
+      "name": "Kyle Anderson",
+      "rank": 409,
+      "weekly": 6.31,
+      "mu": 5.7,
+      "sigma": 6.0,
+      "gp": 39.7
+    },
+    {
+      "name": "Dailyn Swain",
+      "rank": 410,
+      "weekly": 6.0,
+      "mu": 7.7,
+      "sigma": 6.8,
+      "gp": 26.5
+    },
+    {
+      "name": "Malevy Leons",
+      "rank": 411,
+      "weekly": 5.9,
+      "mu": 5.3,
+      "sigma": 5.9,
+      "gp": 38.4
+    },
+    {
+      "name": "Kobe Brown",
+      "rank": 412,
+      "weekly": 5.89,
+      "mu": 6.8,
+      "sigma": 6.3,
+      "gp": 30.1
+    },
+    {
+      "name": "Caris LeVert",
+      "rank": 413,
+      "weekly": 5.85,
+      "mu": 7.5,
+      "sigma": 6.3,
+      "gp": 27.3
+    },
+    {
+      "name": "Tobe Awaka",
+      "rank": 414,
+      "weekly": 5.84,
+      "mu": 14.4,
+      "sigma": 7.6,
+      "gp": 13.2
+    },
+    {
+      "name": "Rasheer Fleming",
+      "rank": 415,
+      "weekly": 5.84,
+      "mu": 4.7,
+      "sigma": 5.8,
+      "gp": 42.3
+    },
+    {
+      "name": "Cam Christie",
+      "rank": 416,
+      "weekly": 5.82,
+      "mu": 5.3,
+      "sigma": 6.0,
+      "gp": 37.0
+    },
+    {
+      "name": "Alex Morales",
+      "rank": 417,
+      "weekly": 5.67,
+      "mu": 4.4,
+      "sigma": 5.6,
+      "gp": 43.7
+    },
+    {
+      "name": "Nick Martinelli",
+      "rank": 418,
+      "weekly": 5.54,
+      "mu": 6.5,
+      "sigma": 6.2,
+      "gp": 29.1
+    },
+    {
+      "name": "Moussa Cisse",
+      "rank": 419,
+      "weekly": 5.49,
+      "mu": 3.4,
+      "sigma": 5.4,
+      "gp": 51.9
+    },
+    {
+      "name": "Chris Youngblood",
+      "rank": 420,
+      "weekly": 5.35,
+      "mu": 6.0,
+      "sigma": 6.6,
+      "gp": 28.2
+    },
+    {
+      "name": "John Ukomadu",
+      "rank": 421,
+      "weekly": 5.18,
+      "mu": 15.4,
+      "sigma": 8.4,
+      "gp": 9.9
+    },
+    {
+      "name": "Blake Wesley",
+      "rank": 422,
+      "weekly": 5.1,
+      "mu": 8.9,
+      "sigma": 6.7,
+      "gp": 18.5
+    },
+    {
+      "name": "Cason Wallace",
+      "rank": 423,
+      "weekly": 5.07,
+      "mu": 18.2,
+      "sigma": 9.5,
+      "gp": 7.7
+    },
+    {
+      "name": "Chris Cenac Jr.",
+      "rank": 424,
+      "weekly": 5.07,
+      "mu": 5.7,
+      "sigma": 6.0,
+      "gp": 29.1
+    },
+    {
+      "name": "Terance Mann",
+      "rank": 425,
+      "weekly": 5.03,
+      "mu": 4.7,
+      "sigma": 5.6,
+      "gp": 34.8
+    },
+    {
+      "name": "Koa Peat",
+      "rank": 426,
+      "weekly": 4.94,
+      "mu": 4.2,
+      "sigma": 5.6,
+      "gp": 37.0
+    },
+    {
+      "name": "Jaron Pierre Jr.",
+      "rank": 427,
+      "weekly": 4.91,
+      "mu": 8.7,
+      "sigma": 7.1,
+      "gp": 17.4
+    },
+    {
+      "name": "Bruce Thornton",
+      "rank": 428,
+      "weekly": 4.85,
+      "mu": 3.4,
+      "sigma": 5.6,
+      "gp": 42.3
+    },
+    {
+      "name": "Jonathan Mogbo",
+      "rank": 429,
+      "weekly": 4.61,
+      "mu": 10.1,
+      "sigma": 7.2,
+      "gp": 13.7
+    },
+    {
+      "name": "Alpha Diallo",
+      "rank": 430,
+      "weekly": 4.54,
+      "mu": 4.1,
+      "sigma": 5.8,
+      "gp": 32.8
+    },
+    {
+      "name": "Tre Mann",
+      "rank": 431,
+      "weekly": 4.38,
+      "mu": 3.3,
+      "sigma": 5.6,
+      "gp": 37.3
+    },
+    {
+      "name": "Sergio de Larrea",
+      "rank": 432,
+      "weekly": 4.29,
+      "mu": 7.8,
+      "sigma": 6.7,
+      "gp": 16.4
+    },
+    {
+      "name": "Colin Castleton",
+      "rank": 433,
+      "weekly": 4.29,
+      "mu": 5.3,
+      "sigma": 5.8,
+      "gp": 24.6
+    },
+    {
+      "name": "Cameron Carr",
+      "rank": 434,
+      "weekly": 4.21,
+      "mu": 4.3,
+      "sigma": 5.8,
+      "gp": 28.2
+    },
+    {
+      "name": "Tony Bradley",
+      "rank": 435,
+      "weekly": 4.17,
+      "mu": 5.8,
+      "sigma": 5.7,
+      "gp": 22.4
+    },
+    {
+      "name": "Dalton Knecht",
+      "rank": 436,
+      "weekly": 4.06,
+      "mu": 4.5,
+      "sigma": 5.9,
+      "gp": 25.6
+    },
+    {
+      "name": "Pat Spencer",
+      "rank": 437,
+      "weekly": 4.05,
+      "mu": 4.8,
+      "sigma": 6.1,
+      "gp": 23.8
+    },
+    {
+      "name": "Johni Broome",
+      "rank": 438,
+      "weekly": 4.01,
+      "mu": 5.2,
+      "sigma": 6.0,
+      "gp": 22.4
+    },
+    {
+      "name": "Vít Krejcí",
+      "rank": 439,
+      "weekly": 4.0,
+      "mu": 6.7,
+      "sigma": 6.1,
+      "gp": 17.9
+    },
+    {
+      "name": "Jae'Sean Tate",
+      "rank": 440,
+      "weekly": 3.98,
+      "mu": 2.0,
+      "sigma": 5.0,
+      "gp": 47.6
+    },
+    {
+      "name": "Jaden Bradley",
+      "rank": 441,
+      "weekly": 3.97,
+      "mu": 3.6,
+      "sigma": 5.9,
+      "gp": 29.1
+    },
+    {
+      "name": "Rayan Rupert",
+      "rank": 442,
+      "weekly": 3.95,
+      "mu": 7.5,
+      "sigma": 6.3,
+      "gp": 15.4
+    },
+    {
+      "name": "Asa Newell",
+      "rank": 443,
+      "weekly": 3.89,
+      "mu": 8.4,
+      "sigma": 6.8,
+      "gp": 13.2
+    },
+    {
+      "name": "Nick Richards",
+      "rank": 444,
+      "weekly": 3.89,
+      "mu": 3.3,
+      "sigma": 5.7,
+      "gp": 30.8
+    },
+    {
+      "name": "Joshua Jefferson",
+      "rank": 445,
+      "weekly": 3.7,
+      "mu": 8.1,
+      "sigma": 6.7,
+      "gp": 12.8
+    },
+    {
+      "name": "Kevon Looney",
+      "rank": 446,
+      "weekly": 3.7,
+      "mu": 5.4,
+      "sigma": 5.4,
+      "gp": 20.5
+    },
+    {
+      "name": "Liam McNeeley",
+      "rank": 447,
+      "weekly": 3.66,
+      "mu": 3.1,
+      "sigma": 5.5,
+      "gp": 30.1
+    },
+    {
+      "name": "Zeke Nnaji",
+      "rank": 448,
+      "weekly": 3.65,
+      "mu": 4.8,
+      "sigma": 5.8,
+      "gp": 21.2
+    },
+    {
+      "name": "Cormac Ryan",
+      "rank": 449,
+      "weekly": 3.61,
+      "mu": 8.0,
+      "sigma": 6.8,
+      "gp": 12.4
+    },
+    {
+      "name": "Carson Cooper",
+      "rank": 450,
+      "weekly": 3.42,
+      "mu": 7.6,
+      "sigma": 6.0,
+      "gp": 12.8
+    },
+    {
+      "name": "Cam Whitmore",
+      "rank": 451,
+      "weekly": 3.41,
+      "mu": 8.2,
+      "sigma": 7.0,
+      "gp": 10.9
+    },
+    {
+      "name": "Jaden Hardy",
+      "rank": 452,
+      "weekly": 3.29,
+      "mu": 3.3,
+      "sigma": 5.3,
+      "gp": 25.6
+    },
+    {
+      "name": "Duop Reath",
+      "rank": 453,
+      "weekly": 3.29,
+      "mu": 3.1,
+      "sigma": 5.4,
+      "gp": 26.5
+    },
+    {
+      "name": "Johnny Furphy",
+      "rank": 454,
+      "weekly": 3.23,
+      "mu": 7.7,
+      "sigma": 6.9,
+      "gp": 10.9
+    },
+    {
+      "name": "Tobi Lawal",
+      "rank": 455,
+      "weekly": 3.19,
+      "mu": 4.0,
+      "sigma": 5.2,
+      "gp": 21.9
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "rank": 456,
+      "weekly": 3.17,
+      "mu": 26.0,
+      "sigma": 11.7,
+      "gp": 2.5
+    },
+    {
+      "name": "John Tonje",
+      "rank": 457,
+      "weekly": 3.17,
+      "mu": 4.1,
+      "sigma": 5.4,
+      "gp": 20.5
+    },
+    {
+      "name": "David Jones Garcia",
+      "rank": 458,
+      "weekly": 3.17,
+      "mu": 2.9,
+      "sigma": 5.3,
+      "gp": 26.5
+    },
+    {
+      "name": "Cody Williams",
+      "rank": 459,
+      "weekly": 3.1,
+      "mu": 1.6,
+      "sigma": 5.1,
+      "gp": 37.3
+    },
+    {
+      "name": "Dorian Finney-Smith",
+      "rank": 460,
+      "weekly": 3.09,
+      "mu": 2.7,
+      "sigma": 5.4,
+      "gp": 26.5
+    },
+    {
+      "name": "Isaac Jones",
+      "rank": 461,
+      "weekly": 2.85,
+      "mu": 2.9,
+      "sigma": 5.3,
+      "gp": 23.1
+    },
+    {
+      "name": "Isaiah Evans",
+      "rank": 462,
+      "weekly": 2.74,
+      "mu": 2.4,
+      "sigma": 5.1,
+      "gp": 24.8
+    },
+    {
+      "name": "Alex Karaban",
+      "rank": 463,
+      "weekly": 2.71,
+      "mu": 1.9,
+      "sigma": 5.2,
+      "gp": 27.3
+    },
+    {
+      "name": "Jalen Wilson",
+      "rank": 464,
+      "weekly": 2.7,
+      "mu": 6.2,
+      "sigma": 6.3,
+      "gp": 10.6
+    },
+    {
+      "name": "Lawson Lovering",
+      "rank": 465,
+      "weekly": 2.63,
+      "mu": 3.3,
+      "sigma": 6.0,
+      "gp": 16.9
+    },
+    {
+      "name": "Bronny James",
+      "rank": 466,
+      "weekly": 2.63,
+      "mu": 2.3,
+      "sigma": 5.4,
+      "gp": 23.1
+    },
+    {
+      "name": "DaRon Holmes II",
+      "rank": 467,
+      "weekly": 2.58,
+      "mu": 2.5,
+      "sigma": 5.2,
+      "gp": 21.9
+    },
+    {
+      "name": "Julian Reese",
+      "rank": 468,
+      "weekly": 2.56,
+      "mu": 4.0,
+      "sigma": 5.6,
+      "gp": 14.9
+    },
+    {
+      "name": "Karim Lopez",
+      "rank": 469,
+      "weekly": 2.52,
+      "mu": 3.5,
+      "sigma": 5.4,
+      "gp": 16.9
+    },
+    {
+      "name": "Zack Austin",
+      "rank": 470,
+      "weekly": 2.48,
+      "mu": 5.5,
+      "sigma": 6.1,
+      "gp": 10.6
+    },
+    {
+      "name": "Drake Powell",
+      "rank": 471,
+      "weekly": 2.42,
+      "mu": 4.3,
+      "sigma": 5.9,
+      "gp": 12.8
+    },
+    {
+      "name": "Drew Peterson",
+      "rank": 472,
+      "weekly": 2.38,
+      "mu": 10.2,
+      "sigma": 7.1,
+      "gp": 5.3
+    },
+    {
+      "name": "Jett Howard",
+      "rank": 473,
+      "weekly": 2.37,
+      "mu": 1.9,
+      "sigma": 5.4,
+      "gp": 21.9
+    },
+    {
+      "name": "Bogoljub Markovic´",
+      "rank": 474,
+      "weekly": 2.2,
+      "mu": 3.4,
+      "sigma": 5.0,
+      "gp": 14.9
+    },
+    {
+      "name": "Tristan Enaruna",
+      "rank": 475,
+      "weekly": 2.06,
+      "mu": 5.8,
+      "sigma": 5.9,
+      "gp": 7.9
+    },
+    {
+      "name": "Riley Minix",
+      "rank": 476,
+      "weekly": 2.03,
+      "mu": 4.3,
+      "sigma": 5.3,
+      "gp": 10.6
+    },
+    {
+      "name": "AJ Johnson",
+      "rank": 477,
+      "weekly": 2.0,
+      "mu": 2.0,
+      "sigma": 5.1,
+      "gp": 17.4
+    },
+    {
+      "name": "Dillon Mitchell",
+      "rank": 478,
+      "weekly": 1.97,
+      "mu": 5.4,
+      "sigma": 6.0,
+      "gp": 7.9
+    },
+    {
+      "name": "Taurean Prince",
+      "rank": 479,
+      "weekly": 1.95,
+      "mu": 5.4,
+      "sigma": 6.0,
+      "gp": 7.7
+    },
+    {
+      "name": "Ben Saraf",
+      "rank": 480,
+      "weekly": 1.94,
+      "mu": 8.0,
+      "sigma": 6.8,
+      "gp": 5.1
+    },
+    {
+      "name": "Anthony Gill",
+      "rank": 481,
+      "weekly": 1.88,
+      "mu": 1.4,
+      "sigma": 4.9,
+      "gp": 19.9
+    },
+    {
+      "name": "Caleb Love",
+      "rank": 482,
+      "weekly": 1.53,
+      "mu": 1.1,
+      "sigma": 5.1,
+      "gp": 15.4
+    },
+    {
+      "name": "Devin Carter",
+      "rank": 483,
+      "weekly": 1.51,
+      "mu": 2.1,
+      "sigma": 5.5,
+      "gp": 10.6
+    },
+    {
+      "name": "Felix Okpara",
+      "rank": 484,
+      "weekly": 1.49,
+      "mu": 1.8,
+      "sigma": 5.0,
+      "gp": 12.4
+    },
+    {
+      "name": "Tyreke Key",
+      "rank": 485,
+      "weekly": 1.46,
+      "mu": 10.0,
+      "sigma": 7.6,
+      "gp": 2.6
+    },
+    {
+      "name": "Mason Plumlee",
+      "rank": 486,
+      "weekly": 1.44,
+      "mu": 4.2,
+      "sigma": 6.8,
+      "gp": 5.5
+    },
+    {
+      "name": "PJ Hall",
+      "rank": 487,
+      "weekly": 1.33,
+      "mu": 4.5,
+      "sigma": 5.5,
+      "gp": 5.5
+    },
+    {
+      "name": "Dalen Terry",
+      "rank": 488,
+      "weekly": 1.33,
+      "mu": 4.5,
+      "sigma": 6.1,
+      "gp": 5.1
+    },
+    {
+      "name": "Malik Dia",
+      "rank": 489,
+      "weekly": 1.27,
+      "mu": 4.5,
+      "sigma": 5.7,
+      "gp": 5.0
+    },
+    {
+      "name": "Tyler Nickel",
+      "rank": 490,
+      "weekly": 1.03,
+      "mu": 0.7,
+      "sigma": 5.0,
+      "gp": 10.2
+    },
+    {
+      "name": "Julian Phillips",
+      "rank": 491,
+      "weekly": 0.88,
+      "mu": 5.0,
+      "sigma": 6.2,
+      "gp": 2.6
+    },
+    {
+      "name": "Kam Jones",
+      "rank": 492,
+      "weekly": 0.83,
+      "mu": 5.0,
+      "sigma": 5.8,
+      "gp": 2.5
+    },
+    {
+      "name": "Ben Sheppard",
+      "rank": 493,
+      "weekly": 0.82,
+      "mu": 4.5,
+      "sigma": 5.6,
+      "gp": 2.7
+    },
+    {
+      "name": "Rafael Castro",
+      "rank": 494,
+      "weekly": 0.8,
+      "mu": 4.5,
+      "sigma": 5.6,
+      "gp": 2.6
+    },
+    {
+      "name": "Maliq Brown",
+      "rank": 495,
+      "weekly": 0.79,
+      "mu": 0.9,
+      "sigma": 4.6,
+      "gp": 7.2
+    },
+    {
+      "name": "Keshad Johnson",
+      "rank": 496,
+      "weekly": 0.76,
+      "mu": 0.6,
+      "sigma": 4.7,
+      "gp": 7.7
+    },
+    {
+      "name": "Ernest Udeh Jr.",
+      "rank": 497,
+      "weekly": 0.7,
+      "mu": 3.0,
+      "sigma": 6.3,
+      "gp": 2.6
+    },
+    {
+      "name": "Chris Mañon",
+      "rank": 498,
+      "weekly": 0.68,
+      "mu": 1.2,
+      "sigma": 4.7,
+      "gp": 5.1
+    },
+    {
+      "name": "Khalifa Diop",
+      "rank": 499,
+      "weekly": 0.62,
+      "mu": -0.1,
+      "sigma": 4.6,
+      "gp": 7.9
+    },
+    {
+      "name": "Quadir Copeland",
+      "rank": 500,
+      "weekly": 0.57,
+      "mu": 2.0,
+      "sigma": 5.8,
+      "gp": 2.6
+    },
+    {
+      "name": "Jaden Akins",
+      "rank": 501,
+      "weekly": 0.55,
+      "mu": -0.3,
+      "sigma": 4.4,
+      "gp": 7.7
+    },
+    {
+      "name": "Rocco Zikarsky",
+      "rank": 502,
+      "weekly": 0.45,
+      "mu": -0.2,
+      "sigma": 4.8,
+      "gp": 5.0
+    },
+    {
+      "name": "Jonas Aidoo",
+      "rank": 503,
+      "weekly": 0.39,
+      "mu": 1.0,
+      "sigma": 4.6,
+      "gp": 2.5
+    },
+    {
+      "name": "Tre Donaldson",
+      "rank": 504,
+      "weekly": 0.31,
+      "mu": -1.8,
+      "sigma": 4.5,
+      "gp": 10.2
+    },
+    {
+      "name": "Harrison Ingram",
+      "rank": 505,
+      "weekly": 0.29,
+      "mu": 0.0,
+      "sigma": 4.5,
+      "gp": 2.5
+    },
+    {
+      "name": "Drew Timme",
+      "rank": 506,
+      "weekly": 0.29,
+      "mu": 0.0,
+      "sigma": 4.5,
+      "gp": 2.6
+    },
+    {
+      "name": "Reece Beekman",
+      "rank": 507,
+      "weekly": 0.29,
+      "mu": 0.0,
+      "sigma": 4.5,
+      "gp": 2.5
+    },
+    {
+      "name": "Kobe Bufkin",
+      "rank": 508,
+      "weekly": 0.29,
+      "mu": 0.0,
+      "sigma": 4.5,
+      "gp": 2.5
+    },
+    {
+      "name": "Kon Knueppel",
+      "rank": 509,
+      "weekly": 0.2,
+      "mu": -2.0,
+      "sigma": 5.9,
+      "gp": 2.7
+    },
+    {
+      "name": "Amari Williams",
+      "rank": 510,
+      "weekly": 0.13,
+      "mu": -2.0,
+      "sigma": 4.9,
+      "gp": 2.6
     }
   ]
 }

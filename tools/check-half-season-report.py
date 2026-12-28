@@ -80,7 +80,7 @@ def fp(line):
     return round(sum(float(line.get(k) or 0) * w for k, w in SCORING.items()), 2)
 
 
-proj_file = load("projections.json")
+proj_file = load("projections-preseason-2026.json")
 diffs = [(abs(fp(p) - p["total"]), p["name"]) for p in proj_file["players"]]
 diffs.sort(reverse=True)
 ok(diffs[0][0] < 1.0,
@@ -255,16 +255,16 @@ den = (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5
 rr = num / den
 print(f"   Pearson r(roster_score win-now talent, wins) = {rr:.4f}  "
       "<-- the page's headline number")
-ok(abs(rr - 0.0397) < 0.001, "the page's headline r = +0.0397 (roster_score "
+ok(abs(rr - 0.4689) < 0.001, "the page's headline r = +0.4689 (roster_score "
                             "vs wins) is correct")
-ok(max(roster_score, key=roster_score.get) == "Christian/Mitch",
-   f"Christian/Mitch has the single best win-now roster_score "
-   f"({roster_score['Christian/Mitch']})")
-ok(min(roster_score, key=roster_score.get) == "CJ",
-   f"CJ has the single worst win-now roster_score ({roster_score['CJ']})")
-ok(roster_score["Peter"] == sorted(roster_score.values(), reverse=True)[5],
-   f"Peter's roster_score ({roster_score['Peter']}) is 6th in the league, "
-   "middle of the pack despite the league-best record share")
+ok(max(roster_score, key=roster_score.get) == "Schommer",
+   f"Schommer has the single best win-now roster_score "
+   f"({roster_score['Schommer']})")
+ok(min(roster_score, key=roster_score.get) == "Kaleb",
+   f"Kaleb has the single worst win-now roster_score ({roster_score['Kaleb']})")
+ok(roster_score["Peter"] == sorted(roster_score.values(), reverse=True)[6],
+   f"Peter's roster_score ({roster_score['Peter']}) is 7th in the league, "
+   "back of the pack despite the league-best record share")
 
 # 2026 draft grade vs wins — this was last report's headline, now a
 # de-emphasized aside (see STANDINGS copy). Keep verifying the real number.

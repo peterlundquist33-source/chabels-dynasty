@@ -22,7 +22,9 @@ WHAT IT COMPARES
 Identical methodology to tools/quarter_report.py — see that file's docstring
 for the full breakdown. In short: for every rostered player we line up two
 per-game fantasy point numbers in the league's OWN scoring (data/league.json
-scoring_settings): PROJECTED (Hashtag Basketball preseason, data/projections.json)
+scoring_settings): PROJECTED (Hashtag Basketball preseason, PINNED at
+data/projections-preseason-2026.json — see quarter_report.py's docstring for
+why this is deliberately not the live-refreshed data/projections.json)
 vs ACTUAL (Sleeper real-season aggregate / gp, via
 tools/roulette_data.season_player_stats()). All of the build/enrich/signature
 plumbing is reused directly from tools/quarter_report.py so the two reports
