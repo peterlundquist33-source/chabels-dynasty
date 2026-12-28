@@ -100,11 +100,11 @@ for r in st["rows"]:
     ok(found, f'{r["name"]} {rec} / PF {pfv} / PA {pav} all appear on the page')
 games = {r["wins"] + r["losses"] + r["ties"] for r in st["rows"]}
 print(f"\n   games played, all teams: {games}")
-ok(games == {18}, "every team has played exactly 18 games ('eighteen games "
-                  "played' / week-10 framing)")
+ok(games == {20}, "every team has played exactly 20 games ('twenty games "
+                  "played' / week-11 framing)")
 league = load("league.json")
-ok(league["week"] == 10, f"league.json reports week {league['week']} "
-                         "(the page's 'week 10' framing)")
+ok(league["week"] == 11, f"league.json reports week {league['week']} "
+                         "(the page's 'week 11' framing)")
 ok(league["playoff_week_start"] == 21,
    "playoff_week_start is 21, so week 10 is the regular season's numerical "
    "midpoint (weeks 1-20)")
@@ -252,7 +252,7 @@ num = sum((a - mx) * (b - my) for a, b in zip(xs, ys))
 den = (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5
 rr = num / den
 print(f"   Pearson r(2026 draft grade score, wins) = {rr:.4f}")
-ok(abs(rr - 0.003) < 0.001, "the page's r = +0.003 is correct")
+ok(abs(rr - (-0.0584)) < 0.001, "the page's r = -0.0584 is correct")
 
 # --------------------------------------------------------------------- 6
 head(6, "PAGE INTEGRITY")

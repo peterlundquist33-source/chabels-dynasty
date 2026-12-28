@@ -50,7 +50,7 @@ HEAD = """<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Half Season Report &mdash; Chabels Dynasty</title>
-  <meta name="description" content="The halfway point of the 2026-27 Chabels Dynasty season: every team's real over- and underperformers measured against their preseason projections, all six trades of the season re-graded, and the preseason preview held to account at week 10.">
+  <meta name="description" content="The halfway point of the 2026-27 Chabels Dynasty season: every team's real over- and underperformers measured against their preseason projections, all six trades of the season re-graded, and the preseason preview held to account at week 11.">
   <meta name="theme-color" content="#0b0d12">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css?v=20261202a">
@@ -103,10 +103,10 @@ HEAD = """<!DOCTYPE html>
 
   <section class="page-header">
     <h1><span class="gold">HALF SEASON</span> REPORT</h1>
-    <p>Week 10. Eighteen games played, twenty-two to go &mdash; the actual
+    <p>Week 11. Twenty games played, twenty to go &mdash; the actual
        midpoint of the 20-week regular season. Every roster measured against
-       its own preseason projection again, now that the sample is twice as
-       large as it was at the
+       its own preseason projection again, now that the sample is six games
+       larger than it was at the
        <a href="quarter-report.html" style="color:var(--gold-light);">quarter mark</a>.</p>
   </section>
 """
@@ -284,7 +284,7 @@ def render(pkt, copy):
         '    <p class="section-sub">We published a '
         '<a href="preview.html" style="color:var(--accent-bright)">season '
         'preview</a> in the fall and closed every team\'s section with a verdict. '
-        'Here are the same seven, graded again against eighteen games of reality '
+        'Here are the same seven, graded again against twenty games of reality '
         '&mdash; up from fourteen at the quarter mark.</p>\n'
         '    <div class="table-scroll"><table class="data-table hs-rc">\n'
         '      <thead><tr><th>Team</th><th>Grade</th><th>What we said</th>'
