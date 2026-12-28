@@ -37,13 +37,13 @@
     { href: "teams.html", label: "Teams" },
     { href: "draft.html", label: "Draft" },
     { href: "roulette.html", label: "Dynasty Roulette" },
+    { href: "rankings.html", label: "Power Rankings" },
+    { href: "analytics.html#analyzer", label: "Trade Analyzer" },
     { label: "Analytics", menu: [
-      { href: "rankings.html",               label: "Power Rankings" },
       { href: "half-season-report.html",     label: "Half Season Report" },
       { href: "quarter-report.html",         label: "Quarter Season Report" },
       { href: "preview.html",                label: "Season Preview" },
       { href: "grades.html",                 label: "Draft Grades" },
-      { href: "analytics.html#analyzer",      label: "Trade Analyzer" },
       { href: "trades.html",                 label: "Trade History" },
       { href: "analytics.html#contribution",  label: "Player Contribution" },
       { href: "analytics.html#age",           label: "Roster Age" },
@@ -51,7 +51,7 @@
       { href: "history.html",                label: "History" }
     ] }
   ];
-  var UNDER_ANALYTICS = ["rankings.html", "half-season-report.html",
+  var UNDER_ANALYTICS = ["half-season-report.html",
                          "quarter-report.html", "preview.html",
                          "grades.html", "analytics.html",
                          "trades.html", "awards.html", "history.html"];
