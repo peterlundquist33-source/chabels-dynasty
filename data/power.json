@@ -1,16 +1,17 @@
 {
-  "generated": "2026-12-28T16:46:21+00:00",
+  "generated": "2026-12-28T17:17:19+00:00",
   "season": 2026,
   "week": 11,
   "status": "in_season",
   "games_per_team": 20,
   "weights": {
-    "roster": 0.308,
-    "history": 0.042,
-    "results": 0.65
+    "roster": 0.15,
+    "history": 0.05,
+    "season": 0.6,
+    "recent": 0.2
   },
   "as_of": "Hashtag Basketball 2026-27 points-league projections (updated 5 Sep 2026)",
-  "model": "Lock-In win-now: each player valued at his weekly ceiling (mu + optimal-stopping premium x sigma), roster = best 16 of those, blended with manager track record and this season's results",
+  "model": "Lock-In win-now: each player valued at his weekly ceiling (mu + optimal-stopping premium x sigma), roster = best 16 of those, blended with manager track record, this season's full-season results and the last 5 weeks' scoring trend",
   "board": [
     {
       "roster_id": 1,
@@ -101,17 +102,123 @@
       "gaps": [],
       "roster_score": 62.7,
       "history_score": 95.0,
-      "results_score": 71.2,
+      "season_score": 71.1,
+      "recent_score": 65.9,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 69.6,
+      "score": 70.0,
       "rank": 1,
-      "movement": 3,
+      "movement": 0,
       "blurb": "Built around Giannis Antetokounmpo, Alperen Şengün. Top-heavy — the back of the lineup is where it thins out. 14-6, 69% all-play.",
-      "writeup": "Peter is on the move, up 3 spots since last week. Built around Giannis Antetokounmpo, Alperen Şengün, Jamal Murray, with a career record of 77-43. Injury concern right now: Kon Knueppel (Out), Naz Reid (Out). This season: 14-6, 69% all-play.",
+      "writeup": "Peter is still the team to beat. Built around Giannis Antetokounmpo, Alperen Şengün, Jamal Murray, with a career record of 77-43. Injury concern right now: Kon Knueppel (Out), Naz Reid (Out). This season: 14-6, 69% all-play.",
+      "headline": "Still the Team to Beat"
+    },
+    {
+      "roster_id": 2,
+      "name": "CJ",
+      "handle": "cjwoda",
+      "record": "14-6",
+      "career": "41-79",
+      "titles": 0,
+      "runner_ups": 0,
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Kel'el Ware",
+          "rank": 53,
+          "value": 45.41,
+          "mu": 36.8
+        },
+        {
+          "slot": "PG",
+          "name": "Derrick White",
+          "rank": 40,
+          "value": 47.26,
+          "mu": 37.8
+        },
+        {
+          "slot": "SG",
+          "name": "Nickeil Alexander-Walker",
+          "rank": 58,
+          "value": 44.8,
+          "mu": 35.1
+        },
+        {
+          "slot": "SF",
+          "name": "Zion Williamson",
+          "rank": 57,
+          "value": 44.96,
+          "mu": 41.5
+        },
+        {
+          "slot": "PF",
+          "name": "Jaden McDaniels",
+          "rank": 73,
+          "value": 42.77,
+          "mu": 33.9
+        },
+        {
+          "slot": "G",
+          "name": "Immanuel Quickley",
+          "rank": 60,
+          "value": 44.55,
+          "mu": 36.9
+        },
+        {
+          "slot": "F",
+          "name": "Stephon Castle",
+          "rank": 78,
+          "value": 42.06,
+          "mu": 34.5
+        },
+        {
+          "slot": "UTIL",
+          "name": "Keyonte George",
+          "rank": 76,
+          "value": 42.3,
+          "mu": 34.3
+        },
+        {
+          "slot": "UTIL",
+          "name": "Brandin Podziemski",
+          "rank": 91,
+          "value": 40.36,
+          "mu": 32.0
+        },
+        {
+          "slot": "UTIL",
+          "name": "Neemias Queta",
+          "rank": 105,
+          "value": 38.27,
+          "mu": 30.6
+        }
+      ],
+      "bench_top": [
+        "Cedric Coward",
+        "Joel Embiid",
+        "Myles Turner",
+        "Norman Powell"
+      ],
+      "gaps": [],
+      "roster_score": 33.7,
+      "history_score": 35.3,
+      "season_score": 68.3,
+      "recent_score": 72.6,
+      "weights": {
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
+      },
+      "score": 62.3,
+      "rank": 2,
+      "movement": 3,
+      "blurb": "Built around Derrick White, Kel'el Ware. Top-heavy — the back of the lineup is where it thins out. 14-6, 67% all-play.",
+      "writeup": "CJ is on the move, up 3 spots since last week. Built around Derrick White, Kel'el Ware, Zion Williamson, with a career record of 41-79. This season: 14-6, 67% all-play.",
       "headline": "On the Move"
     },
     {
@@ -203,119 +310,19 @@
       "gaps": [],
       "roster_score": 69.6,
       "history_score": 44.1,
-      "results_score": 61.4,
+      "season_score": 64.8,
+      "recent_score": 49.3,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 63.2,
-      "rank": 2,
-      "movement": 3,
-      "blurb": "Built around Victor Wembanyama, Tyrese Haliburton. Balanced from top to bottom of the starting nine. 13-7, 66% all-play.",
-      "writeup": "Nolan is on the move, up 3 spots since last week. Built around Victor Wembanyama, Tyrese Haliburton, Desmond Bane, with a career record of 54-66. Injury concern right now: Victor Wembanyama (Out), Tyrese Haliburton (Out), Franz Wagner (Out), Darius Garland (Out). This season: 13-7, 66% all-play.",
-      "headline": "On the Move"
-    },
-    {
-      "roster_id": 3,
-      "name": "Schommer",
-      "handle": "Jschomm",
-      "record": "11-9",
-      "career": "44-76",
-      "titles": 0,
-      "runner_ups": 0,
-      "lineup": [
-        {
-          "slot": "C",
-          "name": "Nikola Jokić",
-          "rank": 1,
-          "value": 90.74,
-          "mu": 78.0
-        },
-        {
-          "slot": "PG",
-          "name": "Payton Pritchard",
-          "rank": 70,
-          "value": 43.0,
-          "mu": 33.9
-        },
-        {
-          "slot": "SG",
-          "name": "Brandon Ingram",
-          "rank": 46,
-          "value": 46.47,
-          "mu": 37.2
-        },
-        {
-          "slot": "SF",
-          "name": "Josh Hart",
-          "rank": 66,
-          "value": 43.5,
-          "mu": 37.4
-        },
-        {
-          "slot": "PF",
-          "name": "Karl-Anthony Towns",
-          "rank": 11,
-          "value": 58.0,
-          "mu": 48.0
-        },
-        {
-          "slot": "G",
-          "name": "Ausar Thompson",
-          "rank": 72,
-          "value": 42.93,
-          "mu": 34.5
-        },
-        {
-          "slot": "F",
-          "name": "Zach LaVine",
-          "rank": 85,
-          "value": 40.86,
-          "mu": 33.3
-        },
-        {
-          "slot": "UTIL",
-          "name": "Donovan Clingan",
-          "rank": 52,
-          "value": 45.5,
-          "mu": 37.1
-        },
-        {
-          "slot": "UTIL",
-          "name": "Day'Ron Sharpe",
-          "rank": 86,
-          "value": 40.84,
-          "mu": 34.9
-        },
-        {
-          "slot": "UTIL",
-          "name": "Michael Porter Jr.",
-          "rank": 98,
-          "value": 39.53,
-          "mu": 36.0
-        }
-      ],
-      "bench_top": [
-        "Jalen Green",
-        "Jalen Suggs",
-        "P.J. Washington",
-        "Devin Vassell"
-      ],
-      "gaps": [],
-      "roster_score": 74.7,
-      "history_score": 40.3,
-      "results_score": 57.6,
-      "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
-      },
-      "score": 62.1,
+      "score": 61.4,
       "rank": 3,
-      "movement": 0,
-      "blurb": "Built around Nikola Jokić, Karl-Anthony Towns. Top-heavy — the back of the lineup is where it thins out. 11-9, 56% all-play.",
-      "writeup": "Schommer holds at #3 this week. Built around Nikola Jokić, Karl-Anthony Towns, Brandon Ingram, with a career record of 44-76. Injury concern right now: Brandon Ingram (Out), Donovan Clingan (DTD). This season: 11-9, 56% all-play.",
+      "movement": -1,
+      "blurb": "Built around Victor Wembanyama, Tyrese Haliburton. Balanced from top to bottom of the starting nine. 13-7, 66% all-play.",
+      "writeup": "Nolan holds at #3 this week. Built around Victor Wembanyama, Tyrese Haliburton, Desmond Bane, with a career record of 54-66. Injury concern right now: Victor Wembanyama (Out), Tyrese Haliburton (Out), Franz Wagner (Out), Darius Garland (Out). This season: 13-7, 66% all-play.",
       "headline": "Holding Steady"
     },
     {
@@ -409,120 +416,124 @@
       ],
       "roster_score": 53.8,
       "history_score": 86.5,
-      "results_score": 61.7,
+      "season_score": 61.0,
+      "recent_score": 58.9,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 60.3,
+      "score": 60.8,
       "rank": 4,
-      "movement": -2,
+      "movement": 0,
       "blurb": "Built around Donovan Mitchell, Trae Young. Playing a replacement-level starter at flex. 12-8, 59% all-play.",
       "writeup": "Noah holds at #4 this week. The lineup is playing a replacement-level starter at flex, and that's the hole to watch. Injury concern right now: Kawhi Leonard (Out). This season: 12-8, 59% all-play.",
       "headline": "A Hole to Fill"
     },
     {
-      "roster_id": 2,
-      "name": "CJ",
-      "handle": "cjwoda",
-      "record": "14-6",
-      "career": "41-79",
+      "roster_id": 3,
+      "name": "Schommer",
+      "handle": "Jschomm",
+      "record": "11-9",
+      "career": "44-76",
       "titles": 0,
       "runner_ups": 0,
       "lineup": [
         {
           "slot": "C",
-          "name": "Kel'el Ware",
-          "rank": 53,
-          "value": 45.41,
-          "mu": 36.8
+          "name": "Nikola Jokić",
+          "rank": 1,
+          "value": 90.74,
+          "mu": 78.0
         },
         {
           "slot": "PG",
-          "name": "Derrick White",
-          "rank": 40,
-          "value": 47.26,
-          "mu": 37.8
-        },
-        {
-          "slot": "SG",
-          "name": "Nickeil Alexander-Walker",
-          "rank": 58,
-          "value": 44.8,
-          "mu": 35.1
-        },
-        {
-          "slot": "SF",
-          "name": "Zion Williamson",
-          "rank": 57,
-          "value": 44.96,
-          "mu": 41.5
-        },
-        {
-          "slot": "PF",
-          "name": "Jaden McDaniels",
-          "rank": 73,
-          "value": 42.77,
+          "name": "Payton Pritchard",
+          "rank": 70,
+          "value": 43.0,
           "mu": 33.9
         },
         {
-          "slot": "G",
-          "name": "Immanuel Quickley",
-          "rank": 60,
-          "value": 44.55,
-          "mu": 36.9
+          "slot": "SG",
+          "name": "Brandon Ingram",
+          "rank": 46,
+          "value": 46.47,
+          "mu": 37.2
         },
         {
-          "slot": "F",
-          "name": "Stephon Castle",
-          "rank": 78,
-          "value": 42.06,
+          "slot": "SF",
+          "name": "Josh Hart",
+          "rank": 66,
+          "value": 43.5,
+          "mu": 37.4
+        },
+        {
+          "slot": "PF",
+          "name": "Karl-Anthony Towns",
+          "rank": 11,
+          "value": 58.0,
+          "mu": 48.0
+        },
+        {
+          "slot": "G",
+          "name": "Ausar Thompson",
+          "rank": 72,
+          "value": 42.93,
           "mu": 34.5
         },
         {
-          "slot": "UTIL",
-          "name": "Keyonte George",
-          "rank": 76,
-          "value": 42.3,
-          "mu": 34.3
+          "slot": "F",
+          "name": "Zach LaVine",
+          "rank": 85,
+          "value": 40.86,
+          "mu": 33.3
         },
         {
           "slot": "UTIL",
-          "name": "Brandin Podziemski",
-          "rank": 91,
-          "value": 40.36,
-          "mu": 32.0
+          "name": "Donovan Clingan",
+          "rank": 52,
+          "value": 45.5,
+          "mu": 37.1
         },
         {
           "slot": "UTIL",
-          "name": "Neemias Queta",
-          "rank": 105,
-          "value": 38.27,
-          "mu": 30.6
+          "name": "Day'Ron Sharpe",
+          "rank": 86,
+          "value": 40.84,
+          "mu": 34.9
+        },
+        {
+          "slot": "UTIL",
+          "name": "Michael Porter Jr.",
+          "rank": 98,
+          "value": 39.53,
+          "mu": 36.0
         }
       ],
       "bench_top": [
-        "Cedric Coward",
-        "Joel Embiid",
-        "Myles Turner",
-        "Norman Powell"
+        "Jalen Green",
+        "Jalen Suggs",
+        "P.J. Washington",
+        "Devin Vassell"
       ],
       "gaps": [],
-      "roster_score": 33.7,
-      "history_score": 35.3,
-      "results_score": 69.1,
+      "roster_score": 74.7,
+      "history_score": 40.3,
+      "season_score": 57.7,
+      "recent_score": 61.9,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 56.8,
+      "score": 60.2,
       "rank": 5,
-      "movement": -4,
-      "blurb": "Built around Derrick White, Kel'el Ware. Top-heavy — the back of the lineup is where it thins out. 14-6, 67% all-play.",
-      "writeup": "CJ is sliding, down 4 spots since last week. Built around Derrick White, Kel'el Ware, Zion Williamson, with a career record of 41-79. This season: 14-6, 67% all-play.",
-      "headline": "Sliding"
+      "movement": -2,
+      "blurb": "Built around Nikola Jokić, Karl-Anthony Towns. Top-heavy — the back of the lineup is where it thins out. 11-9, 56% all-play.",
+      "writeup": "Schommer holds at #5 this week. Built around Nikola Jokić, Karl-Anthony Towns, Brandon Ingram, with a career record of 44-76. Injury concern right now: Brandon Ingram (Out), Donovan Clingan (DTD). This season: 11-9, 56% all-play.",
+      "headline": "Holding Steady"
     },
     {
       "roster_id": 9,
@@ -613,13 +624,15 @@
       "gaps": [],
       "roster_score": 80.6,
       "history_score": 58.7,
-      "results_score": 45.3,
+      "season_score": 45.6,
+      "recent_score": 48.9,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 56.7,
+      "score": 52.2,
       "rank": 6,
       "movement": 0,
       "blurb": "Built around Shai Gilgeous-Alexander, Anthony Davis. Balanced from top to bottom of the starting nine. 9-11, 42% all-play.",
@@ -717,120 +730,20 @@
       ],
       "roster_score": 61.9,
       "history_score": 98.0,
-      "results_score": 41.5,
+      "season_score": 40.2,
+      "recent_score": 49.2,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 50.2,
+      "score": 48.1,
       "rank": 7,
       "movement": 0,
       "blurb": "Built around Anthony Edwards, Scottie Barnes. Playing a replacement-level starter at flex. 8-12, 39% all-play.",
       "writeup": "Logan holds at #7 this week. The lineup is playing a replacement-level starter at flex, and that's the hole to watch. Injury concern right now: Isaiah Hartenstein (DTD), Anthony Edwards (Out), Scottie Barnes (Out), Jalen Williams (Out), Keegan Murray (Out). This season: 8-12, 39% all-play.",
       "headline": "A Hole to Fill"
-    },
-    {
-      "roster_id": 10,
-      "name": "Austin",
-      "handle": "AustinCarter5",
-      "record": "8-12",
-      "career": "51-69",
-      "titles": 0,
-      "runner_ups": 0,
-      "lineup": [
-        {
-          "slot": "C",
-          "name": "Domantas Sabonis",
-          "rank": 17,
-          "value": 55.28,
-          "mu": 47.5
-        },
-        {
-          "slot": "PG",
-          "name": "Amen Thompson",
-          "rank": 22,
-          "value": 53.54,
-          "mu": 43.7
-        },
-        {
-          "slot": "SG",
-          "name": "Dejounte Murray",
-          "rank": 44,
-          "value": 46.51,
-          "mu": 40.9
-        },
-        {
-          "slot": "SF",
-          "name": "Jayson Tatum",
-          "rank": 8,
-          "value": 60.11,
-          "mu": 51.9
-        },
-        {
-          "slot": "PF",
-          "name": "Onyeka Okongwu",
-          "rank": 42,
-          "value": 46.87,
-          "mu": 37.9
-        },
-        {
-          "slot": "G",
-          "name": "De'Aaron Fox",
-          "rank": 49,
-          "value": 46.18,
-          "mu": 37.3
-        },
-        {
-          "slot": "F",
-          "name": "Julius Randle",
-          "rank": 48,
-          "value": 46.26,
-          "mu": 36.6
-        },
-        {
-          "slot": "UTIL",
-          "name": "Walker Kessler",
-          "rank": 45,
-          "value": 46.48,
-          "mu": 40.4
-        },
-        {
-          "slot": "UTIL",
-          "name": "Cameron Boozer",
-          "rank": 68,
-          "value": 43.31,
-          "mu": 35.8
-        },
-        {
-          "slot": "UTIL",
-          "name": "Ryan Rollins",
-          "rank": 75,
-          "value": 42.46,
-          "mu": 34.1
-        }
-      ],
-      "bench_top": [
-        "OG Anunoby",
-        "Jabari Smith Jr.",
-        "Paul George",
-        "Daniss Jenkins"
-      ],
-      "gaps": [],
-      "roster_score": 71.1,
-      "history_score": 29.1,
-      "results_score": 38.9,
-      "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
-      },
-      "score": 48.4,
-      "rank": 8,
-      "movement": 0,
-      "blurb": "Built around Jayson Tatum, Domantas Sabonis. Balanced from top to bottom of the starting nine. 8-12, 36% all-play.",
-      "writeup": "Austin holds at #8 this week. Built around Jayson Tatum, Domantas Sabonis, Amen Thompson, with a career record of 51-69. Injury concern right now: De'Aaron Fox (Out). This season: 8-12, 36% all-play.",
-      "headline": "Holding Steady"
     },
     {
       "roster_id": 8,
@@ -923,18 +836,124 @@
       ],
       "roster_score": 66.7,
       "history_score": 98.0,
-      "results_score": 36.2,
+      "season_score": 38.3,
+      "recent_score": 30.1,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 48.2,
-      "rank": 9,
-      "movement": 0,
+      "score": 43.9,
+      "rank": 8,
+      "movement": 1,
       "blurb": "Built around Luka Dončić, Cade Cunningham. Playing a replacement-level starter at flex. 7-13, 40% all-play.",
-      "writeup": "Kaleb holds at #9 this week. The lineup is playing a replacement-level starter at flex, and that's the hole to watch. Injury concern right now: Jalen Duren (Out), Luka Dončić (Out), Paolo Banchero (Out), Cade Cunningham (Out), Mark Williams (Out). This season: 7-13, 40% all-play.",
+      "writeup": "Kaleb holds at #8 this week. The lineup is playing a replacement-level starter at flex, and that's the hole to watch. Injury concern right now: Jalen Duren (Out), Luka Dončić (Out), Paolo Banchero (Out), Cade Cunningham (Out), Mark Williams (Out). This season: 7-13, 40% all-play.",
       "headline": "A Hole to Fill"
+    },
+    {
+      "roster_id": 10,
+      "name": "Austin",
+      "handle": "AustinCarter5",
+      "record": "8-12",
+      "career": "51-69",
+      "titles": 0,
+      "runner_ups": 0,
+      "lineup": [
+        {
+          "slot": "C",
+          "name": "Domantas Sabonis",
+          "rank": 17,
+          "value": 55.28,
+          "mu": 47.5
+        },
+        {
+          "slot": "PG",
+          "name": "Amen Thompson",
+          "rank": 22,
+          "value": 53.54,
+          "mu": 43.7
+        },
+        {
+          "slot": "SG",
+          "name": "Dejounte Murray",
+          "rank": 44,
+          "value": 46.51,
+          "mu": 40.9
+        },
+        {
+          "slot": "SF",
+          "name": "Jayson Tatum",
+          "rank": 8,
+          "value": 60.11,
+          "mu": 51.9
+        },
+        {
+          "slot": "PF",
+          "name": "Onyeka Okongwu",
+          "rank": 42,
+          "value": 46.87,
+          "mu": 37.9
+        },
+        {
+          "slot": "G",
+          "name": "De'Aaron Fox",
+          "rank": 49,
+          "value": 46.18,
+          "mu": 37.3
+        },
+        {
+          "slot": "F",
+          "name": "Julius Randle",
+          "rank": 48,
+          "value": 46.26,
+          "mu": 36.6
+        },
+        {
+          "slot": "UTIL",
+          "name": "Walker Kessler",
+          "rank": 45,
+          "value": 46.48,
+          "mu": 40.4
+        },
+        {
+          "slot": "UTIL",
+          "name": "Cameron Boozer",
+          "rank": 68,
+          "value": 43.31,
+          "mu": 35.8
+        },
+        {
+          "slot": "UTIL",
+          "name": "Ryan Rollins",
+          "rank": 75,
+          "value": 42.46,
+          "mu": 34.1
+        }
+      ],
+      "bench_top": [
+        "OG Anunoby",
+        "Jabari Smith Jr.",
+        "Paul George",
+        "Daniss Jenkins"
+      ],
+      "gaps": [],
+      "roster_score": 71.1,
+      "history_score": 29.1,
+      "season_score": 38.7,
+      "recent_score": 42.7,
+      "weights": {
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
+      },
+      "score": 43.9,
+      "rank": 9,
+      "movement": -1,
+      "blurb": "Built around Jayson Tatum, Domantas Sabonis. Balanced from top to bottom of the starting nine. 8-12, 36% all-play.",
+      "writeup": "Austin holds at #9 this week. Built around Jayson Tatum, Domantas Sabonis, Amen Thompson, with a career record of 51-69. Injury concern right now: De'Aaron Fox (Out). This season: 8-12, 36% all-play.",
+      "headline": "Holding Steady"
     },
     {
       "roster_id": 4,
@@ -1027,13 +1046,15 @@
       ],
       "roster_score": 35.2,
       "history_score": 10.0,
-      "results_score": 30.1,
+      "season_score": 29.2,
+      "recent_score": 43.4,
       "weights": {
-        "roster": 0.308,
-        "history": 0.042,
-        "results": 0.65
+        "roster": 0.15,
+        "history": 0.05,
+        "season": 0.6,
+        "recent": 0.2
       },
-      "score": 30.8,
+      "score": 32.0,
       "rank": 10,
       "movement": 0,
       "blurb": "Built around Jalen Johnson, Evan Mobley. Playing a replacement-level starter at flex. 4-16, 27% all-play.",

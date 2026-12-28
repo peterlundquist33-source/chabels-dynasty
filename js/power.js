@@ -2,8 +2,9 @@
    The board is built by tools/power.py on a schedule: a best-16 roster
    projection using Lock-In weekly value (Hashtag 2026-27 projections in league
    scoring + a game-to-game variance model), blended with the manager's track
-   record and, once games are played, this season's real results. This file
-   only draws what that job produced. */
+   record and, once games are played, this season's full-season results and
+   the last 5 weeks' scoring trend. This file only draws what that job
+   produced. */
 (function () {
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
@@ -30,13 +31,14 @@
       "</tr>";
   }
 
-  // the three inputs behind the number, with this week's weights
+  // the four inputs behind the number, with this week's weights
   function components(t) {
     var w = t.weights || {};
     var parts = [
       { k: "Roster", v: t.roster_score, w: w.roster },
       { k: "Track record", v: t.history_score, w: w.history },
-      { k: "This season", v: t.results_score, w: w.results }
+      { k: "This season", v: t.season_score, w: w.season },
+      { k: "Last 5 weeks", v: t.recent_score, w: w.recent }
     ];
     var rows = parts.map(function (p) {
       var live = p.w > 0.001 && p.v != null;
@@ -104,8 +106,9 @@
       return "Preseason \u2014 each team\u2019s number is half best-16 roster projection (Lock-In weekly value), " +
         "half manager track record. Real results take over once games tip off.";
     }
-    return d.games_per_team + " games in \u00b7 this season\u2019s results now drive " +
-      Math.round((w.results || 0) * 100) + "% of each score, roster projection " +
+    return d.games_per_team + " games in \u00b7 this season\u2019s full body of work now drives " +
+      Math.round((w.season || 0) * 100) + "% of each score, the last 5 weeks\u2019 scoring trend " +
+      Math.round((w.recent || 0) * 100) + "%, roster projection " +
       Math.round((w.roster || 0) * 100) + "%, track record " +
       Math.round((w.history || 0) * 100) + "%.";
   }

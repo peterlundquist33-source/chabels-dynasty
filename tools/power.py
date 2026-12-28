@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Chabels Dynasty — WIN-NOW power rankings -> data/power.json.
 
-One board, one score per team. The score blends three inputs:
+One board, one score per team. The score blends four inputs:
 
   ROSTER  — Chabels is a Lock-In league (one game per player per week, your
             pick), so each player is valued at his weekly CEILING: projected
@@ -14,11 +14,20 @@ One board, one score per team. The score blends three inputs:
             over the seasons we have, plus credit for title-game trips
             (data/history.json). The preseason anchor.
 
-  RESULTS — once games are played: all-play win %, real win %, points-per-game
-            index and last-3 form (from data/scores.json + data/standings.json).
+  SEASON  — this season's full body of work: all-play win %, real win %, and
+            points-per-game index (from data/scores.json + data/standings.json).
 
-  weights — preseason is 50% ROSTER / 50% HISTORY. As games are played RESULTS
-            ramps in (cap 0.65) and HISTORY fades toward ~4%.
+  RECENT  — how a team is actually scoring lately, not their record: a
+            z-score of the last 5 weeks' average fantasy points against the
+            league mean (data/scores.json). Deliberately scoring-based rather
+            than win-based, so a soft recent schedule doesn't get credit it
+            didn't earn.
+
+  weights — preseason is 50% ROSTER / 50% HISTORY. As games are played, the
+            combined SEASON+RECENT share ramps in (cap 0.80, split 75/25
+            between them — 60% SEASON / 20% RECENT of the whole score once
+            fully ramped) while HISTORY fades down to a 5% floor and ROSTER
+            settles at 15%.
 
 Each team gets a one-line take (blurb), a headline, and a short write-up
 (3-5 sentences) — written like a real power-rankings column, not a scoring
@@ -194,7 +203,7 @@ def slot_label(slot):
 # ----------------------------------------------------------------- results
 
 def results_context(scores, standings):
-    """Per-owner: real win%, pf/gm index, all-play%, last-3 form. Empty preseason."""
+    """Per-owner: real win%, pf/gm index, all-play%, last-5 form. Empty preseason."""
     weeks = scores.get("weeks") or []
     rows = {r["name"]: r for r in standings.get("rows", [])}
     owners = list(rows)
@@ -228,19 +237,29 @@ def results_context(scores, standings):
         out[o]["pf_pg"] = round(pf_pg[o], 1)
         out[o]["pf_z"] = (pf_pg[o] - mean_pf) / sd_pf
         out[o]["allplay"] = (ap_w[o] / ap_n[o]) if ap_n[o] else 0.5
-        last = per_owner_scores[o][-3:]
+        last = per_owner_scores[o][-5:]
         out[o]["form"] = ((sum(last) / len(last)) - mean_pf) / sd_pf if last else 0.0
     return out, gp
 
 
-def results_score(rc):
-    """0..100 from the context row."""
+def season_score(rc):
+    """0..100 from the context row — this season's full-season body of work
+    (all-play %, real win %, points-per-game index). No recency in here;
+    that's recent_score()'s job."""
     ap = rc["allplay"] * 100
     wp = rc["winpct"] * 100
     pf = 55 + 13 * rc.get("pf_z", 0)
-    fm = 55 + 9 * rc.get("form", 0)
-    raw = 0.38 * ap + 0.24 * wp + 0.26 * pf + 0.12 * fm
+    raw = 0.43 * ap + 0.27 * wp + 0.30 * pf
     return max(5.0, min(98.0, raw))
+
+
+def recent_score(rc):
+    """0..100 from the context row — last-5-weeks scoring trend only (z-score
+    of average fantasy points vs. league mean). Scoring-based, not win-based:
+    a team riding a soft schedule shouldn't get credit for wins it didn't
+    really earn, just for actually putting up points."""
+    fm = 55 + 9 * rc.get("form", 0)
+    return max(5.0, min(98.0, fm))
 
 
 # --------------------------------------------------------- manager track record
@@ -568,8 +587,8 @@ def write_writeups(board, gp, prev):
                + (f", {r['runner_ups']} finals loss(es)" if r.get("runner_ups") else "")) if r.get("career") else ""
         rec = f"; this season {r['record']}, all-play {round(r['_rc']['allplay'] * 100)}%" if gp else ""
         form = r["_rc"].get("form", 0.0) if gp else 0.0
-        streak = ("; trending up the last 3 weeks" if form > 0.5 else
-                   "; trending down the last 3 weeks" if form < -0.5 else "")
+        streak = ("; trending up the last 5 weeks" if form > 0.5 else
+                   "; trending down the last 5 weeks" if form < -0.5 else "")
         trade = recent_trade_line(r["name"], trades)
         trade_bit = f"; most recent trade — {trade}" if trade else ""
         hurt = injured_starters(r)
@@ -719,19 +738,28 @@ def main():
         r["roster_score"] = round(max(14.0, min(98.0, 61 + 15 * (r["_raw"] - mean) / sd)), 1)
         r["history_score"] = round(history_score(r["_hc"], mean_wpct), 1)
 
-    # three inputs: roster projection (R), manager track record (H), this
-    # season's real results (C). Preseason it's a 50/50 R/H split; as games are
-    # played C ramps in (cap 0.65) and the history anchor fades toward ~4%.
-    w_c = min(0.65, 0.055 * gp)
-    rem = 1.0 - w_c
-    w_h = rem * max(0.12, 0.5 - 0.025 * gp)
+    # four inputs: roster projection (R), manager track record (H), this
+    # season's full-season results (S), last-5-weeks scoring trend (N "recent").
+    # Preseason it's a 50/50 R/H split; as games are played, the combined S+N
+    # share ramps in (cap 0.80, split 75/25 S:N -> 60%/20% of the whole score
+    # at full ramp) while the history anchor fades to a 5% floor.
+    w_sn = min(0.80, 0.055 * gp)
+    rem = 1.0 - w_sn
+    w_h = max(0.05, rem * max(0.12, 0.5 - 0.025 * gp))
     w_r = rem - w_h
+    w_s = 0.75 * w_sn
+    w_n = 0.25 * w_sn
     for r in rows:
-        rs = round(results_score(r["_rc"]), 1) if gp else None
-        r["results_score"] = rs
-        c = rs if rs is not None else r["roster_score"]
-        r["weights"] = {"roster": round(w_r, 3), "history": round(w_h, 3), "results": round(w_c, 3)}
-        r["score"] = round(w_r * r["roster_score"] + w_h * r["history_score"] + w_c * c, 1)
+        ss = round(season_score(r["_rc"]), 1) if gp else None
+        ns = round(recent_score(r["_rc"]), 1) if gp else None
+        r["season_score"] = ss
+        r["recent_score"] = ns
+        s = ss if ss is not None else r["roster_score"]
+        n = ns if ns is not None else r["roster_score"]
+        r["weights"] = {"roster": round(w_r, 3), "history": round(w_h, 3),
+                         "season": round(w_s, 3), "recent": round(w_n, 3)}
+        r["score"] = round(w_r * r["roster_score"] + w_h * r["history_score"]
+                            + w_s * s + w_n * n, 1)
 
     rows.sort(key=lambda r: -r["score"])
     prev = load("power") or {}
@@ -743,7 +771,8 @@ def main():
 
     src = write_blurbs(rows, gp, prev)
     src2 = write_writeups(rows, gp, prev)
-    print(f"blurbs: {src}  |  writeups: {src2}  |  games/team {gp}  weights R{w_r:.2f} H{w_h:.2f} C{w_c:.2f}")
+    print(f"blurbs: {src}  |  writeups: {src2}  |  games/team {gp}  "
+          f"weights R{w_r:.2f} H{w_h:.2f} S{w_s:.2f} N{w_n:.2f}")
 
     for r in rows:
         for k in ("_raw", "_rc", "_hc", "_week", "_thin_back"):
@@ -754,11 +783,13 @@ def main():
         "season": meta.get("current_season"), "week": meta.get("current_week"),
         "status": meta.get("league_status"),
         "games_per_team": gp,
-        "weights": {"roster": round(w_r, 3), "history": round(w_h, 3), "results": round(w_c, 3)},
+        "weights": {"roster": round(w_r, 3), "history": round(w_h, 3),
+                    "season": round(w_s, 3), "recent": round(w_n, 3)},
         "as_of": proj_as_of,
         "model": "Lock-In win-now: each player valued at his weekly ceiling "
                  "(mu + optimal-stopping premium x sigma), roster = best 16 of "
-                 "those, blended with manager track record and this season's results",
+                 "those, blended with manager track record, this season's "
+                 "full-season results and the last 5 weeks' scoring trend",
         "board": rows,
     }
     (DATA / "power.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
