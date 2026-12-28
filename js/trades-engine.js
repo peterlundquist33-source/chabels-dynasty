@@ -22,21 +22,98 @@ function normalizeAccentsTrade(str) {
   return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 }
 
+// Player value scale divisor. Hashtag's own `keeper_value` field (per-player,
+// already flatter/more realistic than a hand-built rank curve — confirmed
+// against the Depth Score analysis showing flat/deep rosters outperform
+// star-heavy ones in this points league) is divided by this constant so
+// numbers land in the range the old rank-curve/grade-threshold system used
+// (top player ~100, replacement-level ~15-20). Pick values (below) are
+// derived from the SAME raw keeper_value units via this SAME constant, so
+// the two scales stay consistent by construction — tune this one number and
+// both move together.
+const VALUE_DIVISOR = 25;
+
+// Fallback for a rostered player with zero match in DYNASTY_DB (not a
+// name-mismatch — genuinely absent from Hashtag's ~769-player list, e.g.
+// deep stash rookies like Rocco Zikarsky). Set below the worst *known*
+// keeper_value in the current dataset (~538/25 ≈ 21.5) so a truly-unranked
+// player never outvalues a player Hashtag actually bothered to rank.
+const UNRANKED_FALLBACK_VALUE = 15;
+
 function findPlayerValue(playerName) {
-  if (!playerName || typeof DYNASTY_DB === 'undefined') return 0;
-  const clean = normalizeAccentsTrade(playerName.toLowerCase().trim());
-  const stripSuffix = s => s.replace(/\s+(jr\.?|sr\.?|ii|iii|iv)$/i, '').trim();
-  
-  let match = DYNASTY_DB.find(d => normalizeAccentsTrade(d.name.toLowerCase()) === clean);
-  if (!match) {
-    const cleaned = stripSuffix(clean);
-    match = DYNASTY_DB.find(d => stripSuffix(normalizeAccentsTrade(d.name.toLowerCase())) === cleaned);
-  }
-  if (!match) return 0.5; // Unranked player
-  return dynastyRankToTradeValue(match.rank);
+  if (!playerName || typeof DYNASTY_DB === 'undefined') return 0.5;
+  const match = matchDynastyEntry(playerName);
+  if (!match) return UNRANKED_FALLBACK_VALUE;
+  return playerValueFromEntry(match);
 }
 
-// Convert dynasty rank to trade value — steep curve, top players are hugely valuable
+// Look up a DYNASTY_DB entry by name: exact match, then suffix-stripped
+// match, then a nickname-tolerant match (first-initial/prefix + exact last
+// name) to catch cases like "Alex Sarr" (site/Sleeper) vs "Alexandre Sarr"
+// (Hashtag) or "Nic Claxton" vs "Nicolas Claxton" — both confirmed misses
+// from the 12/28 refresh that a straight name match drops entirely.
+function matchDynastyEntry(playerName) {
+  if (!playerName || typeof DYNASTY_DB === 'undefined') return null;
+  const stripSuffix = s => s.replace(/\s+(jr\.?|sr\.?|ii|iii|iv)$/i, '').trim();
+  const clean = normalizeAccentsTrade(playerName.toLowerCase().trim());
+
+  let match = DYNASTY_DB.find(d => normalizeAccentsTrade(d.name.toLowerCase()) === clean);
+  if (match) return match;
+
+  const cleaned = stripSuffix(clean);
+  match = DYNASTY_DB.find(d => stripSuffix(normalizeAccentsTrade(d.name.toLowerCase())) === cleaned);
+  if (match) return match;
+
+  const parts = cleaned.split(/\s+/);
+  if (parts.length >= 2) {
+    const first = parts[0], last = parts[parts.length - 1];
+    match = DYNASTY_DB.find(d => {
+      const dp = stripSuffix(normalizeAccentsTrade(d.name.toLowerCase())).split(/\s+/);
+      if (dp.length < 2 || dp[dp.length - 1] !== last) return false;
+      const dFirst = dp[0];
+      return dFirst === first || dFirst.startsWith(first) || first.startsWith(dFirst);
+    });
+  }
+  return match || null;
+}
+
+// Convert a DYNASTY_DB entry to a trade value. Primary source is Hashtag's
+// own keeper_value (flat, realistic — see VALUE_DIVISOR comment). About 29
+// deep-bench players (rank 275+) carry a rank but no keeper_value from the
+// scrape; for those, linearly interpolate keeper_value from the nearest
+// ranked neighbors that DO have one, so a deep-bench gap never crashes or
+// silently returns 0 — it degrades to "about what similarly-ranked players
+// are worth."
+function playerValueFromEntry(entry) {
+  if (!entry) return UNRANKED_FALLBACK_VALUE;
+  if (typeof entry.keeper_value === 'number') return entry.keeper_value / VALUE_DIVISOR;
+  return interpolateKeeperValue(entry.rank) / VALUE_DIVISOR;
+}
+
+function interpolateKeeperValue(rank) {
+  if (!rank || typeof DYNASTY_DB === 'undefined' || !DYNASTY_DB.length) return UNRANKED_FALLBACK_VALUE * VALUE_DIVISOR;
+  const ranked = DYNASTY_DB.filter(d => typeof d.keeper_value === 'number' && typeof d.rank === 'number')
+    .sort((a, b) => a.rank - b.rank);
+  if (!ranked.length) return UNRANKED_FALLBACK_VALUE * VALUE_DIVISOR;
+
+  let lo = null, hi = null;
+  for (const d of ranked) {
+    if (d.rank <= rank) lo = d;
+    if (d.rank >= rank && hi === null) hi = d;
+  }
+  if (lo && hi && lo !== hi) {
+    const span = hi.rank - lo.rank;
+    const frac = span === 0 ? 0 : (rank - lo.rank) / span;
+    return lo.keeper_value + (hi.keeper_value - lo.keeper_value) * frac;
+  }
+  if (lo) return lo.keeper_value;
+  if (hi) return hi.keeper_value;
+  return UNRANKED_FALLBACK_VALUE * VALUE_DIVISOR;
+}
+
+// Legacy rank-curve. No longer used by findPlayerValue/playerValueFromEntry
+// (those use keeper_value now) — kept only so nothing else calling it
+// directly still breaks.
 function dynastyRankToTradeValue(rank) {
   if (!rank || rank > 450) return 0.5;
   if (rank <= 5) return 120 - (rank - 1) * 8;       // 120, 112, 104, 96, 88
@@ -50,39 +127,84 @@ function dynastyRankToTradeValue(rank) {
 }
 
 // ===== Dynamic Pick Valuation =====
-// Pick value based on: round + original team's record (worse team = higher pick = more value)
+// Rebuilt 12/28 against empirical data: cross-referenced every player_id from
+// the 3 true rookie drafts in data/drafts.json (2024 linear/40, 2025
+// linear/40, 2026 linear/40 — each a standard 10-team x 4-round incoming
+// rookie-class draft) through data/players.json -> data/rankings-dynasty.json
+// to see what each pick slot actually turned into in today's keeper_value
+// terms (120 picks total, 8 unmatched busts/departures excluded). The other
+// two "snake" drafts in data/drafts.json (2023, 25 rounds/250 picks; 2025,
+// 7 rounds/70 picks) are NOT rookie drafts — their round-1 picks are
+// established vets (Jokic, Luka, Claxton, Derrick White, etc.), confirming
+// they're startup/supplemental vet drafts, so they're excluded from this
+// comp entirely.
+//
+// Empirical average keeper_value by round, true rookie-draft picks only:
+//   Round 1: 1550 (n=27)   Round 2: 1170 (n=30)
+//   Round 3: 1058 (n=29)   Round 4: 1021 (n=26)
+// Round 1 front half (picks 1-5, worse teams that season) averaged 1680
+// (n=15) vs back half (picks 6-10, better teams) averaging 1388 (n=12) — a
+// real ~1.21x spread driven by draft slot/team strength. That spread is used
+// to calibrate strengthMult below against the league's actual two extremes:
+// Schu (19-101, .158 win%, historically picks ~1st) and Kaleb (85-35, .708
+// win%, historically picks ~10th). Sample sizes are small (n=3-16 per
+// bucket) so treat these as directional, not precise.
+const PICK_ROUND_BASE_RAW = { 1: 1550, 2: 1170, 3: 1058, 4: 1021 };
+
+// Strength multiplier calibrated so Schu's win% (.158) maps to the empirical
+// round-1 front-half/overall ratio (1680/1550 ≈ 1.16) and Kaleb's win%
+// (.708) maps to the back-half ratio (1388/1550 ≈ 0.819) — i.e. Schu's own
+// 1st round pick lands almost exactly at the empirically-observed pick-1-5
+// value, and Kaleb's lands at the pick-6-10 value, by construction. This
+// also fixes the inversion Peter flagged: under the old formula Schu's own
+// 1st (≈56.7) was worth LESS than a replacement-level rank-100 player; now
+// Schu's 1st ≈ 1550/25*1.16 ≈ 71.9, clearly above a rank-100 player (≈58).
+const STRENGTH_WORST = { winPct: 0.158, mult: 1.16 };  // Schu
+const STRENGTH_BEST  = { winPct: 0.708, mult: 0.819 }; // Kaleb
+const STRENGTH_SLOPE = (STRENGTH_BEST.mult - STRENGTH_WORST.mult) / (STRENGTH_BEST.winPct - STRENGTH_WORST.winPct);
+
+function strengthMultFromWinPct(winPct) {
+  const raw = STRENGTH_WORST.mult + STRENGTH_SLOPE * (winPct - STRENGTH_WORST.winPct);
+  return Math.max(0.6, Math.min(1.35, raw)); // safety rails outside the known win% range
+}
+
+// Pick value = round baseline (already in raw keeper_value units) x original
+// team's strength multiplier (worse record = higher future pick = more
+// value).
 function getPickValue(round, origTeam) {
   const rec = TEAM_RECORDS[origTeam];
-  if (!rec) return getBasePickValue(round) * 0.5; // Unknown team
-  
-  const totalGames = rec.w + rec.l || 1;
-  const winPct = rec.w / totalGames;
-  
-  // Team strength multiplier: worse team = better pick
-  // Schu 1st ~60, CJ 1st ~42, mid-team ~32, Kaleb 1st ~10
-  const strengthMult = Math.max(0.35, 2.5 - (winPct * 3.0));
-  
+  const winPct = rec ? (rec.w / ((rec.w + rec.l) || 1)) : 0.45; // unknown team = roughly league-average record
+  const strengthMult = strengthMultFromWinPct(winPct);
   return getBasePickValue(round) * strengthMult;
 }
 
-// Base pick values — 3rd and 4th rounders are nearly worthless
+// Base pick values, in player-value units (raw keeper_value / VALUE_DIVISOR)
+// — see PICK_ROUND_BASE_RAW above for the empirical grounding.
 function getBasePickValue(round) {
-  switch(round) {
-    case 1: return 28;  // A 1st rounder before team adjustment
-    case 2: return 8;   // Moderate
-    case 3: return 1.5; // Dart throw
-    case 4: return 0.5; // Basically nothing
-    default: return 0.5;
-  }
+  const raw = PICK_ROUND_BASE_RAW[round] || PICK_ROUND_BASE_RAW[4];
+  return raw / VALUE_DIVISOR;
 }
 
 // ===== Grade Calculation =====
+// Thresholds rescaled 12/28 alongside the player/pick value rebuild above.
+// Under the old steep rank curve, most individual assets were worth single
+// digits, so a multi-asset trade's |diff| rarely cleared ~60. Under the new
+// flat keeper_value scale every rostered player carries real value
+// (15-100+), so the SAME 19 historical trades now produce |diff| in the
+// ~5-175 range purely from summing more, bigger numbers — not from any
+// change in how lopsided they actually were. Re-running all 19 historical
+// trades (js/trades-data.js) through the rebuilt engine and sweeping
+// threshold sets, these values were chosen because they reproduce a
+// believable spread (1 EVEN / 4 SLIGHT EDGE / 8 CLEAR WIN / 4 ROBBERY /
+// 2 HEIST out of 19) rather than collapsing almost everything into
+// ROBBERY/HEIST (which happened at the old absolute thresholds) or almost
+// everything into CLEAR WIN (which happened at a too-generous rescale).
 function getTradeGrade(diff) {
   const absDiff = Math.abs(diff);
-  if (absDiff < 5)  return { label: "EVEN", color: "#888", bg: "rgba(136,136,136,0.1)", border: "#888" };
-  if (absDiff < 15) return { label: "SLIGHT EDGE", color: "#aaa", bg: "rgba(170,170,170,0.1)", border: "#aaa" };
-  if (absDiff < 35) return { label: "CLEAR WIN", color: "#ffd700", bg: "rgba(255,215,0,0.1)", border: "#ffd700" };
-  if (absDiff < 60) return { label: "ROBBERY", color: "#ff8800", bg: "rgba(255,136,0,0.15)", border: "#ff8800" };
+  if (absDiff < 10)  return { label: "EVEN", color: "#888", bg: "rgba(136,136,136,0.1)", border: "#888" };
+  if (absDiff < 30)  return { label: "SLIGHT EDGE", color: "#aaa", bg: "rgba(170,170,170,0.1)", border: "#aaa" };
+  if (absDiff < 60)  return { label: "CLEAR WIN", color: "#ffd700", bg: "rgba(255,215,0,0.1)", border: "#ffd700" };
+  if (absDiff < 100) return { label: "ROBBERY", color: "#ff8800", bg: "rgba(255,136,0,0.15)", border: "#ff8800" };
   return { label: "HEIST", color: "#ff4444", bg: "rgba(255,68,68,0.15)", border: "#ff4444" };
 }
 

@@ -669,10 +669,12 @@
       return;
     }
 
-    // Score every player using dynastyRankToTradeValue (from trades-engine.js)
+    // Score every player using findPlayerValue (from trades-engine.js) — this
+    // is the same keeper_value-based lookup the trade analyzer uses, so
+    // roster totals here and trade values on the Trade Analyzer tab agree.
     const scored = playerNames.map(name => {
-      const db = matchDynasty(name);
-      const value = db ? dynastyRankToTradeValue(db.rank) : 0.5;
+      const db = (typeof matchDynastyEntry === 'function') ? matchDynastyEntry(name) : matchDynasty(name);
+      const value = findPlayerValue(name);
       return { name, value, rank: db ? db.rank : null, inDB: !!db };
     }).sort((a, b) => b.value - a.value);
 
