@@ -80,7 +80,7 @@
           "team": "CHA",
           "age": 27,
           "number": 0,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2036"
         },
         {
@@ -225,7 +225,7 @@
           "team": "CHA",
           "age": 21,
           "number": 7,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4740"
         },
         {
@@ -759,7 +759,7 @@
           "team": "LAC",
           "age": 29,
           "number": 7,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1698"
         },
         {
@@ -892,7 +892,7 @@
           "team": "MIN",
           "age": 24,
           "number": 24,
-          "injury": "GTD",
+          "injury": "Out",
           "id": "2306"
         },
         {
@@ -1017,10 +1017,10 @@
         "2566",
         "1988",
         "1613",
-        "1698",
+        "1803",
         "1658",
         "2728",
-        "1803",
+        "1526",
         "2275"
       ]
     },
@@ -1067,7 +1067,7 @@
           "team": "PHI",
           "age": 41,
           "number": 23,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1362"
         },
         {
@@ -1094,7 +1094,7 @@
           "team": "IND",
           "age": 32,
           "number": 43,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1716"
         },
         {
@@ -1172,7 +1172,7 @@
           "team": "ATL",
           "age": 25,
           "number": 1,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2284"
         },
         {
@@ -1573,7 +1573,7 @@
           "team": "WAS",
           "age": 23,
           "number": 18,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2714"
         },
         {
@@ -1640,7 +1640,7 @@
           "team": "MEM",
           "age": 19,
           "number": 35,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4872"
         },
         {
@@ -1689,8 +1689,9 @@
         },
         {
           "name": "Lauri Markkanen",
-          "pos": "PF",
+          "pos": "C",
           "positions": [
+            "C",
             "PF",
             "SF"
           ],
@@ -1722,7 +1723,7 @@
           "team": "DET",
           "age": 29,
           "number": 20,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1809"
         },
         {
@@ -1747,7 +1748,7 @@
           "team": "LAC",
           "age": 26,
           "number": 10,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2007"
         },
         {
@@ -1786,7 +1787,7 @@
           "team": "DEN",
           "age": 28,
           "number": 8,
-          "injury": "Out",
+          "injury": "GTD",
           "id": "2020"
         },
         {
@@ -1891,7 +1892,7 @@
           "team": "SAS",
           "age": 22,
           "number": 1,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2577"
         },
         {
@@ -1969,7 +1970,7 @@
           "team": "LAL",
           "age": 22,
           "number": 43,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4874"
         },
         {
@@ -2065,7 +2066,7 @@
           "team": "UTA",
           "age": 32,
           "number": 30,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1583"
         },
         {
@@ -2130,7 +2131,7 @@
           "team": "IND",
           "age": 27,
           "number": 23,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2144"
         },
         {
@@ -2225,7 +2226,7 @@
           "team": "MIL",
           "age": 23,
           "number": 21,
-          "injury": "Out",
+          "injury": null,
           "id": "2482"
         },
         {
@@ -2452,7 +2453,7 @@
           "team": "LAL",
           "age": 27,
           "number": 77,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1970"
         },
         {
@@ -2565,7 +2566,7 @@
           "team": "DET",
           "age": 23,
           "number": 0,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2438"
         },
         {
@@ -2789,14 +2790,15 @@
           "team": "ATL",
           "age": 35,
           "number": 3,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1450"
         },
         {
           "name": "Tobias Harris",
           "pos": "PF",
           "positions": [
-            "PF"
+            "PF",
+            "SF"
           ],
           "team": "SAS",
           "age": 34,
@@ -2918,7 +2920,7 @@
           "team": "CHA",
           "age": 26,
           "number": 3,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1998"
         },
         {
@@ -2931,7 +2933,7 @@
           "team": "CHI",
           "age": 27,
           "number": 9,
-          "injury": null,
+          "injury": "DTD",
           "id": "2032"
         },
         {
@@ -2997,7 +2999,7 @@
           "team": "CHA",
           "age": 24,
           "number": 14,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2474"
         },
         {
@@ -3037,7 +3039,7 @@
           "team": "ORL",
           "age": 21,
           "number": 11,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4765"
         },
         {
@@ -3129,7 +3131,8 @@
           "pos": "C",
           "positions": [
             "C",
-            "PF"
+            "PF",
+            "SF"
           ],
           "team": "BKN",
           "age": 32,
@@ -3211,7 +3214,7 @@
           "team": "MIN",
           "age": 29,
           "number": 0,
-          "injury": "Out",
+          "injury": null,
           "id": "1964"
         },
         {
