@@ -1,2807 +1,6159 @@
 {
-  "as_of": "23 November 2026",
-  "source": "Hashtag Basketball points-league dynasty rankings (Top 400)",
-  "count": 400,
+  "as_of": "28 December 2026",
+  "source": "Hashtag Basketball points-league dynasty rankings (All players, 769)",
+  "count": 769,
   "players": [
     {
       "name": "Victor Wembanyama",
       "rank": 1,
-      "age": 22.9,
+      "age": 23.0,
       "team": "SA",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 2529
     },
     {
       "name": "Luka Doncic",
       "rank": 2,
-      "age": 27.7,
+      "age": 27.8,
       "team": "LAL",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 2279
     },
     {
       "name": "Cooper Flagg",
       "rank": 3,
-      "age": 19.9,
+      "age": 20.0,
       "team": "DAL",
-      "pos": "SG/SF/PF"
+      "pos": "SG/SF/PF",
+      "keeper_value": 2335
     },
     {
       "name": "Shai Gilgeous-Alexander",
       "rank": 4,
-      "age": 28.4,
+      "age": 28.5,
       "team": "OKC",
-      "pos": "PG"
+      "pos": "PG",
+      "keeper_value": 2351
     },
     {
       "name": "Nikola Jokic",
       "rank": 5,
-      "age": 31.8,
+      "age": 31.9,
       "team": "DEN",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 2316
     },
     {
       "name": "Giannis Antetokounmpo",
       "rank": 6,
-      "age": 32.0,
+      "age": 32.1,
       "team": "MIA",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1897
     },
     {
       "name": "Cade Cunningham",
       "rank": 7,
-      "age": 25.2,
+      "age": 25.3,
       "team": "DET",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 2241
     },
     {
       "name": "Anthony Edwards",
       "rank": 8,
-      "age": 25.3,
+      "age": 25.4,
       "team": "MIN",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 2141
     },
     {
       "name": "Tyrese Maxey",
       "rank": 9,
       "age": 26.1,
       "team": "PHI",
-      "pos": "PG"
+      "pos": "PG",
+      "keeper_value": 2094
     },
     {
       "name": "Scottie Barnes",
       "rank": 10,
-      "age": 25.3,
+      "age": 25.4,
       "team": "TOR",
-      "pos": "SF/PF/C"
+      "pos": "SF/PF/C",
+      "keeper_value": 2021
     },
     {
       "name": "Alperen Seng\u00fcn",
       "rank": 11,
-      "age": 24.3,
+      "age": 24.4,
       "team": "HOU",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1947
     },
     {
       "name": "Cameron Boozer",
       "rank": 12,
       "age": 19.4,
       "team": "MEM",
-      "pos": "PF"
+      "pos": "PF/C",
+      "keeper_value": 1934
     },
     {
       "name": "Jayson Tatum",
       "rank": 13,
-      "age": 28.7,
+      "age": 28.8,
       "team": "BOS",
-      "pos": "SF/PF"
+      "pos": "SF/PF",
+      "keeper_value": 2028
     },
     {
       "name": "Tyrese Haliburton",
       "rank": 14,
-      "age": 26.7,
+      "age": 26.8,
       "team": "IND",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 1956
     },
     {
       "name": "Jalen Johnson",
       "rank": 15,
-      "age": 24.9,
+      "age": 25.0,
       "team": "ATL",
-      "pos": "SF/PF"
+      "pos": "SF/PF",
+      "keeper_value": 2151
     },
     {
       "name": "Evan Mobley",
       "rank": 16,
-      "age": 25.4,
+      "age": 25.5,
       "team": "CLE",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1903
     },
     {
       "name": "Caleb Wilson",
       "rank": 17,
       "age": 20.4,
       "team": "CHI",
-      "pos": "PF"
+      "pos": "PF",
+      "keeper_value": 1851
     },
     {
       "name": "Chet Holmgren",
       "rank": 18,
-      "age": 24.6,
+      "age": 24.7,
       "team": "OKC",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1925
     },
     {
       "name": "Dylan Harper",
       "rank": 19,
-      "age": 20.7,
+      "age": 20.8,
       "team": "SA",
-      "pos": "PG/SG"
+      "pos": "PG/SG/SF",
+      "keeper_value": 1965
     },
     {
       "name": "Donovan Mitchell",
       "rank": 20,
-      "age": 30.2,
+      "age": 30.3,
       "team": "CLE",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Amen Thompson",
-      "rank": 21,
-      "age": 23.8,
-      "team": "HOU",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 1769
     },
     {
       "name": "Austin Reaves",
-      "rank": 22,
-      "age": 28.5,
+      "rank": 21,
+      "age": 28.6,
       "team": "LAL",
-      "pos": "PG/SG/SF"
+      "pos": "PG/SG/SF",
+      "keeper_value": 1743
     },
     {
-      "name": "Devin Booker",
+      "name": "Darius Acuff Jr.",
+      "rank": 22,
+      "age": 20.1,
+      "team": "SAC",
+      "pos": "PG",
+      "keeper_value": 1731
+    },
+    {
+      "name": "Amen Thompson",
       "rank": 23,
-      "age": 30.1,
-      "team": "PHO",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Paolo Banchero",
-      "rank": 24,
-      "age": 24.0,
-      "team": "ORL",
-      "pos": "PF"
-    },
-    {
-      "name": "Josh Giddey",
-      "rank": 25,
-      "age": 24.1,
-      "team": "CHI",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "AJ Dybantsa",
-      "rank": 26,
-      "age": 19.8,
-      "team": "WAS",
-      "pos": "SF"
-    },
-    {
-      "name": "Deni Avdija",
-      "rank": 27,
-      "age": 25.9,
-      "team": "POR",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Kon Knueppel",
-      "rank": 28,
-      "age": 21.3,
-      "team": "CHA",
-      "pos": "SG/SF"
+      "age": 23.9,
+      "team": "HOU",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1922
     },
     {
       "name": "Karl-Anthony Towns",
-      "rank": 29,
-      "age": 31.0,
+      "rank": 24,
+      "age": 31.1,
       "team": "NY",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1793
     },
     {
-      "name": "Trae Young",
-      "rank": 30,
-      "age": 28.2,
+      "name": "Paolo Banchero",
+      "rank": 25,
+      "age": 24.1,
+      "team": "ORL",
+      "pos": "PF",
+      "keeper_value": 1804
+    },
+    {
+      "name": "Josh Giddey",
+      "rank": 26,
+      "age": 24.2,
+      "team": "CHI",
+      "pos": "PG/SG",
+      "keeper_value": 1680
+    },
+    {
+      "name": "AJ Dybantsa",
+      "rank": 27,
+      "age": 19.9,
       "team": "WAS",
-      "pos": "PG"
+      "pos": "SF",
+      "keeper_value": 1779
+    },
+    {
+      "name": "Stephon Castle",
+      "rank": 28,
+      "age": 22.2,
+      "team": "SA",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1832
+    },
+    {
+      "name": "Deni Avdija",
+      "rank": 29,
+      "age": 26.0,
+      "team": "POR",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1893
     },
     {
       "name": "Franz Wagner",
-      "rank": 31,
-      "age": 25.2,
+      "rank": 30,
+      "age": 25.3,
       "team": "ORL",
-      "pos": "SF/PF"
+      "pos": "SF/PF",
+      "keeper_value": 1736
+    },
+    {
+      "name": "Kon Knueppel",
+      "rank": 31,
+      "age": 21.4,
+      "team": "CHA",
+      "pos": "SG/SF",
+      "keeper_value": 1688
     },
     {
       "name": "Darryn Peterson",
       "rank": 32,
-      "age": 19.8,
+      "age": 19.9,
       "team": "UTA",
-      "pos": "SG"
+      "pos": "PG/SG",
+      "keeper_value": 1719
     },
     {
       "name": "Jamal Murray",
       "rank": 33,
-      "age": 29.7,
+      "age": 29.8,
       "team": "DEN",
-      "pos": "PG"
+      "pos": "PG",
+      "keeper_value": 1685
     },
     {
       "name": "Jalen Duren",
       "rank": 34,
-      "age": 23.0,
+      "age": 23.1,
       "team": "DET",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1693
     },
     {
       "name": "Walker Kessler",
       "rank": 35,
-      "age": 25.3,
+      "age": 25.4,
       "team": "LAL",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1689
+    },
+    {
+      "name": "Devin Booker",
+      "rank": 36,
+      "age": 30.2,
+      "team": "PHO",
+      "pos": "PG/SG",
+      "keeper_value": 1610
     },
     {
       "name": "Jaren Jackson Jr.",
-      "rank": 36,
-      "age": 27.2,
-      "team": "UTA",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Jalen Brunson",
       "rank": 37,
-      "age": 30.2,
-      "team": "NY",
-      "pos": "PG"
+      "age": 27.3,
+      "team": "UTA",
+      "pos": "PF/C",
+      "keeper_value": 1621
     },
     {
       "name": "2027 Draft (Pick 1)",
       "rank": 38,
-      "age": "yo",
+      "age": null,
       "team": "DRA",
-      "pos": "DRA"
+      "pos": null,
+      "keeper_value": 1826
     },
     {
       "name": "LaMelo Ball",
       "rank": 39,
       "age": 25.3,
       "team": "MIN",
-      "pos": "PG"
+      "pos": "PG",
+      "keeper_value": 1727
     },
     {
       "name": "Zion Williamson",
       "rank": 40,
-      "age": 26.4,
+      "age": 26.5,
       "team": "NO",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Stephon Castle",
-      "rank": 41,
-      "age": 22.1,
-      "team": "SA",
-      "pos": "PG/SG"
+      "pos": "PF/C",
+      "keeper_value": 1471
     },
     {
       "name": "Alexandre Sarr",
-      "rank": 42,
-      "age": 21.6,
+      "rank": 41,
+      "age": 21.7,
       "team": "WAS",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1673
     },
     {
       "name": "Donovan Clingan",
-      "rank": 43,
-      "age": 22.7,
+      "rank": 42,
+      "age": 22.8,
       "team": "POR",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1614
+    },
+    {
+      "name": "Trae Young",
+      "rank": 43,
+      "age": 28.3,
+      "team": "WAS",
+      "pos": "PG",
+      "keeper_value": 1613
     },
     {
       "name": "Darius Garland",
       "rank": 44,
-      "age": 26.8,
+      "age": 26.9,
       "team": "LAC",
-      "pos": "PG"
+      "pos": "PG",
+      "keeper_value": 1582
     },
     {
-      "name": "Brandon Miller",
+      "name": "Jalen Brunson",
       "rank": 45,
-      "age": 24.0,
-      "team": "CHA",
-      "pos": "SF/PF"
+      "age": 30.3,
+      "team": "NY",
+      "pos": "PG",
+      "keeper_value": 1754
     },
     {
       "name": "2027 Draft (Pick 2)",
       "rank": 46,
-      "age": "yo",
+      "age": null,
       "team": "DRA",
-      "pos": "DRA"
+      "pos": null,
+      "keeper_value": 1728
     },
     {
       "name": "Keyonte George",
       "rank": 47,
-      "age": 23.0,
+      "age": 23.1,
       "team": "UTA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Darius Acuff Jr.",
-      "rank": 48,
-      "age": 20.0,
-      "team": "SAC",
-      "pos": "PG"
+      "pos": "PG/SG",
+      "keeper_value": 1602
     },
     {
       "name": "VJ Edgecombe",
-      "rank": 49,
-      "age": 21.3,
+      "rank": 48,
+      "age": 21.4,
       "team": "PHI",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 1736
     },
     {
       "name": "Tyler Herro",
-      "rank": 50,
-      "age": 26.8,
+      "rank": 49,
+      "age": 26.9,
       "team": "MIL",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 1496
     },
     {
-      "name": "De'Aaron Fox",
-      "rank": 51,
-      "age": 28.9,
-      "team": "SA",
-      "pos": "PG"
-    },
-    {
-      "name": "Jalen Williams",
-      "rank": 52,
-      "age": 25.6,
-      "team": "OKC",
-      "pos": "SF/PF"
+      "name": "Jaden McDaniels",
+      "rank": 50,
+      "age": 26.2,
+      "team": "MIN",
+      "pos": "SF",
+      "keeper_value": 1574
     },
     {
       "name": "Matas Buzelis",
-      "rank": 53,
-      "age": 22.1,
+      "rank": 51,
+      "age": 22.2,
       "team": "CHI",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "2027 Draft (Pick 3-4)",
-      "rank": 54,
-      "age": "yo",
-      "team": "DRA",
-      "pos": "DRA"
-    },
-    {
-      "name": "Mikel Brown Jr.",
-      "rank": 55,
-      "age": 20.6,
-      "team": "BKN",
-      "pos": "PG"
-    },
-    {
-      "name": "RJ Barrett",
-      "rank": 56,
-      "age": 26.4,
-      "team": "TOR",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Trey Murphy III",
-      "rank": 57,
-      "age": 26.4,
-      "team": "NO",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Domantas Sabonis",
-      "rank": 58,
-      "age": 30.6,
-      "team": "SAC",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Lauri Markkanen",
-      "rank": 59,
-      "age": 29.5,
-      "team": "UTA",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Zach Edey",
-      "rank": 60,
-      "age": 24.5,
-      "team": "MEM",
-      "pos": "C"
+      "pos": "SF/PF",
+      "keeper_value": 1640
     },
     {
       "name": "Bam Adebayo",
-      "rank": 61,
-      "age": 29.3,
+      "rank": 52,
+      "age": 29.4,
       "team": "MIA",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1640
     },
     {
-      "name": "Dejounte Murray",
-      "rank": 62,
-      "age": 30.2,
+      "name": "Dyson Daniels",
+      "rank": 53,
+      "age": 23.8,
+      "team": "ATL",
+      "pos": "SG/SF",
+      "keeper_value": 1643
+    },
+    {
+      "name": "Kyshawn George",
+      "rank": 54,
+      "age": 23.0,
+      "team": "WAS",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1616
+    },
+    {
+      "name": "Brandon Miller",
+      "rank": 55,
+      "age": 24.1,
+      "team": "CHA",
+      "pos": "SF/PF",
+      "keeper_value": 1775
+    },
+    {
+      "name": "2027 Draft (Pick 3-4)",
+      "rank": 56,
+      "age": null,
+      "team": "DRA",
+      "pos": null,
+      "keeper_value": 1610
+    },
+    {
+      "name": "Mikel Brown Jr.",
+      "rank": 57,
+      "age": 20.7,
+      "team": "BKN",
+      "pos": "PG",
+      "keeper_value": 1452
+    },
+    {
+      "name": "RJ Barrett",
+      "rank": 58,
+      "age": 26.5,
+      "team": "TOR",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1276
+    },
+    {
+      "name": "Trey Murphy III",
+      "rank": 59,
+      "age": 26.5,
       "team": "NO",
-      "pos": "PG/SG"
+      "pos": "SG/SF",
+      "keeper_value": 1670
+    },
+    {
+      "name": "Domantas Sabonis",
+      "rank": 60,
+      "age": 30.7,
+      "team": "SAC",
+      "pos": "PF/C",
+      "keeper_value": 1583
+    },
+    {
+      "name": "Yaxel Lendeborg",
+      "rank": 61,
+      "age": 24.2,
+      "team": "GS",
+      "pos": "SF/PF",
+      "keeper_value": 1562
+    },
+    {
+      "name": "Brayden Burries",
+      "rank": 62,
+      "age": 21.3,
+      "team": "MIL",
+      "pos": "PG/SG",
+      "keeper_value": 1496
     },
     {
       "name": "Jaylen Brown",
       "rank": 63,
-      "age": 30.1,
+      "age": 30.2,
       "team": "PHI",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Anthony Davis",
-      "rank": 64,
-      "age": 33.7,
-      "team": "WAS",
-      "pos": "PF/C"
+      "pos": "SG/SF/PF",
+      "keeper_value": 1679
     },
     {
       "name": "Onyeka Okongwu",
-      "rank": 65,
-      "age": 25.9,
+      "rank": 64,
+      "age": 26.0,
       "team": "ATL",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1444
     },
     {
       "name": "Pascal Siakam",
-      "rank": 66,
-      "age": 32.6,
+      "rank": 65,
+      "age": 32.7,
       "team": "IND",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1450
+    },
+    {
+      "name": "Anthony Davis",
+      "rank": 66,
+      "age": 33.8,
+      "team": "WAS",
+      "pos": "PF/C",
+      "keeper_value": 1454
     },
     {
       "name": "Ivica Zubac",
       "rank": 67,
-      "age": 29.7,
+      "age": 29.8,
       "team": "IND",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1446
     },
     {
-      "name": "Yaxel Lendeborg",
+      "name": "Zach Edey",
       "rank": 68,
-      "age": 24.1,
-      "team": "GS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Keaton Wagler",
-      "rank": 69,
-      "age": 19.8,
-      "team": "LAC",
-      "pos": "SG"
-    },
-    {
-      "name": "Stephen Curry",
-      "rank": 70,
-      "age": 38.7,
-      "team": "GS",
-      "pos": "PG"
-    },
-    {
-      "name": "Desmond Bane",
-      "rank": 71,
-      "age": 28.4,
-      "team": "ORL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Nickeil Alexander-Walker",
-      "rank": 72,
-      "age": 28.2,
-      "team": "ATL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Immanuel Quickley",
-      "rank": 73,
-      "age": 27.4,
-      "team": "TOR",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Ajay Mitchell",
-      "rank": 74,
-      "age": 24.4,
-      "team": "OKC",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Dyson Daniels",
-      "rank": 75,
-      "age": 23.7,
-      "team": "ATL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Ty Jerome",
-      "rank": 76,
-      "age": 29.4,
+      "age": 24.6,
       "team": "MEM",
-      "pos": "PG/SG"
+      "pos": "C",
+      "keeper_value": 1550
     },
     {
-      "name": "James Harden",
-      "rank": 77,
-      "age": 37.2,
-      "team": "CLE",
-      "pos": "PG/SG"
+      "name": "Lauri Markkanen",
+      "rank": 69,
+      "age": 29.6,
+      "team": "UTA",
+      "pos": "SF/PF",
+      "keeper_value": 1570
     },
     {
-      "name": "Naz Reid",
-      "rank": 78,
-      "age": 27.2,
-      "team": "CHA",
-      "pos": "PF/C"
-    },
-    {
-      "name": "OG Anunoby",
-      "rank": 79,
-      "age": 29.4,
-      "team": "NY",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Michael Porter Jr.",
-      "rank": 80,
-      "age": 28.4,
-      "team": "BKN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Kel'el Ware",
-      "rank": 81,
-      "age": 22.6,
-      "team": "MIL",
-      "pos": "C"
-    },
-    {
-      "name": "Ja Morant",
-      "rank": 82,
-      "age": 27.3,
-      "team": "POR",
-      "pos": "PG"
-    },
-    {
-      "name": "Julius Randle",
-      "rank": 83,
-      "age": 32.0,
-      "team": "BKN",
-      "pos": "PF"
-    },
-    {
-      "name": "Fred VanVleet",
-      "rank": 84,
-      "age": 32.7,
-      "team": "HOU",
-      "pos": "PG"
-    },
-    {
-      "name": "Jalen Green",
-      "rank": 85,
-      "age": 24.8,
-      "team": "PHO",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Scoot Henderson",
-      "rank": 86,
-      "age": 22.8,
-      "team": "POR",
-      "pos": "PG"
-    },
-    {
-      "name": "Derrick White",
-      "rank": 87,
-      "age": 32.4,
-      "team": "BOS",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Brayden Burries",
-      "rank": 88,
-      "age": 21.2,
-      "team": "MIL",
-      "pos": "SG"
-    },
-    {
-      "name": "Kevin Durant",
-      "rank": 89,
-      "age": 38.1,
-      "team": "HOU",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Jaden McDaniels",
-      "rank": 90,
-      "age": 26.1,
-      "team": "MIN",
-      "pos": "SF"
-    },
-    {
-      "name": "Collin Murray-Boyles",
-      "rank": 91,
-      "age": 21.5,
-      "team": "TOR",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Brandon Ingram",
-      "rank": 92,
-      "age": 29.2,
-      "team": "LAC",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Davion Mitchell",
-      "rank": 93,
-      "age": 28.2,
-      "team": "MIA",
-      "pos": "PG"
-    },
-    {
-      "name": "Derik Queen",
-      "rank": 94,
-      "age": 21.9,
-      "team": "NO",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Reed Sheppard",
-      "rank": 95,
-      "age": 22.4,
-      "team": "HOU",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "2027 Draft (Pick 5-8)",
-      "rank": 96,
-      "age": "yo",
-      "team": "DRA",
-      "pos": "DRA"
-    },
-    {
-      "name": "Kawhi Leonard",
-      "rank": 97,
-      "age": 35.4,
-      "team": "TOR",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Anthony Black",
-      "rank": 98,
-      "age": 22.8,
-      "team": "ORL",
-      "pos": "PG/SG/SF"
-    },
-    {
-      "name": "Kyshawn George",
-      "rank": 99,
-      "age": 22.9,
-      "team": "WAS",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Kyrie Irving",
-      "rank": 100,
-      "age": 34.7,
-      "team": "DAL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Brandin Podziemski",
-      "rank": 101,
-      "age": 23.7,
-      "team": "GS",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Jaime Jaquez Jr.",
-      "rank": 102,
-      "age": 25.8,
-      "team": "MIL",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Jalen Suggs",
-      "rank": 103,
-      "age": 25.5,
-      "team": "ORL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Jabari Smith Jr.",
-      "rank": 104,
-      "age": 23.5,
-      "team": "HOU",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Jeremiah Fears",
-      "rank": 105,
-      "age": 20.1,
-      "team": "NO",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Kingston Flemings",
-      "rank": 106,
-      "age": 19.9,
-      "team": "ATL",
-      "pos": "PG"
-    },
-    {
-      "name": "Paul George",
-      "rank": 107,
-      "age": 36.6,
-      "team": "BOS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Wendell Carter Jr.",
-      "rank": 108,
-      "age": 27.6,
-      "team": "ORL",
-      "pos": "C"
+      "name": "Jalen Williams",
+      "rank": 70,
+      "age": 25.7,
+      "team": "OKC",
+      "pos": "SF/PF",
+      "keeper_value": 1617
     },
     {
       "name": "Ausar Thompson",
-      "rank": 109,
-      "age": 23.8,
+      "rank": 71,
+      "age": 23.9,
       "team": "DET",
-      "pos": "SG/SF/PF"
+      "pos": "SG/SF/PF",
+      "keeper_value": 1754
     },
     {
-      "name": "Joel Embiid",
-      "rank": 110,
-      "age": 32.7,
-      "team": "PHI",
-      "pos": "C"
+      "name": "Stephen Curry",
+      "rank": 72,
+      "age": 38.8,
+      "team": "GS",
+      "pos": "PG",
+      "keeper_value": 1489
     },
     {
-      "name": "Keegan Murray",
-      "rank": 111,
-      "age": 26.3,
-      "team": "SAC",
-      "pos": "SF/PF"
+      "name": "Desmond Bane",
+      "rank": 73,
+      "age": 28.5,
+      "team": "ORL",
+      "pos": "SG/SF",
+      "keeper_value": 1492
     },
     {
-      "name": "Cedric Coward",
-      "rank": 112,
-      "age": 23.2,
-      "team": "MEM",
-      "pos": "SG/SF"
+      "name": "Nickeil Alexander-Walker",
+      "rank": 74,
+      "age": 28.3,
+      "team": "ATL",
+      "pos": "PG/SG",
+      "keeper_value": 1478
     },
     {
-      "name": "Nicolas Claxton",
-      "rank": 113,
-      "age": 27.6,
-      "team": "CHI",
-      "pos": "C"
-    },
-    {
-      "name": "Coby White",
-      "rank": 114,
-      "age": 26.8,
-      "team": "CHA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Ace Bailey",
-      "rank": 115,
-      "age": 20.3,
-      "team": "UTA",
-      "pos": "SF/PF"
+      "name": "Immanuel Quickley",
+      "rank": 75,
+      "age": 27.5,
+      "team": "TOR",
+      "pos": "PG/SG",
+      "keeper_value": 1396
     },
     {
       "name": "Aday Mara",
-      "rank": 116,
-      "age": 21.6,
+      "rank": 76,
+      "age": 21.7,
       "team": "OKC",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1444
     },
     {
-      "name": "Zach LaVine",
-      "rank": 117,
-      "age": 31.7,
-      "team": "SAC",
-      "pos": "PG/SG/SF"
+      "name": "Ajay Mitchell",
+      "rank": 77,
+      "age": 24.5,
+      "team": "OKC",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1383
     },
     {
-      "name": "Toumani Camara",
-      "rank": 118,
-      "age": 26.5,
-      "team": "POR",
-      "pos": "SF/PF"
+      "name": "Ty Jerome",
+      "rank": 78,
+      "age": 29.5,
+      "team": "MEM",
+      "pos": "PG/SG",
+      "keeper_value": 1484
     },
     {
-      "name": "Jarrett Allen",
-      "rank": 119,
-      "age": 28.6,
+      "name": "Naz Reid",
+      "rank": 79,
+      "age": 27.3,
+      "team": "CHA",
+      "pos": "PF/C",
+      "keeper_value": 1373
+    },
+    {
+      "name": "Kel'el Ware",
+      "rank": 80,
+      "age": 22.7,
+      "team": "MIL",
+      "pos": "C",
+      "keeper_value": 1488
+    },
+    {
+      "name": "Brandin Podziemski",
+      "rank": 81,
+      "age": 23.8,
+      "team": "GS",
+      "pos": "PG/SG",
+      "keeper_value": 1399
+    },
+    {
+      "name": "Jabari Smith Jr.",
+      "rank": 82,
+      "age": 23.6,
+      "team": "HOU",
+      "pos": "PF/C",
+      "keeper_value": 1392
+    },
+    {
+      "name": "Keaton Wagler",
+      "rank": 83,
+      "age": 19.9,
+      "team": "LAC",
+      "pos": "SG",
+      "keeper_value": 1495
+    },
+    {
+      "name": "De'Aaron Fox",
+      "rank": 84,
+      "age": 29.0,
+      "team": "SA",
+      "pos": "PG",
+      "keeper_value": 1357
+    },
+    {
+      "name": "Dejounte Murray",
+      "rank": 85,
+      "age": 30.3,
+      "team": "PHO",
+      "pos": "PG/SG",
+      "keeper_value": 1275
+    },
+    {
+      "name": "James Harden",
+      "rank": 86,
+      "age": 37.3,
       "team": "CLE",
-      "pos": "C"
+      "pos": "PG/SG",
+      "keeper_value": 1389
+    },
+    {
+      "name": "OG Anunoby",
+      "rank": 87,
+      "age": 29.4,
+      "team": "NY",
+      "pos": "SF/PF",
+      "keeper_value": 1429
+    },
+    {
+      "name": "Michael Porter Jr.",
+      "rank": 88,
+      "age": 28.5,
+      "team": "BKN",
+      "pos": "SF/PF",
+      "keeper_value": 1441
+    },
+    {
+      "name": "Ja Morant",
+      "rank": 89,
+      "age": 27.4,
+      "team": "POR",
+      "pos": "PG",
+      "keeper_value": 1434
+    },
+    {
+      "name": "Julius Randle",
+      "rank": 90,
+      "age": 32.1,
+      "team": "BKN",
+      "pos": "PF",
+      "keeper_value": 1381
+    },
+    {
+      "name": "Fred VanVleet",
+      "rank": 91,
+      "age": 32.8,
+      "team": "HOU",
+      "pos": "PG",
+      "keeper_value": 1114
+    },
+    {
+      "name": "Scoot Henderson",
+      "rank": 92,
+      "age": 22.9,
+      "team": "POR",
+      "pos": "PG",
+      "keeper_value": 1168
+    },
+    {
+      "name": "Jalen Green",
+      "rank": 93,
+      "age": 24.9,
+      "team": "NO",
+      "pos": "SG/SF",
+      "keeper_value": 1185
+    },
+    {
+      "name": "Davion Mitchell",
+      "rank": 94,
+      "age": 28.3,
+      "team": "MIA",
+      "pos": "PG",
+      "keeper_value": 1384
+    },
+    {
+      "name": "Derrick White",
+      "rank": 95,
+      "age": 32.5,
+      "team": "BOS",
+      "pos": "PG/SG",
+      "keeper_value": 1248
+    },
+    {
+      "name": "Kevin Durant",
+      "rank": 96,
+      "age": 38.2,
+      "team": "HOU",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1352
     },
     {
       "name": "Day'Ron Sharpe",
-      "rank": 120,
-      "age": 25.0,
+      "rank": 97,
+      "age": 25.1,
       "team": "BKN",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1373
     },
     {
-      "name": "Isaiah Hartenstein",
-      "rank": 121,
-      "age": 28.6,
-      "team": "OKC",
-      "pos": "C"
+      "name": "Collin Murray-Boyles",
+      "rank": 98,
+      "age": 21.5,
+      "team": "TOR",
+      "pos": "PF/C",
+      "keeper_value": 1401
     },
     {
-      "name": "Mikal Bridges",
-      "rank": 122,
-      "age": 30.2,
-      "team": "NY",
-      "pos": "SF/PF"
+      "name": "Brandon Ingram",
+      "rank": 99,
+      "age": 29.3,
+      "team": "LAC",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1388
     },
     {
-      "name": "Rudy Gobert",
-      "rank": 123,
-      "age": 34.4,
-      "team": "MIN",
-      "pos": "C"
+      "name": "Derik Queen",
+      "rank": 100,
+      "age": 22.0,
+      "team": "NO",
+      "pos": "PF/C",
+      "keeper_value": 1453
     },
     {
-      "name": "Ryan Rollins",
-      "rank": 124,
-      "age": 24.4,
-      "team": "MIL",
-      "pos": "PG/SG"
+      "name": "Anthony Black",
+      "rank": 101,
+      "age": 22.9,
+      "team": "ORL",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1396
     },
     {
-      "name": "Myles Turner",
-      "rank": 125,
-      "age": 30.7,
-      "team": "MIL",
-      "pos": "C"
-    },
-    {
-      "name": "Morez Johnson Jr.",
-      "rank": 126,
-      "age": 20.8,
-      "team": "DAL",
-      "pos": "PF"
-    },
-    {
-      "name": "Norman Powell",
-      "rank": 127,
-      "age": 33.5,
-      "team": "CHI",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Mark Williams",
-      "rank": 128,
-      "age": 24.9,
-      "team": "PHO",
-      "pos": "C"
-    },
-    {
-      "name": "Peyton Watson",
-      "rank": 129,
-      "age": 24.2,
-      "team": "CLE",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "2027 Draft (Pick 9-14)",
-      "rank": 130,
-      "age": "yo",
+      "name": "2027 Draft (Pick 5-8)",
+      "rank": 102,
+      "age": null,
       "team": "DRA",
-      "pos": "DRA"
+      "pos": null,
+      "keeper_value": 1436
     },
     {
-      "name": "Christian Braun",
-      "rank": 131,
-      "age": 25.6,
-      "team": "DEN",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Payton Pritchard",
-      "rank": 132,
-      "age": 28.8,
-      "team": "BOS",
-      "pos": "PG"
+      "name": "Jeremiah Fears",
+      "rank": 103,
+      "age": 20.2,
+      "team": "NO",
+      "pos": "PG/SG",
+      "keeper_value": 1477
     },
     {
       "name": "Ayo Dosunmu",
-      "rank": 133,
+      "rank": 104,
       "age": 26.9,
       "team": "MIN",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 1375
     },
     {
-      "name": "Moussa Diabat\u00e9",
-      "rank": 134,
-      "age": 24.8,
-      "team": "CHA",
-      "pos": "C"
+      "name": "Reed Sheppard",
+      "rank": 105,
+      "age": 22.5,
+      "team": "HOU",
+      "pos": "PG/SG",
+      "keeper_value": 1290
     },
     {
-      "name": "Zaccharie Risacher",
-      "rank": 135,
-      "age": 21.6,
+      "name": "Kyrie Irving",
+      "rank": 106,
+      "age": 34.8,
       "team": "DAL",
-      "pos": "SF/PF"
+      "pos": "PG/SG",
+      "keeper_value": 1311
     },
     {
-      "name": "Devin Vassell",
-      "rank": 136,
-      "age": 26.3,
-      "team": "SA",
-      "pos": "SG/SF"
+      "name": "Kawhi Leonard",
+      "rank": 107,
+      "age": 35.5,
+      "team": "TOR",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1357
     },
     {
-      "name": "Cason Wallace",
-      "rank": 137,
-      "age": 23.0,
-      "team": "OKC",
-      "pos": "PG/SG/SF"
+      "name": "Jaime Jaquez Jr.",
+      "rank": 108,
+      "age": 25.9,
+      "team": "MIL",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1286
     },
     {
-      "name": "Egor Demin",
-      "rank": 138,
-      "age": 20.7,
-      "team": "BKN",
-      "pos": "PG/SG"
+      "name": "Kingston Flemings",
+      "rank": 109,
+      "age": 20.0,
+      "team": "ATL",
+      "pos": "PG",
+      "keeper_value": 1345
     },
     {
-      "name": "Khaman Maluach",
-      "rank": 139,
-      "age": 20.2,
-      "team": "PHO",
-      "pos": "C"
+      "name": "Jalen Suggs",
+      "rank": 110,
+      "age": 25.6,
+      "team": "ORL",
+      "pos": "PG/SG",
+      "keeper_value": 1324
     },
     {
-      "name": "Miles Bridges",
-      "rank": 140,
-      "age": 28.7,
-      "team": "PHO",
-      "pos": "PF"
+      "name": "Paul George",
+      "rank": 111,
+      "age": 36.7,
+      "team": "BOS",
+      "pos": "SF/PF",
+      "keeper_value": 1239
     },
     {
-      "name": "Shaedon Sharpe",
-      "rank": 141,
-      "age": 23.5,
-      "team": "POR",
-      "pos": "PG/SG"
+      "name": "Wendell Carter Jr.",
+      "rank": 112,
+      "age": 27.7,
+      "team": "ORL",
+      "pos": "C",
+      "keeper_value": 1245
     },
     {
-      "name": "Josh Hart",
-      "rank": 142,
-      "age": 31.7,
-      "team": "NY",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Jaylen Wells",
-      "rank": 143,
-      "age": 23.2,
-      "team": "MEM",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Maxime Raynaud",
-      "rank": 144,
-      "age": 23.6,
-      "team": "SAC",
-      "pos": "C"
-    },
-    {
-      "name": "LeBron James",
-      "rank": 145,
-      "age": 41.9,
+      "name": "Joel Embiid",
+      "rank": 113,
+      "age": 32.8,
       "team": "PHI",
-      "pos": "SF/PF"
+      "pos": "C",
+      "keeper_value": 1370
     },
     {
-      "name": "Yanic Konan Niederhauser",
-      "rank": 146,
-      "age": 23.7,
-      "team": "LAC",
-      "pos": "C"
+      "name": "Keegan Murray",
+      "rank": 114,
+      "age": 26.4,
+      "team": "SAC",
+      "pos": "SF/PF",
+      "keeper_value": 1302
+    },
+    {
+      "name": "Cedric Coward",
+      "rank": 115,
+      "age": 23.3,
+      "team": "MEM",
+      "pos": "SG/SF",
+      "keeper_value": 1603
+    },
+    {
+      "name": "Nicolas Claxton",
+      "rank": 116,
+      "age": 27.7,
+      "team": "CHI",
+      "pos": "C",
+      "keeper_value": 1179
+    },
+    {
+      "name": "Coby White",
+      "rank": 117,
+      "age": 26.9,
+      "team": "CHA",
+      "pos": "PG/SG",
+      "keeper_value": 1348
+    },
+    {
+      "name": "Ace Bailey",
+      "rank": 118,
+      "age": 20.4,
+      "team": "UTA",
+      "pos": "SF/PF",
+      "keeper_value": 1558
+    },
+    {
+      "name": "Toumani Camara",
+      "rank": 119,
+      "age": 26.6,
+      "team": "POR",
+      "pos": "SF/PF",
+      "keeper_value": 1251
     },
     {
       "name": "Allen Graves",
-      "rank": 147,
-      "age": 20.3,
+      "rank": 120,
+      "age": 20.4,
       "team": "TOR",
-      "pos": "PF"
+      "pos": "PF",
+      "keeper_value": 1289
     },
     {
-      "name": "Rui Hachimura",
-      "rank": 148,
-      "age": 28.8,
-      "team": "LAC",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Tre Johnson",
-      "rank": 149,
-      "age": 20.7,
-      "team": "WAS",
-      "pos": "PG/SG/SF"
-    },
-    {
-      "name": "Bilal Coulibaly",
-      "rank": 150,
-      "age": 22.3,
-      "team": "WAS",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Dereck Lively II",
-      "rank": 151,
-      "age": 22.8,
-      "team": "DAL",
-      "pos": "C"
-    },
-    {
-      "name": "Ryan Kalkbrenner",
-      "rank": 152,
-      "age": 24.8,
-      "team": "CHA",
-      "pos": "C"
-    },
-    {
-      "name": "Leonard Miller",
-      "rank": 153,
-      "age": 23.0,
-      "team": "CHI",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Jared McCain",
-      "rank": 154,
-      "age": 22.8,
-      "team": "OKC",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Joan Beringer",
-      "rank": 155,
-      "age": 20.0,
-      "team": "MIN",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Yves Missi",
-      "rank": 156,
-      "age": 22.5,
-      "team": "NO",
-      "pos": "C"
-    },
-    {
-      "name": "Deandre Ayton",
-      "rank": 157,
-      "age": 28.3,
-      "team": "WAS",
-      "pos": "C"
-    },
-    {
-      "name": "John Collins",
-      "rank": 158,
-      "age": 29.2,
-      "team": "DET",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Jakob Poeltl",
-      "rank": 159,
-      "age": 31.1,
-      "team": "TOR",
-      "pos": "C"
-    },
-    {
-      "name": "Santi Aldama",
-      "rank": 160,
-      "age": 25.9,
-      "team": "DAL",
-      "pos": "PF"
-    },
-    {
-      "name": "Andrew Nembhard",
-      "rank": 161,
-      "age": 26.9,
-      "team": "IND",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Collin Gillespie",
-      "rank": 162,
-      "age": 27.4,
-      "team": "PHO",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "CJ McCollum",
-      "rank": 163,
-      "age": 35.2,
-      "team": "ATL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Hannes Steinbach",
-      "rank": 164,
-      "age": 20.6,
-      "team": "CHA",
-      "pos": "PF"
-    },
-    {
-      "name": "Nate Ament",
-      "rank": 165,
-      "age": 20.0,
-      "team": "MIL",
-      "pos": "SF"
-    },
-    {
-      "name": "Tari Eason",
-      "rank": 166,
-      "age": 25.5,
-      "team": "HOU",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Cameron Johnson",
-      "rank": 167,
-      "age": 30.7,
-      "team": "DEN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "DeMar DeRozan",
-      "rank": 168,
-      "age": 37.3,
-      "team": "DEN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Jimmy Butler",
-      "rank": 169,
-      "age": 37.2,
-      "team": "GS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Aaron Nesmith",
-      "rank": 170,
-      "age": 27.1,
-      "team": "IND",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Isaiah Stewart",
-      "rank": 171,
-      "age": 25.5,
-      "team": "MEM",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Herbert Jones",
-      "rank": 172,
-      "age": 28.1,
-      "team": "NO",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "P.J. Washington",
-      "rank": 173,
-      "age": 28.3,
-      "team": "DAL",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Andrew Wiggins",
-      "rank": 174,
-      "age": 31.7,
-      "team": "MIA",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Daniss Jenkins",
-      "rank": 175,
-      "age": 25.3,
-      "team": "DET",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Pelle Larsson",
-      "rank": 176,
-      "age": 25.7,
-      "team": "MIA",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Aaron Wiggins",
-      "rank": 177,
-      "age": 27.9,
-      "team": "ATL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Anfernee Simons",
-      "rank": 178,
-      "age": 27.5,
-      "team": "PHI",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Robert Williams III",
-      "rank": 179,
-      "age": 29.1,
-      "team": "POR",
-      "pos": "C"
-    },
-    {
-      "name": "Sergio de Larrea",
-      "rank": 180,
-      "age": 21.0,
-      "team": "DAL",
-      "pos": "PG"
-    },
-    {
-      "name": "Dailyn Swain",
-      "rank": 181,
-      "age": 21.4,
-      "team": "CHI",
-      "pos": "SF"
-    },
-    {
-      "name": "Jaylon Tyson",
-      "rank": 182,
-      "age": 24.0,
-      "team": "CLE",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Aaron Gordon",
-      "rank": 183,
-      "age": 31.2,
-      "team": "DEN",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Damian Lillard",
-      "rank": 184,
-      "age": 36.4,
-      "team": "POR",
-      "pos": "PG"
-    },
-    {
-      "name": "Dillon Brooks",
-      "rank": 185,
-      "age": 30.8,
-      "team": "PHO",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Daniel Gafford",
-      "rank": 186,
-      "age": 28.1,
-      "team": "DAL",
-      "pos": "C"
-    },
-    {
-      "name": "Jonathan Kuminga",
-      "rank": 187,
-      "age": 24.1,
-      "team": "MIN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Grayson Allen",
-      "rank": 188,
-      "age": 31.1,
-      "team": "CHA",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Terrence Shannon Jr.",
-      "rank": 189,
-      "age": 26.3,
-      "team": "MIN",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Bennedict Mathurin",
-      "rank": 190,
-      "age": 24.4,
-      "team": "NO",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Malik Monk",
-      "rank": 191,
-      "age": 28.8,
-      "team": "SAC",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Kasparas Jakucionis",
-      "rank": 192,
-      "age": 20.5,
-      "team": "MIL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Jarace Walker",
-      "rank": 193,
-      "age": 23.2,
-      "team": "IND",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Obi Toppin",
-      "rank": 194,
+      "name": "Jarrett Allen",
+      "rank": 121,
       "age": 28.7,
-      "team": "IND",
-      "pos": "SF/PF"
+      "team": "CLE",
+      "pos": "C",
+      "keeper_value": 1276
     },
     {
-      "name": "Oso Ighodaro",
-      "rank": 195,
-      "age": 24.4,
+      "name": "Isaiah Hartenstein",
+      "rank": 122,
+      "age": 28.6,
+      "team": "OKC",
+      "pos": "C",
+      "keeper_value": 1265
+    },
+    {
+      "name": "Ryan Rollins",
+      "rank": 123,
+      "age": 24.5,
+      "team": "MIL",
+      "pos": "PG/SG",
+      "keeper_value": 1250
+    },
+    {
+      "name": "Rudy Gobert",
+      "rank": 124,
+      "age": 34.5,
+      "team": "MIN",
+      "pos": "C",
+      "keeper_value": 1104
+    },
+    {
+      "name": "Mikal Bridges",
+      "rank": 125,
+      "age": 30.3,
+      "team": "NY",
+      "pos": "SF/PF",
+      "keeper_value": 1238
+    },
+    {
+      "name": "Zach LaVine",
+      "rank": 126,
+      "age": 31.8,
+      "team": "SAC",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1213
+    },
+    {
+      "name": "Morez Johnson Jr.",
+      "rank": 127,
+      "age": 20.9,
+      "team": "DAL",
+      "pos": "PF",
+      "keeper_value": 1362
+    },
+    {
+      "name": "Norman Powell",
+      "rank": 128,
+      "age": 33.6,
+      "team": "CHI",
+      "pos": "SG/SF",
+      "keeper_value": 1145
+    },
+    {
+      "name": "Mark Williams",
+      "rank": 129,
+      "age": 25.0,
       "team": "PHO",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1191
     },
     {
-      "name": "Christian Anderson",
-      "rank": 196,
-      "age": 20.6,
+      "name": "Peyton Watson",
+      "rank": 130,
+      "age": 24.3,
+      "team": "CLE",
+      "pos": "SF/PF",
+      "keeper_value": 1321
+    },
+    {
+      "name": "2027 Draft (Pick 9-14)",
+      "rank": 131,
+      "age": null,
+      "team": "DRA",
+      "pos": null,
+      "keeper_value": 1296
+    },
+    {
+      "name": "Christian Braun",
+      "rank": 132,
+      "age": 25.7,
+      "team": "DEN",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1263
+    },
+    {
+      "name": "Moussa Diabat\u00e9",
+      "rank": 133,
+      "age": 24.9,
       "team": "CHA",
-      "pos": "PG"
+      "pos": "PF/C",
+      "keeper_value": 1449
     },
     {
       "name": "Neemias Queta",
-      "rank": 197,
-      "age": 27.4,
-      "team": "BOS",
-      "pos": "C"
-    },
-    {
-      "name": "Kyle Filipowski",
-      "rank": 198,
-      "age": 23.0,
-      "team": "UTA",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Gui Santos",
-      "rank": 199,
-      "age": 24.4,
-      "team": "GS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Naji Marshall",
-      "rank": 200,
-      "age": 28.8,
-      "team": "DAL",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Duncan Robinson",
-      "rank": 201,
-      "age": 32.6,
-      "team": "DET",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Carter Bryant",
-      "rank": 202,
-      "age": 21.0,
-      "team": "SA",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Rasheer Fleming",
-      "rank": 203,
-      "age": 22.4,
-      "team": "PHO",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Ron Holland II",
-      "rank": 204,
-      "age": 21.4,
-      "team": "DET",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Isaiah Collier",
-      "rank": 205,
-      "age": 22.1,
-      "team": "UTA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Sidy Cissoko",
-      "rank": 206,
-      "age": 22.6,
-      "team": "POR",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "2027 Draft (Pick 15-30)",
-      "rank": 207,
-      "age": "yo",
-      "team": "DRA",
-      "pos": "DRA"
-    },
-    {
-      "name": "Carlton Carrington",
-      "rank": 208,
-      "age": 21.3,
-      "team": "WAS",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Will Riley",
-      "rank": 209,
-      "age": 20.8,
-      "team": "WAS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Max Christie",
-      "rank": 210,
-      "age": 23.8,
-      "team": "DAL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Ben Simmons",
-      "rank": 211,
-      "age": 30.3,
-      "team": "SAC",
-      "pos": "PG"
-    },
-    {
-      "name": "Caris LeVert",
-      "rank": 212,
-      "age": 32.2,
-      "team": "MIL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Ziaire Williams",
-      "rank": 213,
-      "age": 25.2,
-      "team": "LAL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Karlo Matkovic",
-      "rank": 214,
-      "age": 25.7,
-      "team": "NO",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Nique Clifford",
-      "rank": 215,
-      "age": 24.8,
-      "team": "OKC",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Ja'Kobe Walter",
-      "rank": 216,
-      "age": 22.2,
-      "team": "TOR",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Noah Clowney",
-      "rank": 217,
-      "age": 22.4,
-      "team": "BKN",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Collin Sexton",
-      "rank": 218,
-      "age": 27.9,
-      "team": "LAL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Saddiq Bey",
-      "rank": 219,
-      "age": 27.6,
-      "team": "NO",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Jaylin Williams",
-      "rank": 220,
-      "age": 24.4,
-      "team": "OKC",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Mitchell Robinson",
-      "rank": 221,
-      "age": 28.6,
-      "team": "BOS",
-      "pos": "C"
-    },
-    {
-      "name": "Paul Reed",
-      "rank": 222,
-      "age": 27.4,
-      "team": "DET",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Max Strus",
-      "rank": 223,
-      "age": 30.7,
-      "team": "LAC",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Jalen Smith",
-      "rank": 224,
-      "age": 26.7,
-      "team": "CHI",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Donte DiVincenzo",
-      "rank": 225,
-      "age": 29.8,
-      "team": "MIN",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Nikola Jovic",
-      "rank": 226,
-      "age": 23.5,
-      "team": "MIA",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Cam Spencer",
-      "rank": 227,
-      "age": 26.6,
-      "team": "MEM",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Cam Whitmore",
-      "rank": 228,
-      "age": 22.4,
-      "team": "DEN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Tobias Harris",
-      "rank": 229,
-      "age": 34.4,
-      "team": "SA",
-      "pos": "PF"
-    },
-    {
-      "name": "Kevin Porter Jr.",
-      "rank": 230,
-      "age": 26.6,
-      "team": "MIL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Cameron Carr",
-      "rank": 231,
-      "age": 22.0,
-      "team": "LAL",
-      "pos": "SG"
-    },
-    {
-      "name": "Jerami Grant",
-      "rank": 232,
-      "age": 32.7,
-      "team": "MEM",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "De'Andre Hunter",
-      "rank": 233,
-      "age": 29.0,
-      "team": "SAC",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Ousmane Dieng",
-      "rank": 234,
-      "age": 23.5,
-      "team": "MIL",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Dylan Cardwell",
-      "rank": 235,
-      "age": 24.9,
-      "team": "SAC",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Joshua Jefferson",
-      "rank": 236,
-      "age": 23.0,
-      "team": "BKN",
-      "pos": "PF"
-    },
-    {
-      "name": "Ebuka Okorie",
-      "rank": 237,
-      "age": 19.6,
-      "team": "DET",
-      "pos": "PG"
-    },
-    {
-      "name": "Jayden Quaintance",
-      "rank": 238,
-      "age": 19.4,
-      "team": "SA",
-      "pos": "PF"
-    },
-    {
-      "name": "Labaron Philon Jr.",
-      "rank": 239,
-      "age": 21.0,
-      "team": "PHI",
-      "pos": "PG"
-    },
-    {
-      "name": "Jusuf Nurkic",
-      "rank": 240,
-      "age": 32.3,
-      "team": "UTA",
-      "pos": "C"
-    },
-    {
-      "name": "Sandro Mamukelashvili",
-      "rank": 241,
+      "rank": 134,
       "age": 27.5,
-      "team": "LAL",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Hugo Gonz\u00e1lez",
-      "rank": 242,
-      "age": 20.8,
       "team": "BOS",
-      "pos": "SG/SF"
+      "pos": "C",
+      "keeper_value": 1214
     },
     {
-      "name": "Jrue Holiday",
-      "rank": 243,
-      "age": 36.4,
-      "team": "POR",
-      "pos": "PG/SG"
+      "name": "Cameron Johnson",
+      "rank": 135,
+      "age": 30.8,
+      "team": "DEN",
+      "pos": "SF/PF",
+      "keeper_value": 1100
     },
     {
-      "name": "Kelly Oubre Jr.",
-      "rank": 244,
-      "age": 31.0,
-      "team": "IND",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Quentin Grimes",
-      "rank": 245,
-      "age": 26.5,
-      "team": "LAL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Nikola Vucevic",
-      "rank": 246,
-      "age": 36.1,
-      "team": "ORL",
-      "pos": "C"
-    },
-    {
-      "name": "Zuby Ejiofor",
-      "rank": 247,
-      "age": 22.6,
-      "team": "ATL",
-      "pos": "PF"
-    },
-    {
-      "name": "Karim Lopez",
-      "rank": 248,
-      "age": 19.6,
-      "team": "MEM",
-      "pos": "SF"
-    },
-    {
-      "name": "Danny Wolf",
-      "rank": 249,
-      "age": 22.6,
-      "team": "BKN",
-      "pos": "PF/C"
-    },
-    {
-      "name": "2027 Draft (Pick 31-44)",
-      "rank": 250,
-      "age": "yo",
-      "team": "DRA",
-      "pos": "DRA"
-    },
-    {
-      "name": "Jay Huff",
-      "rank": 251,
-      "age": 29.2,
-      "team": "IND",
-      "pos": "C"
-    },
-    {
-      "name": "Jamal Shead",
-      "rank": 252,
-      "age": 24.3,
-      "team": "TOR",
-      "pos": "PG"
-    },
-    {
-      "name": "Dru Smith",
-      "rank": 253,
-      "age": 28.9,
-      "team": "MIA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Keon Ellis",
-      "rank": 254,
-      "age": 26.9,
-      "team": "BKN",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Isaiah Jackson",
-      "rank": 255,
-      "age": 24.9,
-      "team": "LAC",
-      "pos": "C"
-    },
-    {
-      "name": "Kevin Huerter",
-      "rank": 256,
-      "age": 28.2,
+      "name": "Daniss Jenkins",
+      "rank": 136,
+      "age": 25.4,
       "team": "DET",
-      "pos": "SG/SF"
+      "pos": "PG/SG",
+      "keeper_value": 1241
     },
     {
-      "name": "Jaxson Hayes",
-      "rank": 257,
-      "age": 26.5,
-      "team": "UTA",
-      "pos": "C"
+      "name": "Joan Beringer",
+      "rank": 137,
+      "age": 20.1,
+      "team": "MIN",
+      "pos": "PF/C",
+      "keeper_value": 1317
     },
     {
-      "name": "Dalton Knecht",
-      "rank": 258,
-      "age": 25.6,
+      "name": "Myles Turner",
+      "rank": 138,
+      "age": 30.8,
+      "team": "MIL",
+      "pos": "C",
+      "keeper_value": 1057
+    },
+    {
+      "name": "Payton Pritchard",
+      "rank": 139,
+      "age": 28.9,
+      "team": "BOS",
+      "pos": "PG",
+      "keeper_value": 1208
+    },
+    {
+      "name": "Zaccharie Risacher",
+      "rank": 140,
+      "age": 21.7,
+      "team": "DAL",
+      "pos": "SF/PF",
+      "keeper_value": 1229
+    },
+    {
+      "name": "Devin Vassell",
+      "rank": 141,
+      "age": 26.3,
+      "team": "SA",
+      "pos": "SG/SF",
+      "keeper_value": 1250
+    },
+    {
+      "name": "Cason Wallace",
+      "rank": 142,
+      "age": 23.1,
+      "team": "OKC",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1237
+    },
+    {
+      "name": "Josh Hart",
+      "rank": 143,
+      "age": 31.8,
       "team": "NY",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": 1201
     },
     {
-      "name": "Jordan Poole",
-      "rank": 259,
-      "age": 27.4,
-      "team": "NO",
-      "pos": "PG/SG"
+      "name": "Andrew Nembhard",
+      "rank": 144,
+      "age": 26.9,
+      "team": "IND",
+      "pos": "PG/SG",
+      "keeper_value": 1223
+    },
+    {
+      "name": "Collin Gillespie",
+      "rank": 145,
+      "age": 27.5,
+      "team": "PHO",
+      "pos": "PG/SG",
+      "keeper_value": 1202
+    },
+    {
+      "name": "Jaylen Wells",
+      "rank": 146,
+      "age": 23.3,
+      "team": "MEM",
+      "pos": "SG/SF",
+      "keeper_value": 1195
+    },
+    {
+      "name": "Maxime Raynaud",
+      "rank": 147,
+      "age": 23.7,
+      "team": "SAC",
+      "pos": "C",
+      "keeper_value": 1199
+    },
+    {
+      "name": "Egor Demin",
+      "rank": 148,
+      "age": 20.8,
+      "team": "BKN",
+      "pos": "PG/SG",
+      "keeper_value": 1241
+    },
+    {
+      "name": "Khaman Maluach",
+      "rank": 149,
+      "age": 20.3,
+      "team": "PHO",
+      "pos": "C",
+      "keeper_value": 1246
+    },
+    {
+      "name": "Miles Bridges",
+      "rank": 150,
+      "age": 28.8,
+      "team": "PHO",
+      "pos": "PF",
+      "keeper_value": 1241
+    },
+    {
+      "name": "Shaedon Sharpe",
+      "rank": 151,
+      "age": 23.6,
+      "team": "POR",
+      "pos": "PG/SG",
+      "keeper_value": 1298
+    },
+    {
+      "name": "LeBron James",
+      "rank": 152,
+      "age": 42.0,
+      "team": "PHI",
+      "pos": "SF/PF",
+      "keeper_value": 1165
+    },
+    {
+      "name": "Yanic Konan Niederhauser",
+      "rank": 153,
+      "age": 23.8,
+      "team": "LAC",
+      "pos": "C",
+      "keeper_value": 1137
+    },
+    {
+      "name": "Nate Ament",
+      "rank": 154,
+      "age": 20.0,
+      "team": "MIL",
+      "pos": "SF",
+      "keeper_value": 1174
+    },
+    {
+      "name": "Rui Hachimura",
+      "rank": 155,
+      "age": 28.9,
+      "team": "LAC",
+      "pos": "SF/PF",
+      "keeper_value": 1140
     },
     {
       "name": "Isaiah Joe",
-      "rank": 260,
-      "age": 27.4,
+      "rank": 156,
+      "age": 27.5,
       "team": "DET",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": 1080
     },
     {
-      "name": "Tristan Da Silva",
-      "rank": 261,
-      "age": 25.5,
-      "team": "ORL",
-      "pos": "SF/PF"
+      "name": "Bilal Coulibaly",
+      "rank": 157,
+      "age": 22.4,
+      "team": "WAS",
+      "pos": "SG/SF",
+      "keeper_value": 1214
     },
     {
-      "name": "Thomas Sorber",
-      "rank": 262,
-      "age": 20.9,
+      "name": "Dereck Lively II",
+      "rank": 158,
+      "age": 22.9,
+      "team": "DAL",
+      "pos": "C",
+      "keeper_value": 1172
+    },
+    {
+      "name": "Ryan Kalkbrenner",
+      "rank": 159,
+      "age": 24.9,
+      "team": "CHA",
+      "pos": "C",
+      "keeper_value": 1109
+    },
+    {
+      "name": "Jalen Smith",
+      "rank": 160,
+      "age": 26.8,
+      "team": "CHI",
+      "pos": "PF/C",
+      "keeper_value": 1238
+    },
+    {
+      "name": "Jusuf Nurkic",
+      "rank": 161,
+      "age": 32.3,
+      "team": "UTA",
+      "pos": "C",
+      "keeper_value": 1089
+    },
+    {
+      "name": "Pelle Larsson",
+      "rank": 162,
+      "age": 25.8,
+      "team": "MIA",
+      "pos": "SG/SF",
+      "keeper_value": 1209
+    },
+    {
+      "name": "Leonard Miller",
+      "rank": 163,
+      "age": 23.1,
+      "team": "CHI",
+      "pos": "SF/PF",
+      "keeper_value": 1005
+    },
+    {
+      "name": "Jared McCain",
+      "rank": 164,
+      "age": 22.9,
       "team": "OKC",
-      "pos": "C"
+      "pos": "PG/SG",
+      "keeper_value": 1227
+    },
+    {
+      "name": "Yves Missi",
+      "rank": 165,
+      "age": 22.6,
+      "team": "NO",
+      "pos": "C",
+      "keeper_value": 1199
+    },
+    {
+      "name": "Damian Lillard",
+      "rank": 166,
+      "age": 36.5,
+      "team": "POR",
+      "pos": "PG",
+      "keeper_value": 1153
+    },
+    {
+      "name": "Jakob Poeltl",
+      "rank": 167,
+      "age": 31.2,
+      "team": "TOR",
+      "pos": "C",
+      "keeper_value": 1126
+    },
+    {
+      "name": "Jonathan Kuminga",
+      "rank": 168,
+      "age": 24.2,
+      "team": "MIN",
+      "pos": "SF/PF",
+      "keeper_value": 1281
+    },
+    {
+      "name": "Grayson Allen",
+      "rank": 169,
+      "age": 31.2,
+      "team": "CHA",
+      "pos": "SG/SF",
+      "keeper_value": 1150
+    },
+    {
+      "name": "Paul Reed",
+      "rank": 170,
+      "age": 27.5,
+      "team": "DET",
+      "pos": "PF/C",
+      "keeper_value": 1140
+    },
+    {
+      "name": "Ousmane Dieng",
+      "rank": 171,
+      "age": 23.6,
+      "team": "MIL",
+      "pos": "SF/PF",
+      "keeper_value": 1104
+    },
+    {
+      "name": "Terrence Shannon Jr.",
+      "rank": 172,
+      "age": 26.4,
+      "team": "MIN",
+      "pos": "SG/SF",
+      "keeper_value": 1114
+    },
+    {
+      "name": "Christian Anderson",
+      "rank": 173,
+      "age": 20.7,
+      "team": "CHA",
+      "pos": "PG",
+      "keeper_value": 1183
+    },
+    {
+      "name": "Nolan Traor\u00e9",
+      "rank": 174,
+      "age": 20.6,
+      "team": "BKN",
+      "pos": "PG",
+      "keeper_value": 1185
+    },
+    {
+      "name": "Kasparas Jakucionis",
+      "rank": 175,
+      "age": 20.6,
+      "team": "MIL",
+      "pos": "PG/SG",
+      "keeper_value": 1188
+    },
+    {
+      "name": "Santi Aldama",
+      "rank": 176,
+      "age": 26.0,
+      "team": "DAL",
+      "pos": "PF",
+      "keeper_value": 1236
+    },
+    {
+      "name": "Deandre Ayton",
+      "rank": 177,
+      "age": 28.4,
+      "team": "WAS",
+      "pos": "C",
+      "keeper_value": 935
+    },
+    {
+      "name": "CJ McCollum",
+      "rank": 178,
+      "age": 35.3,
+      "team": "ATL",
+      "pos": "PG/SG",
+      "keeper_value": 1135
+    },
+    {
+      "name": "Hannes Steinbach",
+      "rank": 179,
+      "age": 20.7,
+      "team": "CHA",
+      "pos": "PF",
+      "keeper_value": 1212
+    },
+    {
+      "name": "Tari Eason",
+      "rank": 180,
+      "age": 25.6,
+      "team": "HOU",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1181
+    },
+    {
+      "name": "Aaron Wiggins",
+      "rank": 181,
+      "age": 28.0,
+      "team": "ATL",
+      "pos": "SG/SF",
+      "keeper_value": 1120
+    },
+    {
+      "name": "Gui Santos",
+      "rank": 182,
+      "age": 24.5,
+      "team": "GS",
+      "pos": "SF/PF",
+      "keeper_value": 1196
+    },
+    {
+      "name": "John Collins",
+      "rank": 183,
+      "age": 29.3,
+      "team": "DET",
+      "pos": "PF/C",
+      "keeper_value": 1120
+    },
+    {
+      "name": "Duncan Robinson",
+      "rank": 184,
+      "age": 32.7,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 927
+    },
+    {
+      "name": "Jimmy Butler",
+      "rank": 185,
+      "age": 37.3,
+      "team": "GS",
+      "pos": "SF/PF",
+      "keeper_value": 1125
+    },
+    {
+      "name": "De'Andre Hunter",
+      "rank": 186,
+      "age": 29.1,
+      "team": "SAC",
+      "pos": "SF/PF",
+      "keeper_value": 1110
+    },
+    {
+      "name": "Aaron Nesmith",
+      "rank": 187,
+      "age": 27.2,
+      "team": "IND",
+      "pos": "SG/SF",
+      "keeper_value": 1112
+    },
+    {
+      "name": "Isaiah Stewart",
+      "rank": 188,
+      "age": 25.6,
+      "team": "MEM",
+      "pos": "PF/C",
+      "keeper_value": 1018
+    },
+    {
+      "name": "Herbert Jones",
+      "rank": 189,
+      "age": 28.2,
+      "team": "NO",
+      "pos": "SG/SF",
+      "keeper_value": 1036
+    },
+    {
+      "name": "P.J. Washington",
+      "rank": 190,
+      "age": 28.3,
+      "team": "DAL",
+      "pos": "PF/C",
+      "keeper_value": 1158
+    },
+    {
+      "name": "Cam Spencer",
+      "rank": 191,
+      "age": 26.7,
+      "team": "MEM",
+      "pos": "PG/SG",
+      "keeper_value": 1187
+    },
+    {
+      "name": "Jordan Poole",
+      "rank": 192,
+      "age": 27.5,
+      "team": "NO",
+      "pos": "PG/SG",
+      "keeper_value": 1044
     },
     {
       "name": "De'Anthony Melton",
-      "rank": 263,
-      "age": 28.5,
+      "rank": 193,
+      "age": 28.6,
       "team": "GS",
-      "pos": "PG/SG"
+      "pos": "PG/SG",
+      "keeper_value": 1099
     },
     {
-      "name": "Drake Powell",
-      "rank": 264,
-      "age": 21.2,
+      "name": "Tre Johnson",
+      "rank": 194,
+      "age": 20.8,
+      "team": "WAS",
+      "pos": "PG/SG/SF",
+      "keeper_value": 1190
+    },
+    {
+      "name": "Andrew Wiggins",
+      "rank": 195,
+      "age": 31.8,
+      "team": "MIA",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1053
+    },
+    {
+      "name": "Anfernee Simons",
+      "rank": 196,
+      "age": 27.6,
+      "team": "PHI",
+      "pos": "PG/SG",
+      "keeper_value": 1088
+    },
+    {
+      "name": "Robert Williams III",
+      "rank": 197,
+      "age": 29.2,
+      "team": "POR",
+      "pos": "C",
+      "keeper_value": 1137
+    },
+    {
+      "name": "Sergio de Larrea",
+      "rank": 198,
+      "age": 21.1,
+      "team": "DAL",
+      "pos": "PG",
+      "keeper_value": 1106
+    },
+    {
+      "name": "Dailyn Swain",
+      "rank": 199,
+      "age": 21.5,
+      "team": "CHI",
+      "pos": "SF",
+      "keeper_value": 1110
+    },
+    {
+      "name": "Jaylon Tyson",
+      "rank": 200,
+      "age": 24.1,
+      "team": "CLE",
+      "pos": "SG/SF/PF",
+      "keeper_value": 1135
+    },
+    {
+      "name": "Aaron Gordon",
+      "rank": 201,
+      "age": 31.3,
+      "team": "DEN",
+      "pos": "PF/C",
+      "keeper_value": 1048
+    },
+    {
+      "name": "Dillon Brooks",
+      "rank": 202,
+      "age": 30.9,
+      "team": "PHO",
+      "pos": "SF/PF",
+      "keeper_value": 1092
+    },
+    {
+      "name": "Daniel Gafford",
+      "rank": 203,
+      "age": 28.2,
+      "team": "DAL",
+      "pos": "C",
+      "keeper_value": 1219
+    },
+    {
+      "name": "Bennedict Mathurin",
+      "rank": 204,
+      "age": 24.5,
+      "team": "NO",
+      "pos": "SG/SF",
+      "keeper_value": 1031
+    },
+    {
+      "name": "Malik Monk",
+      "rank": 205,
+      "age": 28.9,
+      "team": "SAC",
+      "pos": "PG/SG",
+      "keeper_value": 1021
+    },
+    {
+      "name": "Jarace Walker",
+      "rank": 206,
+      "age": 23.3,
+      "team": "IND",
+      "pos": "SF/PF",
+      "keeper_value": 1047
+    },
+    {
+      "name": "Obi Toppin",
+      "rank": 207,
+      "age": 28.8,
+      "team": "IND",
+      "pos": "SF/PF",
+      "keeper_value": 1016
+    },
+    {
+      "name": "Oso Ighodaro",
+      "rank": 208,
+      "age": 24.5,
+      "team": "PHO",
+      "pos": "C",
+      "keeper_value": 1143
+    },
+    {
+      "name": "Kyle Filipowski",
+      "rank": 209,
+      "age": 23.1,
+      "team": "UTA",
+      "pos": "PF/C",
+      "keeper_value": 1095
+    },
+    {
+      "name": "Naji Marshall",
+      "rank": 210,
+      "age": 28.9,
+      "team": "DAL",
+      "pos": "SG/SF/PF",
+      "keeper_value": 763
+    },
+    {
+      "name": "Carter Bryant",
+      "rank": 211,
+      "age": 21.1,
+      "team": "SA",
+      "pos": "SF/PF",
+      "keeper_value": 1053
+    },
+    {
+      "name": "Ja'Kobe Walter",
+      "rank": 212,
+      "age": 22.3,
+      "team": "TOR",
+      "pos": "PG/SG",
+      "keeper_value": 1109
+    },
+    {
+      "name": "Rasheer Fleming",
+      "rank": 213,
+      "age": 22.5,
+      "team": "PHO",
+      "pos": "PF/C",
+      "keeper_value": 1060
+    },
+    {
+      "name": "Ron Holland II",
+      "rank": 214,
+      "age": 21.5,
+      "team": "DET",
+      "pos": "SF/PF",
+      "keeper_value": 1025
+    },
+    {
+      "name": "Jamal Shead",
+      "rank": 215,
+      "age": 24.4,
+      "team": "TOR",
+      "pos": "PG",
+      "keeper_value": 948
+    },
+    {
+      "name": "Kevin Huerter",
+      "rank": 216,
+      "age": 28.3,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 856
+    },
+    {
+      "name": "Isaiah Collier",
+      "rank": 217,
+      "age": 22.2,
+      "team": "UTA",
+      "pos": "PG/SG",
+      "keeper_value": 1023
+    },
+    {
+      "name": "Sidy Cissoko",
+      "rank": 218,
+      "age": 22.7,
+      "team": "POR",
+      "pos": "SF/PF",
+      "keeper_value": 544
+    },
+    {
+      "name": "2027 Draft (Pick 15-30)",
+      "rank": 219,
+      "age": null,
+      "team": "DRA",
+      "pos": null,
+      "keeper_value": 1259
+    },
+    {
+      "name": "Carlton Carrington",
+      "rank": 220,
+      "age": 21.4,
+      "team": "WAS",
+      "pos": "PG/SG",
+      "keeper_value": 1125
+    },
+    {
+      "name": "DeMar DeRozan",
+      "rank": 221,
+      "age": 37.4,
+      "team": "DEN",
+      "pos": "SF/PF",
+      "keeper_value": 975
+    },
+    {
+      "name": "Will Riley",
+      "rank": 222,
+      "age": 20.9,
+      "team": "WAS",
+      "pos": "SF/PF",
+      "keeper_value": 1031
+    },
+    {
+      "name": "Max Christie",
+      "rank": 223,
+      "age": 23.9,
+      "team": "DAL",
+      "pos": "SG/SF",
+      "keeper_value": 1038
+    },
+    {
+      "name": "Ben Simmons",
+      "rank": 224,
+      "age": 30.4,
+      "team": "SAC",
+      "pos": "PG",
+      "keeper_value": 632
+    },
+    {
+      "name": "Caris LeVert",
+      "rank": 225,
+      "age": 32.3,
+      "team": "MIL",
+      "pos": "SG/SF",
+      "keeper_value": 884
+    },
+    {
+      "name": "Ziaire Williams",
+      "rank": 226,
+      "age": 25.3,
+      "team": "LAL",
+      "pos": "SG/SF",
+      "keeper_value": 747
+    },
+    {
+      "name": "Karlo Matkovic",
+      "rank": 227,
+      "age": 25.7,
+      "team": "NO",
+      "pos": "PF/C",
+      "keeper_value": 922
+    },
+    {
+      "name": "Nique Clifford",
+      "rank": 228,
+      "age": 24.9,
+      "team": "OKC",
+      "pos": "SG/SF",
+      "keeper_value": 1003
+    },
+    {
+      "name": "Noah Clowney",
+      "rank": 229,
+      "age": 22.5,
       "team": "BKN",
-      "pos": "PG/SG"
+      "pos": "PF/C",
+      "keeper_value": 1139
+    },
+    {
+      "name": "Collin Sexton",
+      "rank": 230,
+      "age": 28.0,
+      "team": "LAL",
+      "pos": "PG/SG",
+      "keeper_value": 996
+    },
+    {
+      "name": "Saddiq Bey",
+      "rank": 231,
+      "age": 27.7,
+      "team": "NO",
+      "pos": "SF/PF",
+      "keeper_value": 803
+    },
+    {
+      "name": "Jaylin Williams",
+      "rank": 232,
+      "age": 24.5,
+      "team": "OKC",
+      "pos": "PF/C",
+      "keeper_value": 585
+    },
+    {
+      "name": "Mitchell Robinson",
+      "rank": 233,
+      "age": 28.7,
+      "team": "BOS",
+      "pos": "C",
+      "keeper_value": 994
+    },
+    {
+      "name": "Max Strus",
+      "rank": 234,
+      "age": 30.8,
+      "team": "LAC",
+      "pos": "SF/PF",
+      "keeper_value": 926
+    },
+    {
+      "name": "Donte DiVincenzo",
+      "rank": 235,
+      "age": 29.9,
+      "team": "MIN",
+      "pos": "SG/SF",
+      "keeper_value": 1069
+    },
+    {
+      "name": "Nikola Jovic",
+      "rank": 236,
+      "age": 23.6,
+      "team": "MIA",
+      "pos": "PF/C",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Cam Whitmore",
+      "rank": 237,
+      "age": 22.5,
+      "team": "DEN",
+      "pos": "SF/PF",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Tobias Harris",
+      "rank": 238,
+      "age": 34.5,
+      "team": "SA",
+      "pos": "PF",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Kevin Porter Jr.",
+      "rank": 239,
+      "age": 26.7,
+      "team": "ORL",
+      "pos": "PG/SG",
+      "keeper_value": 1115
+    },
+    {
+      "name": "Cameron Carr",
+      "rank": 240,
+      "age": 22.1,
+      "team": "LAL",
+      "pos": "SG",
+      "keeper_value": 1151
+    },
+    {
+      "name": "Jerami Grant",
+      "rank": 241,
+      "age": 32.8,
+      "team": "MEM",
+      "pos": "SF/PF",
+      "keeper_value": 976
+    },
+    {
+      "name": "Dylan Cardwell",
+      "rank": 242,
+      "age": 25.0,
+      "team": "SAC",
+      "pos": "PF/C",
+      "keeper_value": 1021
+    },
+    {
+      "name": "Joshua Jefferson",
+      "rank": 243,
+      "age": 23.1,
+      "team": "BKN",
+      "pos": "PF",
+      "keeper_value": 1004
+    },
+    {
+      "name": "Ebuka Okorie",
+      "rank": 244,
+      "age": 19.7,
+      "team": "DET",
+      "pos": "PG",
+      "keeper_value": 1049
+    },
+    {
+      "name": "Jayden Quaintance",
+      "rank": 245,
+      "age": 19.5,
+      "team": "SA",
+      "pos": "PF",
+      "keeper_value": 1074
+    },
+    {
+      "name": "Labaron Philon Jr.",
+      "rank": 246,
+      "age": 21.1,
+      "team": "PHI",
+      "pos": "PG",
+      "keeper_value": 1060
+    },
+    {
+      "name": "Sandro Mamukelashvili",
+      "rank": 247,
+      "age": 27.6,
+      "team": "LAL",
+      "pos": "PF/C",
+      "keeper_value": 879
+    },
+    {
+      "name": "Hugo Gonz\u00e1lez",
+      "rank": 248,
+      "age": 20.9,
+      "team": "BOS",
+      "pos": "SG/SF",
+      "keeper_value": 1181
+    },
+    {
+      "name": "Jrue Holiday",
+      "rank": 249,
+      "age": 36.5,
+      "team": "POR",
+      "pos": "PG/SG",
+      "keeper_value": 986
+    },
+    {
+      "name": "Kelly Oubre Jr.",
+      "rank": 250,
+      "age": 31.1,
+      "team": "IND",
+      "pos": "SF/PF",
+      "keeper_value": 755
+    },
+    {
+      "name": "Quentin Grimes",
+      "rank": 251,
+      "age": 26.6,
+      "team": "LAL",
+      "pos": "SG/SF",
+      "keeper_value": 893
+    },
+    {
+      "name": "Nikola Vucevic",
+      "rank": 252,
+      "age": 36.2,
+      "team": "ORL",
+      "pos": "C",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Zuby Ejiofor",
+      "rank": 253,
+      "age": 22.7,
+      "team": "ATL",
+      "pos": "PF",
+      "keeper_value": 1059
+    },
+    {
+      "name": "Karim Lopez",
+      "rank": 254,
+      "age": 19.7,
+      "team": "MEM",
+      "pos": "SF",
+      "keeper_value": 1111
+    },
+    {
+      "name": "Danny Wolf",
+      "rank": 255,
+      "age": 22.6,
+      "team": "BKN",
+      "pos": "PF/C",
+      "keeper_value": 1130
+    },
+    {
+      "name": "2027 Draft (Pick 31-44)",
+      "rank": 256,
+      "age": null,
+      "team": "DRA",
+      "pos": null,
+      "keeper_value": 1076
+    },
+    {
+      "name": "Jay Huff",
+      "rank": 257,
+      "age": 29.3,
+      "team": "IND",
+      "pos": "C",
+      "keeper_value": 845
+    },
+    {
+      "name": "Dru Smith",
+      "rank": 258,
+      "age": 29.0,
+      "team": "MIA",
+      "pos": "PG/SG",
+      "keeper_value": 862
+    },
+    {
+      "name": "Keon Ellis",
+      "rank": 259,
+      "age": 27.0,
+      "team": "BKN",
+      "pos": "SG/SF",
+      "keeper_value": 986
+    },
+    {
+      "name": "Isaiah Jackson",
+      "rank": 260,
+      "age": 25.0,
+      "team": "LAC",
+      "pos": "C",
+      "keeper_value": 941
+    },
+    {
+      "name": "Jaxson Hayes",
+      "rank": 261,
+      "age": 26.6,
+      "team": "UTA",
+      "pos": "C",
+      "keeper_value": 624
+    },
+    {
+      "name": "Dalton Knecht",
+      "rank": 262,
+      "age": 25.7,
+      "team": "NY",
+      "pos": "SG/SF",
+      "keeper_value": 970
+    },
+    {
+      "name": "Tristan Da Silva",
+      "rank": 263,
+      "age": 25.6,
+      "team": "ORL",
+      "pos": "SF/PF",
+      "keeper_value": 1225
+    },
+    {
+      "name": "Thomas Sorber",
+      "rank": 264,
+      "age": 21.0,
+      "team": "OKC",
+      "pos": "C",
+      "keeper_value": 1015
     },
     {
       "name": "Brice Sensabaugh",
       "rank": 265,
-      "age": 23.1,
+      "age": 23.2,
       "team": "UTA",
-      "pos": "SG/SF/PF"
+      "pos": "SG/SF/PF",
+      "keeper_value": 1007
     },
     {
       "name": "Taylor Hendricks",
       "rank": 266,
-      "age": 23.0,
+      "age": 23.1,
       "team": "MEM",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1000
     },
     {
       "name": "Yang Hansen",
       "rank": 267,
-      "age": 21.4,
+      "age": 21.5,
       "team": "POR",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1055
     },
     {
       "name": "Trevon Brazile",
       "rank": 268,
-      "age": 23.9,
+      "age": 24.0,
       "team": "DEN",
-      "pos": "PF"
+      "pos": "PF",
+      "keeper_value": 1105
     },
     {
       "name": "Alex Karaban",
       "rank": 269,
-      "age": 24.0,
+      "age": 24.1,
       "team": "SAC",
-      "pos": "SF"
+      "pos": "SF",
+      "keeper_value": 977
     },
     {
-      "name": "Ryan Conwell",
+      "name": "Meleek Thomas",
       "rank": 270,
-      "age": 22.4,
-      "team": "MIA",
-      "pos": "SG"
-    },
-    {
-      "name": "Draymond Green",
-      "rank": 271,
-      "age": 36.7,
-      "team": "GS",
-      "pos": "PF/C"
-    },
-    {
-      "name": "GG Jackson II",
-      "rank": 272,
-      "age": 21.9,
-      "team": "MEM",
-      "pos": "SF/PF/C"
-    },
-    {
-      "name": "Henri Veesaar",
-      "rank": 273,
-      "age": 22.7,
-      "team": "ATL",
-      "pos": "ATL"
-    },
-    {
-      "name": "Derrick Jones Jr.",
-      "rank": 274,
-      "age": 29.8,
-      "team": "LAC",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Baba Miller",
-      "rank": 275,
-      "age": 22.8,
-      "team": "LAC",
-      "pos": "PF"
-    },
-    {
-      "name": "Richie Saunders",
-      "rank": 276,
-      "age": 25.2,
-      "team": "MEM",
-      "pos": "SG"
-    },
-    {
-      "name": "Jaron Pierre Jr.",
-      "rank": 277,
-      "age": 24.4,
-      "team": "NO",
-      "pos": "NO"
-    },
-    {
-      "name": "Tyler Bilodeau",
-      "rank": 278,
-      "age": 22.6,
-      "team": "BKN",
-      "pos": "PF"
-    },
-    {
-      "name": "Ryan Dunn",
-      "rank": 279,
-      "age": 23.9,
-      "team": "PHO",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Miles McBride",
-      "rank": 280,
-      "age": 26.2,
-      "team": "NY",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Cody Williams",
-      "rank": 281,
-      "age": 22.0,
-      "team": "MIN",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Josh Minott",
-      "rank": 282,
-      "age": 24.0,
-      "team": "BKN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Justin Champagnie",
-      "rank": 283,
-      "age": 25.4,
-      "team": "WAS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Luke Kornet",
-      "rank": 284,
-      "age": 31.4,
-      "team": "SA",
-      "pos": "C"
-    },
-    {
-      "name": "Keldon Johnson",
-      "rank": 285,
-      "age": 27.1,
-      "team": "SA",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Scotty Pippen Jr.",
-      "rank": 286,
-      "age": 26.0,
-      "team": "MEM",
-      "pos": "PG"
-    },
-    {
-      "name": "Nolan Traor\u00e9",
-      "rank": 287,
-      "age": 20.5,
-      "team": "BKN",
-      "pos": "PG"
-    },
-    {
-      "name": "Noa Essengue",
-      "rank": 288,
-      "age": 19.9,
-      "team": "CHI",
-      "pos": "PF"
-    },
-    {
-      "name": "Julian Champagnie",
-      "rank": 289,
-      "age": 25.4,
-      "team": "SA",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Sam Merrill",
-      "rank": 290,
-      "age": 30.5,
+      "age": 20.4,
       "team": "CLE",
-      "pos": "SG/SF"
+      "pos": "SG",
+      "keeper_value": 1070
     },
     {
       "name": "Emanuel Sharp",
-      "rank": 291,
-      "age": 22.7,
+      "rank": 271,
+      "age": 22.8,
       "team": "SAC",
-      "pos": "SG"
+      "pos": "SG",
+      "keeper_value": 1004
     },
     {
-      "name": "Tarris Reed Jr.",
-      "rank": 292,
-      "age": 23.3,
-      "team": "SA",
-      "pos": "C"
-    },
-    {
-      "name": "Isaiah Evans",
-      "rank": 293,
-      "age": 21.0,
-      "team": "MIN",
-      "pos": "SG"
-    },
-    {
-      "name": "Kobe Sanders",
-      "rank": 294,
-      "age": 24.5,
-      "team": "LAC",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Devin Carter",
-      "rank": 295,
-      "age": 24.7,
-      "team": "BOS",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Jake LaRavia",
-      "rank": 296,
-      "age": 25.1,
-      "team": "LAL",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Izaiyah Nelson",
-      "rank": 297,
-      "age": 23.1,
-      "team": "ORL",
-      "pos": "ORL"
-    },
-    {
-      "name": "Koa Peat",
-      "rank": 298,
-      "age": 19.8,
-      "team": "PHO",
-      "pos": "PF"
-    },
-    {
-      "name": "Bruce Thornton",
-      "rank": 299,
+      "name": "Bennett Stirtz",
+      "rank": 272,
       "age": 23.2,
-      "team": "HOU",
-      "pos": "PG"
-    },
-    {
-      "name": "D'Angelo Russell",
-      "rank": 300,
-      "age": 30.7,
-      "team": "MEM",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Bradley Beal",
-      "rank": 301,
-      "age": 33.4,
-      "team": "LAC",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Goga Bitadze",
-      "rank": 302,
-      "age": 27.3,
-      "team": "ORL",
-      "pos": "C"
-    },
-    {
-      "name": "Gradey Dick",
-      "rank": 303,
-      "age": 23.0,
-      "team": "LAC",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Jordan Walsh",
-      "rank": 304,
-      "age": 22.7,
-      "team": "BOS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Luke Kennard",
-      "rank": 305,
-      "age": 30.4,
-      "team": "PHO",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Jordan Miller",
-      "rank": 306,
-      "age": 26.8,
-      "team": "LAC",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Brandon Williams",
-      "rank": 307,
-      "age": 27.0,
-      "team": "GS",
-      "pos": "PG"
-    },
-    {
-      "name": "Moussa Cisse",
-      "rank": 308,
-      "age": "yo",
-      "team": "DAL",
-      "pos": "C"
-    },
-    {
-      "name": "Ryan Nembhard",
-      "rank": 309,
-      "age": 23.7,
-      "team": "DEN",
-      "pos": "PG"
-    },
-    {
-      "name": "2027 Draft (Pick 45-60)",
-      "rank": 310,
-      "age": "yo",
-      "team": "DRA",
-      "pos": "DRA"
-    },
-    {
-      "name": "Sion James",
-      "rank": 311,
-      "age": 24.0,
-      "team": "CHA",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Walter Clayton Jr.",
-      "rank": 312,
-      "age": 23.7,
-      "team": "DAL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Alex Caruso",
-      "rank": 313,
-      "age": 32.7,
       "team": "OKC",
-      "pos": "SG/SF"
+      "pos": "PG",
+      "keeper_value": 1074
     },
     {
-      "name": "Kyle Kuzma",
-      "rank": 314,
-      "age": 31.3,
-      "team": "MIL",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Gary Trent Jr.",
-      "rank": 315,
-      "age": 27.8,
-      "team": "MIL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Luguentz Dort",
-      "rank": 316,
-      "age": 27.6,
-      "team": "ATL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Bobby Portis",
-      "rank": 317,
-      "age": 31.8,
+      "name": "Ryan Conwell",
+      "rank": 273,
+      "age": 22.5,
       "team": "MIA",
-      "pos": "PF/C"
+      "pos": "SG",
+      "keeper_value": 1014
     },
     {
-      "name": "Adem Bona",
-      "rank": 318,
-      "age": 23.7,
-      "team": "PHI",
-      "pos": "C"
-    },
-    {
-      "name": "Moses Moody",
-      "rank": 319,
-      "age": 24.5,
-      "team": "GS",
-      "pos": "SG/SF/PF"
-    },
-    {
-      "name": "Pat Spencer",
-      "rank": 320,
-      "age": 30.4,
-      "team": "PHO",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Bones Hyland",
-      "rank": 321,
-      "age": 26.2,
-      "team": "MIN",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Grant Williams",
-      "rank": 322,
-      "age": 28.0,
-      "team": "CHA",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Andre Drummond",
-      "rank": 323,
-      "age": 33.3,
-      "team": "NY",
-      "pos": "C"
-    },
-    {
-      "name": "Dennis Schr\u00f6der",
-      "rank": 324,
-      "age": 33.2,
-      "team": "CHA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Spencer Jones",
-      "rank": 325,
-      "age": 25.4,
-      "team": "DEN",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Marcus Smart",
-      "rank": 326,
-      "age": 32.7,
-      "team": "HOU",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Julian Strawther",
-      "rank": 327,
-      "age": 24.6,
-      "team": "DEN",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Rob Dillingham",
-      "rank": 328,
-      "age": 21.9,
-      "team": "CHI",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Zach Collins",
-      "rank": 329,
-      "age": 29.0,
-      "team": "CHI",
-      "pos": "C"
-    },
-    {
-      "name": "Johnny Furphy",
-      "rank": 330,
-      "age": 22.0,
-      "team": "IND",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Quinten Post",
-      "rank": 331,
-      "age": 26.7,
-      "team": "MEM",
-      "pos": "C"
-    },
-    {
-      "name": "Marcus Sasser",
-      "rank": 332,
-      "age": 26.2,
-      "team": "DAL",
-      "pos": "PG"
-    },
-    {
-      "name": "Precious Achiuwa",
-      "rank": 333,
-      "age": 27.2,
-      "team": "SAC",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Harrison Barnes",
-      "rank": 334,
-      "age": 34.5,
-      "team": "SA",
-      "pos": "PF"
-    },
-    {
-      "name": "Marvin Bagley III",
-      "rank": 335,
-      "age": 27.7,
-      "team": "DEN",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Baylor Scheierman",
-      "rank": 336,
-      "age": 26.2,
-      "team": "BOS",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Moritz Wagner",
-      "rank": 337,
-      "age": 29.6,
-      "team": "BKN",
-      "pos": "C"
-    },
-    {
-      "name": "Cameron Payne",
-      "rank": 338,
-      "age": 32.3,
-      "team": "PHI",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Royce O'Neale",
-      "rank": 339,
-      "age": 33.5,
-      "team": "CHA",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Killian Hayes",
-      "rank": 340,
-      "age": 25.3,
-      "team": "SAC",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Caleb Love",
-      "rank": 341,
-      "age": 25.2,
-      "team": "PHI",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Khris Middleton",
-      "rank": 342,
-      "age": 35.3,
-      "team": "WAS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Jeremy Sochan",
-      "rank": 343,
-      "age": 23.5,
-      "team": "POR",
-      "pos": "PF/C"
-    },
-    {
-      "name": "DaRon Holmes II",
-      "rank": 344,
-      "age": 24.3,
-      "team": "DEN",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Nikola Topic",
-      "rank": 345,
-      "age": 21.3,
-      "team": "OKC",
-      "pos": "PG"
-    },
-    {
-      "name": "Vince Williams Jr.",
-      "rank": 346,
-      "age": 26.2,
-      "team": "UTA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Jose Alvarado",
-      "rank": 347,
-      "age": 28.6,
-      "team": "NY",
-      "pos": "PG"
-    },
-    {
-      "name": "Nae'Qwan Tomlin",
-      "rank": 348,
-      "age": 26.0,
-      "team": "CLE",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Ben Sheppard",
-      "rank": 349,
-      "age": 25.4,
-      "team": "IND",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Brook Lopez",
-      "rank": 350,
-      "age": 38.6,
-      "team": "LAC",
-      "pos": "C"
-    },
-    {
-      "name": "Steven Adams",
-      "rank": 351,
-      "age": 33.3,
-      "team": "HOU",
-      "pos": "C"
-    },
-    {
-      "name": "Klay Thompson",
-      "rank": 352,
+      "name": "Draymond Green",
+      "rank": 274,
       "age": 36.8,
-      "team": "MIA",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Jase Richardson",
-      "rank": 353,
-      "age": 21.1,
-      "team": "ORL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Dean Wade",
-      "rank": 354,
-      "age": 30.0,
-      "team": "PHI",
-      "pos": "SF/PF"
+      "team": "GS",
+      "pos": "PF/C",
+      "keeper_value": 833
     },
     {
       "name": "Landry Shamet",
-      "rank": 355,
-      "age": 29.7,
+      "rank": 275,
+      "age": 29.8,
       "team": "NY",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": null
     },
     {
       "name": "Cam Thomas",
-      "rank": 356,
-      "age": 25.1,
-      "team": "MIL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Jordan Goodwin",
-      "rank": 357,
-      "age": 28.1,
-      "team": "PHO",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Isaac Okoro",
-      "rank": 358,
-      "age": 25.8,
-      "team": "CHI",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Bronny James",
-      "rank": 359,
-      "age": 22.1,
-      "team": "LAL",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Kris Dunn",
-      "rank": 360,
-      "age": 32.7,
-      "team": "LAC",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Tyler Kolek",
-      "rank": 361,
-      "age": 25.7,
-      "team": "NY",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Tyus Jones",
-      "rank": 362,
-      "age": 30.5,
-      "team": "DEN",
-      "pos": "PG"
-    },
-    {
-      "name": "Bruce Brown",
-      "rank": 363,
-      "age": 30.3,
-      "team": "NY",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Lonzo Ball",
-      "rank": 364,
-      "age": 29.1,
-      "team": "UTA",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Tre Jones",
-      "rank": 365,
-      "age": 26.9,
-      "team": "CHI",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Micah Peavy",
-      "rank": 366,
-      "age": 25.3,
-      "team": "OKC",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "AJ Green",
-      "rank": 367,
-      "age": 27.2,
-      "team": "MIL",
-      "pos": "PG/SG/SF"
-    },
-    {
-      "name": "RayJ Dennis",
-      "rank": 368,
-      "age": 25.7,
-      "team": "ATL",
-      "pos": "PG"
-    },
-    {
-      "name": "Guerschon Yabusele",
-      "rank": 369,
-      "age": 30.9,
-      "team": "CHI",
-      "pos": "PF/C"
-    },
-    {
-      "name": "T.J. McConnell",
-      "rank": 370,
-      "age": 34.7,
-      "team": "IND",
-      "pos": "PG"
-    },
-    {
-      "name": "Patrick Williams",
-      "rank": 371,
+      "rank": 276,
       "age": 25.2,
-      "team": "CHI",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Dominick Barlow",
-      "rank": 372,
-      "age": 23.5,
-      "team": "PHI",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Tyrese Martin",
-      "rank": 373,
-      "age": 27.7,
-      "team": "PHI",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Javon Small",
-      "rank": 374,
-      "age": 23.9,
-      "team": "MEM",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "Will Richard",
-      "rank": 375,
-      "age": 23.9,
-      "team": "GS",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Corey Kispert",
-      "rank": 376,
-      "age": 27.7,
-      "team": "ATL",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Jaden Hardy",
-      "rank": 377,
-      "age": 24.4,
-      "team": "LAL",
-      "pos": "PG/SG/SF"
-    },
-    {
-      "name": "Ben Saraf",
-      "rank": 378,
-      "age": 20.6,
-      "team": "BKN",
-      "pos": "SG"
-    },
-    {
-      "name": "Sam Hauser",
-      "rank": 379,
-      "age": 29.0,
-      "team": "BOS",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Buddy Hield",
-      "rank": 380,
-      "age": 33.9,
-      "team": "CHI",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Ron Harper Jr.",
-      "rank": 381,
-      "age": 26.6,
-      "team": "BOS",
-      "pos": "SF"
-    },
-    {
-      "name": "Tre Mann",
-      "rank": 382,
-      "age": 25.8,
-      "team": "WAS",
-      "pos": "PG/SG"
-    },
-    {
-      "name": "V\u00edt Krejc\u00ed",
-      "rank": 383,
-      "age": 26.4,
-      "team": "POR",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Tim Hardaway Jr.",
-      "rank": 384,
-      "age": 34.7,
-      "team": "MIA",
-      "pos": "SG/SF"
-    },
-    {
-      "name": "Haywood Highsmith",
-      "rank": 385,
-      "age": 30.0,
-      "team": "PHO",
-      "pos": "SF/PF"
-    },
-    {
-      "name": "Mouhamed Gueye",
-      "rank": 386,
-      "age": 24.0,
-      "team": "ATL",
-      "pos": "PF/C"
-    },
-    {
-      "name": "Trendon Watford",
-      "rank": 387,
-      "age": 26.0,
-      "team": "NO",
-      "pos": "PF"
-    },
-    {
-      "name": "Jonathan Isaac",
-      "rank": 388,
-      "age": 29.1,
-      "team": "ORL",
-      "pos": "PF/C"
+      "team": "UTA",
+      "pos": "PG/SG",
+      "keeper_value": 1001
     },
     {
       "name": "Matisse Thybulle",
-      "rank": 389,
-      "age": 29.7,
+      "rank": 277,
+      "age": 29.8,
       "team": "LAL",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": 618
+    },
+    {
+      "name": "Sam Hauser",
+      "rank": 278,
+      "age": 29.1,
+      "team": "BOS",
+      "pos": "SF/PF",
+      "keeper_value": 1033
+    },
+    {
+      "name": "Buddy Hield",
+      "rank": 279,
+      "age": 34.0,
+      "team": "CHI",
+      "pos": "SG/SF",
+      "keeper_value": 804
+    },
+    {
+      "name": "Jordan Goodwin",
+      "rank": 280,
+      "age": 28.2,
+      "team": "PHO",
+      "pos": "PG/SG",
+      "keeper_value": 560
+    },
+    {
+      "name": "Klay Thompson",
+      "rank": 281,
+      "age": 36.9,
+      "team": "MIA",
+      "pos": "SG/SF",
+      "keeper_value": 685
+    },
+    {
+      "name": "GG Jackson II",
+      "rank": 282,
+      "age": 22.0,
+      "team": "MEM",
+      "pos": "SF/PF/C",
+      "keeper_value": 987
+    },
+    {
+      "name": "Henri Veesaar",
+      "rank": 283,
+      "age": 22.8,
+      "team": "ATL",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Derrick Jones Jr.",
+      "rank": 284,
+      "age": 29.9,
+      "team": "LAC",
+      "pos": "SF/PF",
+      "keeper_value": 768
+    },
+    {
+      "name": "Baba Miller",
+      "rank": 285,
+      "age": 22.9,
+      "team": "LAC",
+      "pos": "PF",
+      "keeper_value": 997
+    },
+    {
+      "name": "Richie Saunders",
+      "rank": 286,
+      "age": 25.3,
+      "team": "MEM",
+      "pos": "SG",
+      "keeper_value": 995
+    },
+    {
+      "name": "Jaron Pierre Jr.",
+      "rank": 287,
+      "age": 24.5,
+      "team": "NO",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Tyler Bilodeau",
+      "rank": 288,
+      "age": 22.7,
+      "team": "BKN",
+      "pos": "PF",
+      "keeper_value": 991
+    },
+    {
+      "name": "Ryan Dunn",
+      "rank": 289,
+      "age": 24.0,
+      "team": "PHO",
+      "pos": "SF/PF",
+      "keeper_value": 940
+    },
+    {
+      "name": "Miles McBride",
+      "rank": 290,
+      "age": 26.3,
+      "team": "NY",
+      "pos": "PG/SG",
+      "keeper_value": 999
+    },
+    {
+      "name": "Cody Williams",
+      "rank": 291,
+      "age": 22.1,
+      "team": "MIN",
+      "pos": "SG/SF",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Josh Minott",
+      "rank": 292,
+      "age": 24.1,
+      "team": "BKN",
+      "pos": "SF/PF",
+      "keeper_value": 649
+    },
+    {
+      "name": "Justin Champagnie",
+      "rank": 293,
+      "age": 25.5,
+      "team": "WAS",
+      "pos": "SF/PF",
+      "keeper_value": 1100
+    },
+    {
+      "name": "Luke Kornet",
+      "rank": 294,
+      "age": 31.5,
+      "team": "SA",
+      "pos": "C",
+      "keeper_value": 905
+    },
+    {
+      "name": "Keldon Johnson",
+      "rank": 295,
+      "age": 27.2,
+      "team": "SA",
+      "pos": "SF/PF",
+      "keeper_value": 921
+    },
+    {
+      "name": "Scotty Pippen Jr.",
+      "rank": 296,
+      "age": 26.1,
+      "team": "MEM",
+      "pos": "PG",
+      "keeper_value": 1117
+    },
+    {
+      "name": "Noa Essengue",
+      "rank": 297,
+      "age": 20.0,
+      "team": "CHI",
+      "pos": "PF",
+      "keeper_value": 1002
+    },
+    {
+      "name": "Julian Champagnie",
+      "rank": 298,
+      "age": 25.5,
+      "team": "SA",
+      "pos": "SF/PF",
+      "keeper_value": 711
+    },
+    {
+      "name": "Sam Merrill",
+      "rank": 299,
+      "age": 30.6,
+      "team": "CLE",
+      "pos": "SG/SF",
+      "keeper_value": 835
+    },
+    {
+      "name": "Tarris Reed Jr.",
+      "rank": 300,
+      "age": 23.4,
+      "team": "SA",
+      "pos": "C",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Isaiah Evans",
+      "rank": 301,
+      "age": 21.1,
+      "team": "MIN",
+      "pos": "SG",
+      "keeper_value": 1028
+    },
+    {
+      "name": "Kobe Sanders",
+      "rank": 302,
+      "age": 24.6,
+      "team": "LAC",
+      "pos": "SG/SF",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Devin Carter",
+      "rank": 303,
+      "age": 24.8,
+      "team": "BOS",
+      "pos": "PG/SG",
+      "keeper_value": 985
+    },
+    {
+      "name": "Jake LaRavia",
+      "rank": 304,
+      "age": 25.1,
+      "team": "LAL",
+      "pos": "SF/PF",
+      "keeper_value": 818
+    },
+    {
+      "name": "Izaiyah Nelson",
+      "rank": 305,
+      "age": 23.2,
+      "team": "ORL",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Koa Peat",
+      "rank": 306,
+      "age": 19.9,
+      "team": "PHO",
+      "pos": "PF",
+      "keeper_value": 1008
+    },
+    {
+      "name": "Bruce Thornton",
+      "rank": 307,
+      "age": 23.3,
+      "team": "HOU",
+      "pos": "PG",
+      "keeper_value": 1001
+    },
+    {
+      "name": "D'Angelo Russell",
+      "rank": 308,
+      "age": 30.8,
+      "team": "MEM",
+      "pos": "PG/SG",
+      "keeper_value": 970
+    },
+    {
+      "name": "Bradley Beal",
+      "rank": 309,
+      "age": 33.5,
+      "team": "LAC",
+      "pos": "SG/SF",
+      "keeper_value": 995
+    },
+    {
+      "name": "Goga Bitadze",
+      "rank": 310,
+      "age": 27.4,
+      "team": "ORL",
+      "pos": "C",
+      "keeper_value": 702
+    },
+    {
+      "name": "Gradey Dick",
+      "rank": 311,
+      "age": 23.1,
+      "team": "LAC",
+      "pos": "SG/SF",
+      "keeper_value": 1018
+    },
+    {
+      "name": "Jordan Walsh",
+      "rank": 312,
+      "age": 22.8,
+      "team": "BOS",
+      "pos": "SF/PF",
+      "keeper_value": 892
+    },
+    {
+      "name": "Luke Kennard",
+      "rank": 313,
+      "age": 30.5,
+      "team": "PHO",
+      "pos": "SG/SF",
+      "keeper_value": 982
+    },
+    {
+      "name": "Jordan Miller",
+      "rank": 314,
+      "age": 26.9,
+      "team": "LAC",
+      "pos": "SG/SF",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Drake Powell",
+      "rank": 315,
+      "age": 21.3,
+      "team": "BKN",
+      "pos": "PG/SG",
+      "keeper_value": 1014
+    },
+    {
+      "name": "Brandon Williams",
+      "rank": 316,
+      "age": 27.1,
+      "team": "GS",
+      "pos": "PG",
+      "keeper_value": 1005
+    },
+    {
+      "name": "Moussa Cisse",
+      "rank": 317,
+      "age": null,
+      "team": "DAL",
+      "pos": "C",
+      "keeper_value": 998
+    },
+    {
+      "name": "Ryan Nembhard",
+      "rank": 318,
+      "age": 23.8,
+      "team": "DEN",
+      "pos": "PG",
+      "keeper_value": 1003
+    },
+    {
+      "name": "2027 Draft (Pick 45-60)",
+      "rank": 319,
+      "age": null,
+      "team": "DRA",
+      "pos": null,
+      "keeper_value": 990
+    },
+    {
+      "name": "Sion James",
+      "rank": 320,
+      "age": 24.1,
+      "team": "CHA",
+      "pos": "SG/SF",
+      "keeper_value": 987
+    },
+    {
+      "name": "Walter Clayton Jr.",
+      "rank": 321,
+      "age": 23.8,
+      "team": "DAL",
+      "pos": "PG/SG",
+      "keeper_value": 1005
+    },
+    {
+      "name": "Alex Caruso",
+      "rank": 322,
+      "age": 32.8,
+      "team": "OKC",
+      "pos": "SG/SF",
+      "keeper_value": 824
+    },
+    {
+      "name": "Kyle Kuzma",
+      "rank": 323,
+      "age": 31.4,
+      "team": "MIL",
+      "pos": "SF/PF",
+      "keeper_value": 959
+    },
+    {
+      "name": "Luguentz Dort",
+      "rank": 324,
+      "age": 27.7,
+      "team": "ATL",
+      "pos": "SG/SF",
+      "keeper_value": 943
+    },
+    {
+      "name": "Micah Peavy",
+      "rank": 325,
+      "age": 25.4,
+      "team": "OKC",
+      "pos": "SF/PF",
+      "keeper_value": 1014
+    },
+    {
+      "name": "Bobby Portis",
+      "rank": 326,
+      "age": 31.9,
+      "team": "MIA",
+      "pos": "PF/C",
+      "keeper_value": 930
+    },
+    {
+      "name": "Adem Bona",
+      "rank": 327,
+      "age": 23.8,
+      "team": "PHI",
+      "pos": "C",
+      "keeper_value": 992
+    },
+    {
+      "name": "Moses Moody",
+      "rank": 328,
+      "age": 24.6,
+      "team": "GS",
+      "pos": "SG/SF/PF",
+      "keeper_value": 987
+    },
+    {
+      "name": "Pat Spencer",
+      "rank": 329,
+      "age": 30.5,
+      "team": "PHO",
+      "pos": "PG/SG",
+      "keeper_value": 1004
+    },
+    {
+      "name": "Bones Hyland",
+      "rank": 330,
+      "age": 26.3,
+      "team": "MIN",
+      "pos": "PG/SG",
+      "keeper_value": 734
+    },
+    {
+      "name": "Grant Williams",
+      "rank": 331,
+      "age": 28.1,
+      "team": "CHA",
+      "pos": "PF/C",
+      "keeper_value": 718
+    },
+    {
+      "name": "Andre Drummond",
+      "rank": 332,
+      "age": 33.4,
+      "team": "NY",
+      "pos": "C",
+      "keeper_value": 816
+    },
+    {
+      "name": "Dennis Schr\u00f6der",
+      "rank": 333,
+      "age": 33.3,
+      "team": "CHA",
+      "pos": "PG/SG",
+      "keeper_value": 676
+    },
+    {
+      "name": "Spencer Jones",
+      "rank": 334,
+      "age": 25.5,
+      "team": "DEN",
+      "pos": "SF/PF",
+      "keeper_value": 1005
+    },
+    {
+      "name": "Marcus Smart",
+      "rank": 335,
+      "age": 32.8,
+      "team": "HOU",
+      "pos": "PG/SG",
+      "keeper_value": 776
+    },
+    {
+      "name": "Julian Strawther",
+      "rank": 336,
+      "age": 24.7,
+      "team": "DEN",
+      "pos": "SG/SF",
+      "keeper_value": 802
+    },
+    {
+      "name": "Rob Dillingham",
+      "rank": 337,
+      "age": 22.0,
+      "team": "CHI",
+      "pos": "PG/SG",
+      "keeper_value": 994
+    },
+    {
+      "name": "Zach Collins",
+      "rank": 338,
+      "age": 29.1,
+      "team": "CHI",
+      "pos": "C",
+      "keeper_value": 872
+    },
+    {
+      "name": "Johnny Furphy",
+      "rank": 339,
+      "age": 22.1,
+      "team": "IND",
+      "pos": "SG/SF",
+      "keeper_value": 940
+    },
+    {
+      "name": "Quinten Post",
+      "rank": 340,
+      "age": 26.8,
+      "team": "MEM",
+      "pos": "C",
+      "keeper_value": 922
+    },
+    {
+      "name": "Gary Trent Jr.",
+      "rank": 341,
+      "age": 27.9,
+      "team": "MIL",
+      "pos": "SG/SF",
+      "keeper_value": 938
+    },
+    {
+      "name": "Marcus Sasser",
+      "rank": 342,
+      "age": 26.3,
+      "team": "DAL",
+      "pos": "PG",
+      "keeper_value": 876
+    },
+    {
+      "name": "Precious Achiuwa",
+      "rank": 343,
+      "age": 27.3,
+      "team": "SAC",
+      "pos": "PF/C",
+      "keeper_value": 802
+    },
+    {
+      "name": "Harrison Barnes",
+      "rank": 344,
+      "age": 34.6,
+      "team": "SA",
+      "pos": "PF",
+      "keeper_value": 597
+    },
+    {
+      "name": "Marvin Bagley III",
+      "rank": 345,
+      "age": 27.8,
+      "team": "DEN",
+      "pos": "PF/C",
+      "keeper_value": 734
+    },
+    {
+      "name": "Baylor Scheierman",
+      "rank": 346,
+      "age": 26.3,
+      "team": "BOS",
+      "pos": "SG/SF",
+      "keeper_value": 965
+    },
+    {
+      "name": "Moritz Wagner",
+      "rank": 347,
+      "age": 29.7,
+      "team": "BKN",
+      "pos": "C",
+      "keeper_value": 713
+    },
+    {
+      "name": "Cameron Payne",
+      "rank": 348,
+      "age": 32.4,
+      "team": "PHI",
+      "pos": "PG/SG",
+      "keeper_value": 862
+    },
+    {
+      "name": "Royce O'Neale",
+      "rank": 349,
+      "age": 33.6,
+      "team": "CHA",
+      "pos": "SF/PF",
+      "keeper_value": 608
+    },
+    {
+      "name": "Killian Hayes",
+      "rank": 350,
+      "age": 25.4,
+      "team": "SAC",
+      "pos": "PG/SG",
+      "keeper_value": 586
+    },
+    {
+      "name": "Caleb Love",
+      "rank": 351,
+      "age": 25.3,
+      "team": "PHI",
+      "pos": "PG/SG",
+      "keeper_value": null
+    },
+    {
+      "name": "Khris Middleton",
+      "rank": 352,
+      "age": 35.4,
+      "team": "WAS",
+      "pos": "SF/PF",
+      "keeper_value": 869
+    },
+    {
+      "name": "Jeremy Sochan",
+      "rank": 353,
+      "age": 23.6,
+      "team": "POR",
+      "pos": "PF/C",
+      "keeper_value": 961
+    },
+    {
+      "name": "DaRon Holmes II",
+      "rank": 354,
+      "age": 24.4,
+      "team": "DEN",
+      "pos": "PF/C",
+      "keeper_value": 994
+    },
+    {
+      "name": "Nikola Topic",
+      "rank": 355,
+      "age": 21.4,
+      "team": "OKC",
+      "pos": "PG",
+      "keeper_value": 1012
+    },
+    {
+      "name": "Vince Williams Jr.",
+      "rank": 356,
+      "age": 26.3,
+      "team": "UTA",
+      "pos": "PG/SG",
+      "keeper_value": 975
+    },
+    {
+      "name": "Jose Alvarado",
+      "rank": 357,
+      "age": 28.7,
+      "team": "NY",
+      "pos": "PG",
+      "keeper_value": 603
+    },
+    {
+      "name": "Nae'Qwan Tomlin",
+      "rank": 358,
+      "age": 26.0,
+      "team": "CLE",
+      "pos": "SF/PF",
+      "keeper_value": null
+    },
+    {
+      "name": "Ben Sheppard",
+      "rank": 359,
+      "age": 25.5,
+      "team": "IND",
+      "pos": "SG/SF",
+      "keeper_value": 721
+    },
+    {
+      "name": "Brook Lopez",
+      "rank": 360,
+      "age": 38.7,
+      "team": "LAC",
+      "pos": "C",
+      "keeper_value": 751
+    },
+    {
+      "name": "Steven Adams",
+      "rank": 361,
+      "age": 33.4,
+      "team": "HOU",
+      "pos": "C",
+      "keeper_value": 691
+    },
+    {
+      "name": "Jase Richardson",
+      "rank": 362,
+      "age": 21.2,
+      "team": "ORL",
+      "pos": "PG/SG",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Dean Wade",
+      "rank": 363,
+      "age": 30.1,
+      "team": "PHI",
+      "pos": "SF/PF",
+      "keeper_value": 871
+    },
+    {
+      "name": "Isaac Okoro",
+      "rank": 364,
+      "age": 25.9,
+      "team": "CHI",
+      "pos": "SG/SF",
+      "keeper_value": 778
+    },
+    {
+      "name": "Bronny James",
+      "rank": 365,
+      "age": 22.2,
+      "team": "LAL",
+      "pos": "PG/SG",
+      "keeper_value": 819
+    },
+    {
+      "name": "Kris Dunn",
+      "rank": 366,
+      "age": 32.8,
+      "team": "LAC",
+      "pos": "PG/SG",
+      "keeper_value": 590
+    },
+    {
+      "name": "Tyler Kolek",
+      "rank": 367,
+      "age": 25.8,
+      "team": "NY",
+      "pos": "PG/SG",
+      "keeper_value": 945
+    },
+    {
+      "name": "Tyus Jones",
+      "rank": 368,
+      "age": 30.6,
+      "team": "DEN",
+      "pos": "PG",
+      "keeper_value": 906
+    },
+    {
+      "name": "Bruce Brown",
+      "rank": 369,
+      "age": 30.4,
+      "team": "NY",
+      "pos": "PG/SG",
+      "keeper_value": 779
+    },
+    {
+      "name": "Lonzo Ball",
+      "rank": 370,
+      "age": 29.2,
+      "team": "UTA",
+      "pos": "PG/SG",
+      "keeper_value": 951
+    },
+    {
+      "name": "Tre Jones",
+      "rank": 371,
+      "age": 27.0,
+      "team": "CHI",
+      "pos": "PG/SG",
+      "keeper_value": 977
+    },
+    {
+      "name": "AJ Green",
+      "rank": 372,
+      "age": 27.3,
+      "team": "MIL",
+      "pos": "PG/SG/SF",
+      "keeper_value": 579
+    },
+    {
+      "name": "RayJ Dennis",
+      "rank": 373,
+      "age": 25.7,
+      "team": "ATL",
+      "pos": "PG",
+      "keeper_value": 986
+    },
+    {
+      "name": "Guerschon Yabusele",
+      "rank": 374,
+      "age": 31.0,
+      "team": "CHI",
+      "pos": "PF/C",
+      "keeper_value": 964
+    },
+    {
+      "name": "T.J. McConnell",
+      "rank": 375,
+      "age": 34.8,
+      "team": "IND",
+      "pos": "PG",
+      "keeper_value": 610
+    },
+    {
+      "name": "Patrick Williams",
+      "rank": 376,
+      "age": 25.3,
+      "team": "CHI",
+      "pos": "SF/PF",
+      "keeper_value": 998
+    },
+    {
+      "name": "Dominick Barlow",
+      "rank": 377,
+      "age": 23.6,
+      "team": "PHI",
+      "pos": "PF/C",
+      "keeper_value": 851
+    },
+    {
+      "name": "Tyrese Martin",
+      "rank": 378,
+      "age": 27.8,
+      "team": "PHI",
+      "pos": "SG/SF",
+      "keeper_value": 997
+    },
+    {
+      "name": "Javon Small",
+      "rank": 379,
+      "age": 24.0,
+      "team": "MEM",
+      "pos": "PG/SG",
+      "keeper_value": 1004
+    },
+    {
+      "name": "Will Richard",
+      "rank": 380,
+      "age": 24.0,
+      "team": "GS",
+      "pos": "SG/SF",
+      "keeper_value": null
+    },
+    {
+      "name": "Corey Kispert",
+      "rank": 381,
+      "age": 27.8,
+      "team": "ATL",
+      "pos": "SG/SF",
+      "keeper_value": 888
+    },
+    {
+      "name": "Jaden Hardy",
+      "rank": 382,
+      "age": 24.5,
+      "team": "LAL",
+      "pos": "PG/SG/SF",
+      "keeper_value": 843
+    },
+    {
+      "name": "Ben Saraf",
+      "rank": 383,
+      "age": 20.7,
+      "team": "BKN",
+      "pos": "SG",
+      "keeper_value": 986
+    },
+    {
+      "name": "Ron Harper Jr.",
+      "rank": 384,
+      "age": 26.7,
+      "team": "BOS",
+      "pos": "SF",
+      "keeper_value": 998
+    },
+    {
+      "name": "Tre Mann",
+      "rank": 385,
+      "age": 25.9,
+      "team": "WAS",
+      "pos": "PG/SG",
+      "keeper_value": 939
+    },
+    {
+      "name": "V\u00edt Krejc\u00ed",
+      "rank": 386,
+      "age": 26.5,
+      "team": "POR",
+      "pos": "SG/SF",
+      "keeper_value": 947
+    },
+    {
+      "name": "Tim Hardaway Jr.",
+      "rank": 387,
+      "age": 34.8,
+      "team": "MIA",
+      "pos": "SG/SF",
+      "keeper_value": 575
+    },
+    {
+      "name": "Haywood Highsmith",
+      "rank": 388,
+      "age": 30.1,
+      "team": "PHO",
+      "pos": "SF/PF",
+      "keeper_value": 572
+    },
+    {
+      "name": "Mouhamed Gueye",
+      "rank": 389,
+      "age": 24.1,
+      "team": "ATL",
+      "pos": "PF/C",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Trendon Watford",
+      "rank": 390,
+      "age": 26.1,
+      "team": "NO",
+      "pos": "PF",
+      "keeper_value": 965
+    },
+    {
+      "name": "Jonathan Isaac",
+      "rank": 391,
+      "age": 29.2,
+      "team": "ORL",
+      "pos": "PF/C",
+      "keeper_value": 882
     },
     {
       "name": "Jordan Hawkins",
-      "rank": 390,
-      "age": 24.6,
+      "rank": 392,
+      "age": 24.7,
       "team": "CHI",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": 1002
     },
     {
       "name": "Asa Newell",
-      "rank": 391,
-      "age": 21.1,
+      "rank": 393,
+      "age": 21.2,
       "team": "ATL",
-      "pos": "PF/C"
+      "pos": "PF/C",
+      "keeper_value": 1003
     },
     {
       "name": "Jordan Clarkson",
-      "rank": 392,
-      "age": 34.5,
+      "rank": 394,
+      "age": 34.6,
       "team": "NY",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": 820
     },
     {
       "name": "Dariq Whitehead",
-      "rank": 393,
-      "age": 22.3,
+      "rank": 395,
+      "age": 22.4,
       "team": "MEM",
-      "pos": "PF"
+      "pos": "PF",
+      "keeper_value": 763
     },
     {
       "name": "Olivier-Maxence Prosper",
-      "rank": 394,
-      "age": 24.4,
+      "rank": 396,
+      "age": 24.5,
       "team": "MEM",
-      "pos": "SF/PF/C"
+      "pos": "SF/PF/C",
+      "keeper_value": 577
     },
     {
       "name": "Jock Landale",
-      "rank": 395,
-      "age": 31.1,
+      "rank": 397,
+      "age": 31.2,
       "team": "ATL",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 590
     },
     {
       "name": "Tristan Vukcevic",
-      "rank": 396,
-      "age": 23.7,
+      "rank": 398,
+      "age": 23.8,
       "team": "WAS",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 1000
     },
     {
       "name": "Kris Murray",
-      "rank": 397,
-      "age": 26.3,
+      "rank": 399,
+      "age": 26.4,
       "team": "MEM",
-      "pos": "SG/SF"
+      "pos": "SG/SF",
+      "keeper_value": 705
     },
     {
       "name": "Cole Anthony",
-      "rank": 398,
-      "age": 26.5,
+      "rank": 400,
+      "age": 26.6,
       "team": "PHO",
-      "pos": "PG"
+      "pos": "PG",
+      "keeper_value": 958
     },
     {
       "name": "Luka Garza",
-      "rank": 399,
-      "age": 27.9,
+      "rank": 401,
+      "age": 28.0,
       "team": "BOS",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 838
     },
     {
       "name": "Trayce Jackson-Davis",
-      "rank": 400,
+      "rank": 402,
       "age": 26.8,
       "team": "TOR",
-      "pos": "C"
+      "pos": "C",
+      "keeper_value": 955
+    },
+    {
+      "name": "Josh Green",
+      "rank": 403,
+      "age": 26.1,
+      "team": "UTA",
+      "pos": "SG/SF",
+      "keeper_value": 935
+    },
+    {
+      "name": "Noah Penda",
+      "rank": 404,
+      "age": 22.0,
+      "team": "ORL",
+      "pos": "SF/PF",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Chaz Lanier",
+      "rank": 405,
+      "age": 25.0,
+      "team": "DET",
+      "pos": "SG",
+      "keeper_value": 976
+    },
+    {
+      "name": "Liam McNeeley",
+      "rank": 406,
+      "age": 21.2,
+      "team": "CHA",
+      "pos": "SF",
+      "keeper_value": 992
+    },
+    {
+      "name": "Thomas Bryant",
+      "rank": 407,
+      "age": 29.4,
+      "team": "CLE",
+      "pos": "C",
+      "keeper_value": 607
+    },
+    {
+      "name": "Chris Cenac Jr.",
+      "rank": 408,
+      "age": 19.9,
+      "team": "BOS",
+      "pos": "PF",
+      "keeper_value": 1032
+    },
+    {
+      "name": "Malique Lewis",
+      "rank": 409,
+      "age": 22.1,
+      "team": "MIL",
+      "pos": "PF",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Felix Okpara",
+      "rank": 410,
+      "age": 22.7,
+      "team": "WAS",
+      "pos": "PF",
+      "keeper_value": 990
+    },
+    {
+      "name": "Tobi Lawal",
+      "rank": 411,
+      "age": 23.7,
+      "team": "DAL",
+      "pos": "PF",
+      "keeper_value": 969
+    },
+    {
+      "name": "Michael Ajayi",
+      "rank": 412,
+      "age": 23.6,
+      "team": "CHA",
+      "pos": "SF",
+      "keeper_value": 945
+    },
+    {
+      "name": "Vsevolod Ishchenko",
+      "rank": 413,
+      "age": 21.9,
+      "team": "DAL",
+      "pos": "PG",
+      "keeper_value": 999
+    },
+    {
+      "name": "Dillon Mitchell",
+      "rank": 414,
+      "age": 23.2,
+      "team": "BOS",
+      "pos": "PF",
+      "keeper_value": 1009
+    },
+    {
+      "name": "Nick Boyd",
+      "rank": 415,
+      "age": 25.7,
+      "team": "GS",
+      "pos": "PG",
+      "keeper_value": 954
+    },
+    {
+      "name": "Tyler Nickel",
+      "rank": 416,
+      "age": 23.3,
+      "team": "NY",
+      "pos": "SF",
+      "keeper_value": 985
+    },
+    {
+      "name": "Jack Kayil",
+      "rank": 417,
+      "age": 20.9,
+      "team": "NY",
+      "pos": "SG",
+      "keeper_value": 993
+    },
+    {
+      "name": "Aaron Nkrumah",
+      "rank": 418,
+      "age": 25.1,
+      "team": "DEN",
+      "pos": "SG",
+      "keeper_value": 1002
+    },
+    {
+      "name": "Jonathan Mogbo",
+      "rank": 419,
+      "age": 25.2,
+      "team": "SAC",
+      "pos": "PF/C",
+      "keeper_value": 953
+    },
+    {
+      "name": "Bogdan Bogdanovic",
+      "rank": 420,
+      "age": 34.4,
+      "team": "HOU",
+      "pos": "PG/SG/SF",
+      "keeper_value": 919
+    },
+    {
+      "name": "Andre Jackson Jr.",
+      "rank": 421,
+      "age": 25.1,
+      "team": "TOR",
+      "pos": "SG/SF",
+      "keeper_value": 594
+    },
+    {
+      "name": "Alijah Martin",
+      "rank": 422,
+      "age": 25.0,
+      "team": "TOR",
+      "pos": "PG/SG",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Johni Broome",
+      "rank": 423,
+      "age": 24.4,
+      "team": "MIN",
+      "pos": "C",
+      "keeper_value": 1020
+    },
+    {
+      "name": "Adou Thiero",
+      "rank": 424,
+      "age": 22.6,
+      "team": "LAL",
+      "pos": "SF/PF",
+      "keeper_value": 972
+    },
+    {
+      "name": "Chaz Lanier",
+      "rank": 425,
+      "age": 25.0,
+      "team": "DET",
+      "pos": "SG",
+      "keeper_value": 976
+    },
+    {
+      "name": "Chris Youngblood",
+      "rank": 426,
+      "age": 24.9,
+      "team": "POR",
+      "pos": "SG",
+      "keeper_value": 999
+    },
+    {
+      "name": "Kelly Olynyk",
+      "rank": 427,
+      "age": 35.7,
+      "team": "SA",
+      "pos": "PF/C",
+      "keeper_value": 633
+    },
+    {
+      "name": "Koby Brea",
+      "rank": 428,
+      "age": 24.1,
+      "team": "PHO",
+      "pos": "SG",
+      "keeper_value": 953
+    },
+    {
+      "name": "Jarred Vanderbilt",
+      "rank": 429,
+      "age": 27.7,
+      "team": "LAL",
+      "pos": "PF/C",
+      "keeper_value": 687
+    },
+    {
+      "name": "Nick Richards",
+      "rank": 430,
+      "age": 29.1,
+      "team": "MIA",
+      "pos": "C",
+      "keeper_value": 871
+    },
+    {
+      "name": "Jonas Valanciunas",
+      "rank": 431,
+      "age": 34.6,
+      "team": "DEN",
+      "pos": "C",
+      "keeper_value": 789
+    },
+    {
+      "name": "Brandon Boston Jr",
+      "rank": 432,
+      "age": 25.1,
+      "team": "NO",
+      "pos": "SG",
+      "keeper_value": 987
+    },
+    {
+      "name": "Jalen Wilson",
+      "rank": 433,
+      "age": 26.1,
+      "team": "ATL",
+      "pos": "SF/PF",
+      "keeper_value": 975
+    },
+    {
+      "name": "AJ Johnson",
+      "rank": 434,
+      "age": 24.1,
+      "team": "NO",
+      "pos": "PG/SG",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Wendell Moore Jr.",
+      "rank": 435,
+      "age": 25.3,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 988
+    },
+    {
+      "name": "Nikola Djurisic",
+      "rank": 436,
+      "age": 22.8,
+      "team": "ATL",
+      "pos": "SF",
+      "keeper_value": 991
+    },
+    {
+      "name": "Jared Butler",
+      "rank": 437,
+      "age": 26.3,
+      "team": "PHO",
+      "pos": "PG/SG",
+      "keeper_value": 964
+    },
+    {
+      "name": "Ochai Agbaji",
+      "rank": 438,
+      "age": 26.7,
+      "team": "NY",
+      "pos": "SG/SF",
+      "keeper_value": 649
+    },
+    {
+      "name": "Jaden Ivey",
+      "rank": 439,
+      "age": 24.9,
+      "team": "CHI",
+      "pos": "PG/SG",
+      "keeper_value": 1003
+    },
+    {
+      "name": "Taurean Prince",
+      "rank": 440,
+      "age": 32.8,
+      "team": "DET",
+      "pos": "SF/PF",
+      "keeper_value": 848
+    },
+    {
+      "name": "Clint Capela",
+      "rank": 441,
+      "age": 32.6,
+      "team": "HOU",
+      "pos": "C",
+      "keeper_value": 978
+    },
+    {
+      "name": "Bol Bol",
+      "rank": 442,
+      "age": 27.1,
+      "team": "PHO",
+      "pos": "PF/C",
+      "keeper_value": 577
+    },
+    {
+      "name": "Tidjane Salaun",
+      "rank": 443,
+      "age": 21.4,
+      "team": "CHA",
+      "pos": "PF/C",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Caleb Martin",
+      "rank": 444,
+      "age": 31.2,
+      "team": "DAL",
+      "pos": "SF/PF",
+      "keeper_value": 825
+    },
+    {
+      "name": "Richaun Holmes",
+      "rank": 445,
+      "age": 33.2,
+      "team": "WAS",
+      "pos": "C",
+      "keeper_value": 573
+    },
+    {
+      "name": "Jett Howard",
+      "rank": 446,
+      "age": 23.3,
+      "team": "DAL",
+      "pos": "SG/SF",
+      "keeper_value": 681
+    },
+    {
+      "name": "Dalano Banton",
+      "rank": 447,
+      "age": 27.1,
+      "team": "BOS",
+      "pos": "PG/SG",
+      "keeper_value": 859
+    },
+    {
+      "name": "John Konchar",
+      "rank": 448,
+      "age": 30.8,
+      "team": "NY",
+      "pos": "SG/SF",
+      "keeper_value": 580
+    },
+    {
+      "name": "James Wiseman",
+      "rank": 449,
+      "age": 25.7,
+      "team": "NY",
+      "pos": "C",
+      "keeper_value": 749
+    },
+    {
+      "name": "Bobi Klintman",
+      "rank": 450,
+      "age": 23.8,
+      "team": "DET",
+      "pos": "PF",
+      "keeper_value": 918
+    },
+    {
+      "name": "Terance Mann",
+      "rank": 451,
+      "age": 30.2,
+      "team": "BKN",
+      "pos": "SG/SF",
+      "keeper_value": 788
+    },
+    {
+      "name": "Duop Reath",
+      "rank": 452,
+      "age": 30.5,
+      "team": "PHO",
+      "pos": "PF/C",
+      "keeper_value": 869
+    },
+    {
+      "name": "Maxi Kleber",
+      "rank": 453,
+      "age": 34.9,
+      "team": "LAL",
+      "pos": "PF/C",
+      "keeper_value": 583
+    },
+    {
+      "name": "Georges Niang",
+      "rank": 454,
+      "age": 33.5,
+      "team": "GS",
+      "pos": "PF",
+      "keeper_value": 840
+    },
+    {
+      "name": "Keon Johnson",
+      "rank": 455,
+      "age": 24.8,
+      "team": "BKN",
+      "pos": "PG/SG",
+      "keeper_value": 956
+    },
+    {
+      "name": "Ariel Hukporti",
+      "rank": 456,
+      "age": 24.7,
+      "team": "PHI",
+      "pos": "C",
+      "keeper_value": 878
+    },
+    {
+      "name": "Spencer Dinwiddie",
+      "rank": 457,
+      "age": 33.7,
+      "team": "CHA",
+      "pos": "PG/SG",
+      "keeper_value": 599
+    },
+    {
+      "name": "Malaki Branham",
+      "rank": 458,
+      "age": 23.6,
+      "team": "ORL",
+      "pos": "SG/SF",
+      "keeper_value": 675
+    },
+    {
+      "name": "Dante Exum",
+      "rank": 459,
+      "age": 31.5,
+      "team": "WAS",
+      "pos": "PG/SG",
+      "keeper_value": 583
+    },
+    {
+      "name": "Eric Gordon",
+      "rank": 460,
+      "age": 38.0,
+      "team": "MEM",
+      "pos": "SG/SF",
+      "keeper_value": 598
+    },
+    {
+      "name": "Kentavious Caldwell-Pope",
+      "rank": 461,
+      "age": 33.9,
+      "team": "PHI",
+      "pos": "SG/SF",
+      "keeper_value": 703
+    },
+    {
+      "name": "Markelle Fultz",
+      "rank": 462,
+      "age": 28.6,
+      "team": "SAC",
+      "pos": "PG/SG",
+      "keeper_value": 794
+    },
+    {
+      "name": "Jabari Walker",
+      "rank": 463,
+      "age": 24.4,
+      "team": "PHI",
+      "pos": "PF",
+      "keeper_value": 884
+    },
+    {
+      "name": "Craig Porter Jr.",
+      "rank": 464,
+      "age": 26.8,
+      "team": "CLE",
+      "pos": "PG/SG",
+      "keeper_value": 970
+    },
+    {
+      "name": "Tosan Evbuomwan",
+      "rank": 465,
+      "age": 25.9,
+      "team": "CHA",
+      "pos": "SF/PF",
+      "keeper_value": 1005
+    },
+    {
+      "name": "MarJon Beauchamp",
+      "rank": 466,
+      "age": 26.2,
+      "team": "PHI",
+      "pos": "SG/SF",
+      "keeper_value": 569
+    },
+    {
+      "name": "Larry Nance Jr.",
+      "rank": 467,
+      "age": 34.0,
+      "team": "IND",
+      "pos": "PF/C",
+      "keeper_value": 596
+    },
+    {
+      "name": "Caleb Houstan",
+      "rank": 468,
+      "age": 24.0,
+      "team": "NO",
+      "pos": "SF",
+      "keeper_value": 638
+    },
+    {
+      "name": "Jeremiah Robinson-Earl",
+      "rank": 469,
+      "age": 26.1,
+      "team": "IND",
+      "pos": "PF",
+      "keeper_value": 878
+    },
+    {
+      "name": "Pacome Dadiet",
+      "rank": 470,
+      "age": 21.4,
+      "team": "NY",
+      "pos": "SG/SF",
+      "keeper_value": 911
+    },
+    {
+      "name": "Jesse Edwards",
+      "rank": 471,
+      "age": 26.8,
+      "team": "MIN",
+      "pos": "C",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Alec Burks",
+      "rank": 472,
+      "age": 35.4,
+      "team": "MIA",
+      "pos": "SG/SF",
+      "keeper_value": 552
+    },
+    {
+      "name": "Johnny Juzang",
+      "rank": 473,
+      "age": 25.8,
+      "team": "MIN",
+      "pos": "SG/SF",
+      "keeper_value": 864
+    },
+    {
+      "name": "Trey Jemison",
+      "rank": 474,
+      "age": 27.1,
+      "team": "TOR",
+      "pos": "PF/C",
+      "keeper_value": 857
+    },
+    {
+      "name": "Trevelin Queen",
+      "rank": 475,
+      "age": 29.8,
+      "team": "ORL",
+      "pos": "SG/SF",
+      "keeper_value": 993
+    },
+    {
+      "name": "Tolu Smith",
+      "rank": 477,
+      "age": 26.4,
+      "team": "DET",
+      "pos": null,
+      "keeper_value": 1010
+    },
+    {
+      "name": "Javonte Green",
+      "rank": 478,
+      "age": 33.4,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Pete Nance",
+      "rank": 479,
+      "age": 26.9,
+      "team": "MIL",
+      "pos": "SF/PF",
+      "keeper_value": 1005
+    },
+    {
+      "name": "Mac McClung",
+      "rank": 480,
+      "age": 26.0,
+      "team": "CHI",
+      "pos": "PG/SG",
+      "keeper_value": 991
+    },
+    {
+      "name": "Tony Bradley",
+      "rank": 481,
+      "age": 29.0,
+      "team": "UTA",
+      "pos": "C",
+      "keeper_value": null
+    },
+    {
+      "name": "Myron Gardner",
+      "rank": 482,
+      "age": 25.6,
+      "team": "MIA",
+      "pos": "SG/SF",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Luke Travers",
+      "rank": 483,
+      "age": 25.3,
+      "team": "CLE",
+      "pos": "SF",
+      "keeper_value": 982
+    },
+    {
+      "name": "Riley Minix",
+      "rank": 484,
+      "age": 26.3,
+      "team": "CLE",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Jamir Watkins",
+      "rank": 485,
+      "age": 25.5,
+      "team": "WAS",
+      "pos": "SG/SF",
+      "keeper_value": 998
+    },
+    {
+      "name": "Tyrese Proctor",
+      "rank": 486,
+      "age": 22.7,
+      "team": "CLE",
+      "pos": "PG/SG",
+      "keeper_value": 990
+    },
+    {
+      "name": "Elijah Harkless",
+      "rank": 487,
+      "age": 26.9,
+      "team": "DET",
+      "pos": "PG/SG",
+      "keeper_value": 984
+    },
+    {
+      "name": "Hunter Dickinson",
+      "rank": 488,
+      "age": 26.1,
+      "team": "NO",
+      "pos": null,
+      "keeper_value": 1007
+    },
+    {
+      "name": "Taelon Peter",
+      "rank": 489,
+      "age": 24.8,
+      "team": "SA",
+      "pos": null,
+      "keeper_value": 990
+    },
+    {
+      "name": "Amari Williams",
+      "rank": 490,
+      "age": 24.9,
+      "team": "BOS",
+      "pos": null,
+      "keeper_value": 990
+    },
+    {
+      "name": "Brooks Barnhizer",
+      "rank": 491,
+      "age": 24.8,
+      "team": "OKC",
+      "pos": null,
+      "keeper_value": 1006
+    },
+    {
+      "name": "Nigel Hayes",
+      "rank": 492,
+      "age": 32.0,
+      "team": "MIL",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Mark Sears",
+      "rank": 493,
+      "age": 24.9,
+      "team": "MIL",
+      "pos": null,
+      "keeper_value": 996
+    },
+    {
+      "name": "Chris Ma\u00f1on",
+      "rank": 494,
+      "age": 25.1,
+      "team": "LAL",
+      "pos": null,
+      "keeper_value": 1006
+    },
+    {
+      "name": "Miles Kelly",
+      "rank": 495,
+      "age": 23.9,
+      "team": "DAL",
+      "pos": null,
+      "keeper_value": 979
+    },
+    {
+      "name": "Hunter Sallis",
+      "rank": 496,
+      "age": 23.8,
+      "team": "PHI",
+      "pos": null,
+      "keeper_value": 992
+    },
+    {
+      "name": "Mohamed Diawara",
+      "rank": 497,
+      "age": 21.7,
+      "team": "NY",
+      "pos": "PF",
+      "keeper_value": 1009
+    },
+    {
+      "name": "Sharife Cooper",
+      "rank": 498,
+      "age": 25.5,
+      "team": "WAS",
+      "pos": "PG",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Tyson Etienne",
+      "rank": 499,
+      "age": 27.3,
+      "team": "BKN",
+      "pos": "PG",
+      "keeper_value": null
+    },
+    {
+      "name": "Jahmyl Telfort",
+      "rank": 500,
+      "age": null,
+      "team": "LAC",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Malik Beasley",
+      "rank": 501,
+      "age": 30.1,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 653
+    },
+    {
+      "name": "Daniel Theis",
+      "rank": 502,
+      "age": 34.7,
+      "team": "NO",
+      "pos": "C",
+      "keeper_value": 736
+    },
+    {
+      "name": "Chimezie Metu",
+      "rank": 503,
+      "age": 29.8,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 999
+    },
+    {
+      "name": "Gary Harris",
+      "rank": 504,
+      "age": 32.3,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 878
+    },
+    {
+      "name": "Trey Lyles",
+      "rank": 505,
+      "age": 31.1,
+      "team": "MIN",
+      "pos": "PF",
+      "keeper_value": 898
+    },
+    {
+      "name": "Reggie Jackson",
+      "rank": 506,
+      "age": 36.7,
+      "team": "PHI",
+      "pos": "PG/SG",
+      "keeper_value": 832
+    },
+    {
+      "name": "Chris Duarte",
+      "rank": 507,
+      "age": 29.5,
+      "team": "CHI",
+      "pos": "SG",
+      "keeper_value": 573
+    },
+    {
+      "name": "Juan Nunez",
+      "rank": 508,
+      "age": 22.6,
+      "team": "SA",
+      "pos": "PG",
+      "keeper_value": 854
+    },
+    {
+      "name": "PJ Hall",
+      "rank": 509,
+      "age": 24.8,
+      "team": "CHA",
+      "pos": "C",
+      "keeper_value": 886
+    },
+    {
+      "name": "Xavier Tillman Sr.",
+      "rank": 510,
+      "age": 28.0,
+      "team": "POR",
+      "pos": "PF/C",
+      "keeper_value": 574
+    },
+    {
+      "name": "Kobe Bufkin",
+      "rank": 511,
+      "age": 23.3,
+      "team": "UTA",
+      "pos": "PG/SG",
+      "keeper_value": 1000
+    },
+    {
+      "name": "KJ Simpson",
+      "rank": 512,
+      "age": 24.4,
+      "team": "DEN",
+      "pos": "PG/SG",
+      "keeper_value": 814
+    },
+    {
+      "name": "Kyle Anderson",
+      "rank": 513,
+      "age": 33.3,
+      "team": "TOR",
+      "pos": "SF/PF",
+      "keeper_value": 611
+    },
+    {
+      "name": "Kevon Looney",
+      "rank": 514,
+      "age": 30.9,
+      "team": "LAL",
+      "pos": "PF/C",
+      "keeper_value": 569
+    },
+    {
+      "name": "Jalen Hood-Schifino",
+      "rank": 515,
+      "age": 23.5,
+      "team": "PHI",
+      "pos": "SG/SF",
+      "keeper_value": 584
+    },
+    {
+      "name": "Dario Saric",
+      "rank": 516,
+      "age": 32.7,
+      "team": "DET",
+      "pos": "PF/C",
+      "keeper_value": 833
+    },
+    {
+      "name": "Nick Smith Jr.",
+      "rank": 517,
+      "age": 22.7,
+      "team": "LAL",
+      "pos": "PG/SG",
+      "keeper_value": 785
+    },
+    {
+      "name": "Jae'Sean Tate",
+      "rank": 518,
+      "age": 31.2,
+      "team": "HOU",
+      "pos": "SG/SF/PF",
+      "keeper_value": 577
+    },
+    {
+      "name": "Cam Christie",
+      "rank": 519,
+      "age": 21.4,
+      "team": "LAC",
+      "pos": "SG/SF",
+      "keeper_value": 1009
+    },
+    {
+      "name": "Talen Horton-Tucker",
+      "rank": 520,
+      "age": 26.1,
+      "team": "CHI",
+      "pos": "SG/SF",
+      "keeper_value": 629
+    },
+    {
+      "name": "Mike Conley",
+      "rank": 521,
+      "age": 39.2,
+      "team": "BOS",
+      "pos": "PG",
+      "keeper_value": 609
+    },
+    {
+      "name": "Al Horford",
+      "rank": 522,
+      "age": 40.6,
+      "team": "GS",
+      "pos": "PF/C",
+      "keeper_value": 594
+    },
+    {
+      "name": "Mo Bamba",
+      "rank": 523,
+      "age": 28.6,
+      "team": "UTA",
+      "pos": "C",
+      "keeper_value": 587
+    },
+    {
+      "name": "DeAndre Jordan",
+      "rank": 524,
+      "age": 38.4,
+      "team": "NO",
+      "pos": "C",
+      "keeper_value": 790
+    },
+    {
+      "name": "Svi Mykhailiuk",
+      "rank": 525,
+      "age": 29.5,
+      "team": "UTA",
+      "pos": "SG/SF",
+      "keeper_value": 991
+    },
+    {
+      "name": "Gary Payton II",
+      "rank": 526,
+      "age": 34.1,
+      "team": "GS",
+      "pos": "SG/SF",
+      "keeper_value": 564
+    },
+    {
+      "name": "Christian Koloko",
+      "rank": 527,
+      "age": 26.5,
+      "team": "NO",
+      "pos": "C",
+      "keeper_value": 999
+    },
+    {
+      "name": "Dorian Finney-Smith",
+      "rank": 528,
+      "age": 33.7,
+      "team": "ATL",
+      "pos": "SF/PF",
+      "keeper_value": 634
+    },
+    {
+      "name": "Tyler Smith",
+      "rank": 529,
+      "age": 22.2,
+      "team": "DAL",
+      "pos": "PF",
+      "keeper_value": 888
+    },
+    {
+      "name": "Trey Alexander",
+      "rank": 530,
+      "age": 24.7,
+      "team": "UTA",
+      "pos": "PG/SG",
+      "keeper_value": 972
+    },
+    {
+      "name": "Drew Eubanks",
+      "rank": 531,
+      "age": 29.9,
+      "team": "NY",
+      "pos": "C",
+      "keeper_value": 589
+    },
+    {
+      "name": "Emoni Bates",
+      "rank": 532,
+      "age": 22.9,
+      "team": "CLE",
+      "pos": "SG/SF",
+      "keeper_value": 571
+    },
+    {
+      "name": "Nicolas Batum",
+      "rank": 533,
+      "age": 38.0,
+      "team": "LAC",
+      "pos": "SF/PF",
+      "keeper_value": 869
+    },
+    {
+      "name": "Jamaree Bouyea",
+      "rank": 534,
+      "age": 27.5,
+      "team": "PHO",
+      "pos": "PG",
+      "keeper_value": 1002
+    },
+    {
+      "name": "Josh Richardson",
+      "rank": 535,
+      "age": 33.3,
+      "team": "MIA",
+      "pos": "PG/SG",
+      "keeper_value": 826
+    },
+    {
+      "name": "Cody Martin",
+      "rank": 536,
+      "age": 31.2,
+      "team": "IND",
+      "pos": "SG/SF",
+      "keeper_value": 879
+    },
+    {
+      "name": "Dillon Jones",
+      "rank": 537,
+      "age": 25.2,
+      "team": "NY",
+      "pos": "SF",
+      "keeper_value": 902
+    },
+    {
+      "name": "Bojan Bogdanovic",
+      "rank": 538,
+      "age": 37.7,
+      "team": "BKN",
+      "pos": "SF/PF",
+      "keeper_value": 585
+    },
+    {
+      "name": "Josh Okogie",
+      "rank": 539,
+      "age": 28.3,
+      "team": "UTA",
+      "pos": "SG/SF",
+      "keeper_value": 615
+    },
+    {
+      "name": "Jalen McDaniels",
+      "rank": 540,
+      "age": 28.9,
+      "team": "NO",
+      "pos": "SF/PF",
+      "keeper_value": 606
+    },
+    {
+      "name": "Devonte' Graham",
+      "rank": 541,
+      "age": 31.8,
+      "team": "POR",
+      "pos": "PG/SG",
+      "keeper_value": 899
+    },
+    {
+      "name": "Kai Jones",
+      "rank": 542,
+      "age": 25.9,
+      "team": "DAL",
+      "pos": "C",
+      "keeper_value": 870
+    },
+    {
+      "name": "Amir Coffey",
+      "rank": 543,
+      "age": 29.5,
+      "team": "PHO",
+      "pos": "SG/SF",
+      "keeper_value": 834
+    },
+    {
+      "name": "Christian Wood",
+      "rank": 544,
+      "age": 31.3,
+      "team": "LAL",
+      "pos": "PF/C",
+      "keeper_value": 589
+    },
+    {
+      "name": "Vasilije Micic",
+      "rank": 545,
+      "age": 33.0,
+      "team": "MIL",
+      "pos": "PG/SG",
+      "keeper_value": 628
+    },
+    {
+      "name": "Pat Connaughton",
+      "rank": 546,
+      "age": 34.0,
+      "team": "CHA",
+      "pos": "SG/SF",
+      "keeper_value": 586
+    },
+    {
+      "name": "Bryce McGowens",
+      "rank": 547,
+      "age": 24.1,
+      "team": "NO",
+      "pos": "SG/SF",
+      "keeper_value": 787
+    },
+    {
+      "name": "Seth Curry",
+      "rank": 548,
+      "age": 36.3,
+      "team": "GS",
+      "pos": "PG/SG",
+      "keeper_value": 888
+    },
+    {
+      "name": "Gabe Vincent",
+      "rank": 549,
+      "age": 30.5,
+      "team": "SAC",
+      "pos": "PG/SG",
+      "keeper_value": 577
+    },
+    {
+      "name": "Kevin McCullar Jr.",
+      "rank": 550,
+      "age": 25.8,
+      "team": "TOR",
+      "pos": "SF/PF",
+      "keeper_value": 973
+    },
+    {
+      "name": "David Roddy",
+      "rank": 551,
+      "age": 25.8,
+      "team": "DEN",
+      "pos": "SF/PF",
+      "keeper_value": 609
+    },
+    {
+      "name": "Bismack Biyombo",
+      "rank": 552,
+      "age": 34.3,
+      "team": "SA",
+      "pos": "C",
+      "keeper_value": 961
+    },
+    {
+      "name": "Doug McDermott",
+      "rank": 554,
+      "age": 35.0,
+      "team": "SAC",
+      "pos": "SF/PF",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Juan Toscano-Anderson",
+      "rank": 555,
+      "age": 33.7,
+      "team": "FA",
+      "pos": "SF",
+      "keeper_value": 997
+    },
+    {
+      "name": "Zeke Nnaji",
+      "rank": 556,
+      "age": 26.0,
+      "team": "DEN",
+      "pos": "PF/C",
+      "keeper_value": 878
+    },
+    {
+      "name": "Nerlens Noel",
+      "rank": 557,
+      "age": 32.7,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 934
+    },
+    {
+      "name": "Kenrich Williams",
+      "rank": 558,
+      "age": 32.1,
+      "team": "OKC",
+      "pos": "PF/C",
+      "keeper_value": 546
+    },
+    {
+      "name": "Dwight Powell",
+      "rank": 559,
+      "age": 35.4,
+      "team": "DAL",
+      "pos": "C",
+      "keeper_value": 872
+    },
+    {
+      "name": "Jevon Carter",
+      "rank": 560,
+      "age": 31.3,
+      "team": "ORL",
+      "pos": "PG/SG",
+      "keeper_value": 587
+    },
+    {
+      "name": "Enrique Freeman",
+      "rank": 561,
+      "age": 26.4,
+      "team": "MIN",
+      "pos": "PF",
+      "keeper_value": null
+    },
+    {
+      "name": "\u00d6mer Yurtseven",
+      "rank": 562,
+      "age": 28.5,
+      "team": "GS",
+      "pos": "C",
+      "keeper_value": 567
+    },
+    {
+      "name": "Jalen Slawson",
+      "rank": 563,
+      "age": 27.2,
+      "team": "IND",
+      "pos": "SF/PF",
+      "keeper_value": 578
+    },
+    {
+      "name": "Delon Wright",
+      "rank": 564,
+      "age": 34.7,
+      "team": "NY",
+      "pos": "PG/SG",
+      "keeper_value": 582
+    },
+    {
+      "name": "Blake Wesley",
+      "rank": 565,
+      "age": 23.8,
+      "team": "LAC",
+      "pos": "PG/SG",
+      "keeper_value": 873
+    },
+    {
+      "name": "Isaiah Livers",
+      "rank": 566,
+      "age": 28.4,
+      "team": "PHO",
+      "pos": "SF/PF",
+      "keeper_value": 577
+    },
+    {
+      "name": "Jaden Springer",
+      "rank": 567,
+      "age": 24.3,
+      "team": "NO",
+      "pos": "SG",
+      "keeper_value": 652
+    },
+    {
+      "name": "Jalen Bridges",
+      "rank": 568,
+      "age": 25.6,
+      "team": "PHO",
+      "pos": "SF",
+      "keeper_value": 992
+    },
+    {
+      "name": "Kenyon Martin Jr.",
+      "rank": 569,
+      "age": 26.0,
+      "team": "UTA",
+      "pos": "SF",
+      "keeper_value": 586
+    },
+    {
+      "name": "Simone Fontecchio",
+      "rank": 570,
+      "age": 31.1,
+      "team": "MIA",
+      "pos": "SF/PF",
+      "keeper_value": 558
+    },
+    {
+      "name": "Keshad Johnson",
+      "rank": 571,
+      "age": 25.5,
+      "team": "MIA",
+      "pos": "SF/PF",
+      "keeper_value": 990
+    },
+    {
+      "name": "Tristen Newton",
+      "rank": 572,
+      "age": 25.7,
+      "team": "HOU",
+      "pos": "SG/SF",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Johnny Davis",
+      "rank": 573,
+      "age": 24.8,
+      "team": "MEM",
+      "pos": "SG/SF",
+      "keeper_value": 604
+    },
+    {
+      "name": "David Jones",
+      "rank": 574,
+      "age": 25.1,
+      "team": "SA",
+      "pos": "SG",
+      "keeper_value": 869
+    },
+    {
+      "name": "Charles Bassey",
+      "rank": 576,
+      "age": 26.2,
+      "team": "GS",
+      "pos": "C",
+      "keeper_value": 576
+    },
+    {
+      "name": "Ulrich Chomche",
+      "rank": 577,
+      "age": 21.0,
+      "team": "TOR",
+      "pos": "C",
+      "keeper_value": 995
+    },
+    {
+      "name": "Bruno Fernando",
+      "rank": 578,
+      "age": 28.4,
+      "team": "TOR",
+      "pos": "C",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Aleksej Poku\u0161evski",
+      "rank": 579,
+      "age": 25.0,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 565
+    },
+    {
+      "name": "Monte Morris",
+      "rank": 581,
+      "age": 31.5,
+      "team": "IND",
+      "pos": "PG/SG",
+      "keeper_value": 875
+    },
+    {
+      "name": "Lonnie Walker IV",
+      "rank": 582,
+      "age": 28.0,
+      "team": "DEN",
+      "pos": "SG",
+      "keeper_value": 576
+    },
+    {
+      "name": "Cam Reddish",
+      "rank": 583,
+      "age": 27.3,
+      "team": "LAL",
+      "pos": "SG/SF",
+      "keeper_value": 615
+    },
+    {
+      "name": "Jericho Sims",
+      "rank": 584,
+      "age": 28.2,
+      "team": "MIL",
+      "pos": "PF/C",
+      "keeper_value": 592
+    },
+    {
+      "name": "Shake Milton",
+      "rank": 585,
+      "age": 30.3,
+      "team": "LAL",
+      "pos": "PG/SG",
+      "keeper_value": 561
+    },
+    {
+      "name": "James Nnaji",
+      "rank": 586,
+      "age": 22.4,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 962
+    },
+    {
+      "name": "Kobe Brown",
+      "rank": 587,
+      "age": 27.0,
+      "team": "IND",
+      "pos": "SF/PF",
+      "keeper_value": 578
+    },
+    {
+      "name": "Malachi Flynn",
+      "rank": 588,
+      "age": 28.6,
+      "team": "SA",
+      "pos": "PG",
+      "keeper_value": 1007
+    },
+    {
+      "name": "James Bouknight",
+      "rank": 589,
+      "age": 26.3,
+      "team": "FA",
+      "pos": "SG",
+      "keeper_value": 920
+    },
+    {
+      "name": "JT Thor",
+      "rank": 590,
+      "age": 24.3,
+      "team": "WAS",
+      "pos": "PF",
+      "keeper_value": 592
+    },
+    {
+      "name": "Colby Jones",
+      "rank": 591,
+      "age": 24.6,
+      "team": "DET",
+      "pos": "SG/SF",
+      "keeper_value": 585
+    },
+    {
+      "name": "Kobi Simmons",
+      "rank": 592,
+      "age": 29.5,
+      "team": "FA",
+      "pos": "PG",
+      "keeper_value": 997
+    },
+    {
+      "name": "Joshua Primo",
+      "rank": 593,
+      "age": 24.0,
+      "team": "FA",
+      "pos": "SG",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Dalen Terry",
+      "rank": 594,
+      "age": 24.5,
+      "team": "GS",
+      "pos": "SG/SF",
+      "keeper_value": 638
+    },
+    {
+      "name": "Mason Plumlee",
+      "rank": 595,
+      "age": 36.8,
+      "team": "SAC",
+      "pos": "C",
+      "keeper_value": 584
+    },
+    {
+      "name": "Jalen Pickett",
+      "rank": 596,
+      "age": 27.2,
+      "team": "LAC",
+      "pos": "PG/SG",
+      "keeper_value": 572
+    },
+    {
+      "name": "Rayan Rupert",
+      "rank": 597,
+      "age": 22.6,
+      "team": "PHI",
+      "pos": "SG/SF",
+      "keeper_value": 627
+    },
+    {
+      "name": "Kira Lewis Jr",
+      "rank": 598,
+      "age": 25.7,
+      "team": "FA",
+      "pos": "PG/SG",
+      "keeper_value": 569
+    },
+    {
+      "name": "Ricky Council IV",
+      "rank": 599,
+      "age": 25.4,
+      "team": "ORL",
+      "pos": "SG/SF",
+      "keeper_value": 990
+    },
+    {
+      "name": "Orlando Robinson",
+      "rank": 600,
+      "age": 26.5,
+      "team": "ORL",
+      "pos": "C",
+      "keeper_value": 564
+    },
+    {
+      "name": "Kenneth Lofton Jr.",
+      "rank": 601,
+      "age": 24.4,
+      "team": "CHI",
+      "pos": "PF/C",
+      "keeper_value": 586
+    },
+    {
+      "name": "Usman Garuba",
+      "rank": 602,
+      "age": 25.8,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 968
+    },
+    {
+      "name": "Keita Bates-Diop",
+      "rank": 603,
+      "age": 30.9,
+      "team": "NY",
+      "pos": "SF/PF",
+      "keeper_value": 601
+    },
+    {
+      "name": "Saben Lee",
+      "rank": 604,
+      "age": 27.5,
+      "team": "FA",
+      "pos": "PG",
+      "keeper_value": 995
+    },
+    {
+      "name": "Patrick Baldwin Jr.",
+      "rank": 605,
+      "age": 24.1,
+      "team": "SAC",
+      "pos": "PF",
+      "keeper_value": 583
+    },
+    {
+      "name": "Admiral Schofield",
+      "rank": 606,
+      "age": 29.7,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 569
+    },
+    {
+      "name": "Dennis Smith Jr.",
+      "rank": 607,
+      "age": 29.1,
+      "team": "FA",
+      "pos": "PG",
+      "keeper_value": 590
+    },
+    {
+      "name": "Hamidou Diallo",
+      "rank": 608,
+      "age": 28.4,
+      "team": "FA",
+      "pos": "SG",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Cedi Osman",
+      "rank": 609,
+      "age": 31.7,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 570
+    },
+    {
+      "name": "Jordan McLaughlin",
+      "rank": 610,
+      "age": 30.7,
+      "team": "SA",
+      "pos": "PG/SG",
+      "keeper_value": 559
+    },
+    {
+      "name": "Chris Boucher",
+      "rank": 611,
+      "age": 34.0,
+      "team": "UTA",
+      "pos": "PF/C",
+      "keeper_value": 906
+    },
+    {
+      "name": "Wesley Matthews",
+      "rank": 612,
+      "age": 40.2,
+      "team": "FA",
+      "pos": "SG",
+      "keeper_value": 591
+    },
+    {
+      "name": "Oshae Brissett",
+      "rank": 613,
+      "age": 28.5,
+      "team": "PHI",
+      "pos": "SF/PF",
+      "keeper_value": 997
+    },
+    {
+      "name": "Ishmail Wainright",
+      "rank": 614,
+      "age": 32.3,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 585
+    },
+    {
+      "name": "Aleksandar Vezenkov",
+      "rank": 615,
+      "age": 31.4,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 569
+    },
+    {
+      "name": "TyTy Washington Jr.",
+      "rank": 616,
+      "age": 25.1,
+      "team": "LAC",
+      "pos": "PG/SG",
+      "keeper_value": 583
+    },
+    {
+      "name": "Taj Gibson",
+      "rank": 617,
+      "age": 41.5,
+      "team": "MEM",
+      "pos": "C",
+      "keeper_value": 827
+    },
+    {
+      "name": "Victor Oladipo",
+      "rank": 618,
+      "age": 34.7,
+      "team": "FA",
+      "pos": "PG/SG",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Kevin Knox II",
+      "rank": 619,
+      "age": 27.4,
+      "team": "GS",
+      "pos": "SF",
+      "keeper_value": 998
+    },
+    {
+      "name": "Micah Potter",
+      "rank": 620,
+      "age": 28.7,
+      "team": "POR",
+      "pos": "PF/C",
+      "keeper_value": null
+    },
+    {
+      "name": "Danilo Gallinari",
+      "rank": 621,
+      "age": 38.4,
+      "team": "FA",
+      "pos": "SF",
+      "keeper_value": 966
+    },
+    {
+      "name": "Torrey Craig",
+      "rank": 622,
+      "age": 36.0,
+      "team": "BOS",
+      "pos": "SF/PF",
+      "keeper_value": 823
+    },
+    {
+      "name": "JD Davison",
+      "rank": 623,
+      "age": 24.2,
+      "team": "ORL",
+      "pos": "PG/SG",
+      "keeper_value": 836
+    },
+    {
+      "name": "A.J. Lawson",
+      "rank": 624,
+      "age": 26.5,
+      "team": "TOR",
+      "pos": "SG/SF",
+      "keeper_value": 891
+    },
+    {
+      "name": "Nassir Little",
+      "rank": 625,
+      "age": 26.9,
+      "team": "MIA",
+      "pos": "SF/PF",
+      "keeper_value": 571
+    },
+    {
+      "name": "Kevon Harris",
+      "rank": 626,
+      "age": 29.5,
+      "team": "HOU",
+      "pos": "SG",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Jordan Nwora",
+      "rank": 627,
+      "age": 28.3,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Terry Taylor",
+      "rank": 628,
+      "age": 27.3,
+      "team": "SAC",
+      "pos": "PF",
+      "keeper_value": null
+    },
+    {
+      "name": "Isaiah Roby",
+      "rank": 629,
+      "age": 28.9,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Yuta Watanabe",
+      "rank": 630,
+      "age": 32.2,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 592
+    },
+    {
+      "name": "Davis Bertans",
+      "rank": 631,
+      "age": 34.1,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 928
+    },
+    {
+      "name": "Danuel House Jr.",
+      "rank": 632,
+      "age": 33.6,
+      "team": "FA",
+      "pos": "SF",
+      "keeper_value": 974
+    },
+    {
+      "name": "Damion Lee",
+      "rank": 633,
+      "age": 34.2,
+      "team": "PHO",
+      "pos": "SG/SF",
+      "keeper_value": 781
+    },
+    {
+      "name": "Josh Christopher",
+      "rank": 634,
+      "age": 25.1,
+      "team": "MIA",
+      "pos": "PG/SG",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Joe Harris",
+      "rank": 635,
+      "age": 35.3,
+      "team": "FA",
+      "pos": "SG/SF",
+      "keeper_value": 1011
+    },
+    {
+      "name": "Kevin Love",
+      "rank": 636,
+      "age": 38.3,
+      "team": "UTA",
+      "pos": "PF/C",
+      "keeper_value": 879
+    },
+    {
+      "name": "Chuma Okeke",
+      "rank": 637,
+      "age": 28.4,
+      "team": "CLE",
+      "pos": "PF",
+      "keeper_value": 848
+    },
+    {
+      "name": "Anthony Gill",
+      "rank": 638,
+      "age": 34.2,
+      "team": "WAS",
+      "pos": "PF/C",
+      "keeper_value": 538
+    },
+    {
+      "name": "Braxton Key",
+      "rank": 639,
+      "age": 29.9,
+      "team": "GS",
+      "pos": "SF/PF",
+      "keeper_value": 996
+    },
+    {
+      "name": "Kessler Edwards",
+      "rank": 640,
+      "age": 26.4,
+      "team": "DEN",
+      "pos": "PF/C",
+      "keeper_value": 549
+    },
+    {
+      "name": "Olivier Sarr",
+      "rank": 641,
+      "age": 27.9,
+      "team": "CLE",
+      "pos": "C",
+      "keeper_value": null
+    },
+    {
+      "name": "Thanasis Antetokounmpo",
+      "rank": 642,
+      "age": 34.4,
+      "team": "MIL",
+      "pos": "PF",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Isaiah Mobley",
+      "rank": 643,
+      "age": 27.3,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 583
+    },
+    {
+      "name": "Marcus Morris Sr.",
+      "rank": 644,
+      "age": 37.3,
+      "team": "NY",
+      "pos": "PF/C",
+      "keeper_value": 576
+    },
+    {
+      "name": "Cory Joseph",
+      "rank": 645,
+      "age": 35.4,
+      "team": "ORL",
+      "pos": "PG",
+      "keeper_value": 842
+    },
+    {
+      "name": "Aaron Holiday",
+      "rank": 646,
+      "age": 30.2,
+      "team": "HOU",
+      "pos": "PG",
+      "keeper_value": 863
+    },
+    {
+      "name": "Justin Holiday",
+      "rank": 647,
+      "age": 37.7,
+      "team": "FA",
+      "pos": "SG/SF",
+      "keeper_value": 979
+    },
+    {
+      "name": "Jeff Green",
+      "rank": 648,
+      "age": 40.3,
+      "team": "HOU",
+      "pos": "PF/C",
+      "keeper_value": 832
+    },
+    {
+      "name": "Wenyen Gabriel",
+      "rank": 649,
+      "age": 29.8,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": null
+    },
+    {
+      "name": "Cody Zeller",
+      "rank": 650,
+      "age": 34.2,
+      "team": "HOU",
+      "pos": "C",
+      "keeper_value": 915
+    },
+    {
+      "name": "Joe Ingles",
+      "rank": 651,
+      "age": 39.2,
+      "team": "MIN",
+      "pos": "SF/PF",
+      "keeper_value": 842
+    },
+    {
+      "name": "Robin Lopez",
+      "rank": 652,
+      "age": 38.7,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Alex Len",
+      "rank": 653,
+      "age": 33.5,
+      "team": "LAL",
+      "pos": "C",
+      "keeper_value": 849
+    },
+    {
+      "name": "Jack McVeigh",
+      "rank": 654,
+      "age": 30.5,
+      "team": "HOU",
+      "pos": null,
+      "keeper_value": 916
+    },
+    {
+      "name": "Troy Brown Jr.",
+      "rank": 655,
+      "age": 27.4,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": null
+    },
+    {
+      "name": "Evan Fournier",
+      "rank": 656,
+      "age": 34.2,
+      "team": "FA",
+      "pos": "SG/SF",
+      "keeper_value": 998
+    },
+    {
+      "name": "Garrison Mathews",
+      "rank": 657,
+      "age": 30.2,
+      "team": "ATL",
+      "pos": "SG/SF",
+      "keeper_value": 837
+    },
+    {
+      "name": "Damian Jones",
+      "rank": 658,
+      "age": 31.5,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 981
+    },
+    {
+      "name": "Hunter Tyson",
+      "rank": 659,
+      "age": 26.5,
+      "team": "BKN",
+      "pos": "PF",
+      "keeper_value": 1009
+    },
+    {
+      "name": "Khem Birch",
+      "rank": 660,
+      "age": 34.2,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 994
+    },
+    {
+      "name": "Darius Bazley",
+      "rank": 661,
+      "age": 26.5,
+      "team": "FA",
+      "pos": "PF",
+      "keeper_value": 992
+    },
+    {
+      "name": "P.J. Tucker",
+      "rank": 662,
+      "age": 41.6,
+      "team": "NY",
+      "pos": "PF",
+      "keeper_value": 834
+    },
+    {
+      "name": "Furkan Korkmaz",
+      "rank": 663,
+      "age": 29.4,
+      "team": "FA",
+      "pos": "SG/SF",
+      "keeper_value": 1009
+    },
+    {
+      "name": "Duane Washington Jr.",
+      "rank": 665,
+      "age": 26.8,
+      "team": "FA",
+      "pos": "SG",
+      "keeper_value": 983
+    },
+    {
+      "name": "R.J. Hampton",
+      "rank": 666,
+      "age": 25.9,
+      "team": "FA",
+      "pos": "PG/SG",
+      "keeper_value": 1003
+    },
+    {
+      "name": "Ibou Badji",
+      "rank": 667,
+      "age": 24.2,
+      "team": "MIL",
+      "pos": "C",
+      "keeper_value": null
+    },
+    {
+      "name": "Patty Mills",
+      "rank": 668,
+      "age": 38.4,
+      "team": "LAC",
+      "pos": "PG",
+      "keeper_value": null
+    },
+    {
+      "name": "Otto Porter Jr.",
+      "rank": 669,
+      "age": 33.6,
+      "team": "FA",
+      "pos": "SG/SF",
+      "keeper_value": 1002
+    },
+    {
+      "name": "Montrezl Harrell",
+      "rank": 670,
+      "age": 32.9,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 1003
+    },
+    {
+      "name": "JaVale McGee",
+      "rank": 671,
+      "age": 38.9,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 932
+    },
+    {
+      "name": "Theo Maledon",
+      "rank": 672,
+      "age": 25.5,
+      "team": "FA",
+      "pos": "PG",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Isaiah Todd",
+      "rank": 673,
+      "age": 25.2,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Udoka Azubuike",
+      "rank": 674,
+      "age": 27.3,
+      "team": "FA",
+      "pos": "C",
+      "keeper_value": 930
+    },
+    {
+      "name": "Reggie Bullock",
+      "rank": 675,
+      "age": 35.8,
+      "team": "FA",
+      "pos": "SF/PF",
+      "keeper_value": 977
+    },
+    {
+      "name": "Vlatko Cancar",
+      "rank": 676,
+      "age": 29.7,
+      "team": "DEN",
+      "pos": "PF/C",
+      "keeper_value": 882
+    },
+    {
+      "name": "PJ Dozier",
+      "rank": 677,
+      "age": 30.2,
+      "team": "MIN",
+      "pos": "SG",
+      "keeper_value": 898
+    },
+    {
+      "name": "Malcolm Hill",
+      "rank": 678,
+      "age": 31.2,
+      "team": "NO",
+      "pos": null,
+      "keeper_value": 995
+    },
+    {
+      "name": "Mason Jones",
+      "rank": 679,
+      "age": 28.4,
+      "team": "SAC",
+      "pos": "SG/SF",
+      "keeper_value": 992
+    },
+    {
+      "name": "DJ Steward",
+      "rank": 680,
+      "age": 25.2,
+      "team": "CHI",
+      "pos": null,
+      "keeper_value": 1012
+    },
+    {
+      "name": "D.J. Carton",
+      "rank": 681,
+      "age": 26.4,
+      "team": "TOR",
+      "pos": null,
+      "keeper_value": 1006
+    },
+    {
+      "name": "David Duke Jr.",
+      "rank": 682,
+      "age": 27.2,
+      "team": "SA",
+      "pos": null,
+      "keeper_value": 976
+    },
+    {
+      "name": "Keaton Wallace",
+      "rank": 683,
+      "age": 27.8,
+      "team": "ATL",
+      "pos": "PG",
+      "keeper_value": 953
+    },
+    {
+      "name": "Jeff Dowtin Jr.",
+      "rank": 684,
+      "age": 29.6,
+      "team": "PHI",
+      "pos": "PG/SG",
+      "keeper_value": 996
+    },
+    {
+      "name": "Jermaine Samuels Jr.",
+      "rank": 685,
+      "age": 28.1,
+      "team": "HOU",
+      "pos": null,
+      "keeper_value": 972
+    },
+    {
+      "name": "Quenton Jackson",
+      "rank": 686,
+      "age": 28.3,
+      "team": "IND",
+      "pos": "PG/SG",
+      "keeper_value": null
+    },
+    {
+      "name": "Daeqwon Plowden",
+      "rank": 687,
+      "age": 28.3,
+      "team": "SAC",
+      "pos": "SG/SF",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Alex O'Connell",
+      "rank": 688,
+      "age": 27.6,
+      "team": "NY",
+      "pos": null,
+      "keeper_value": 992
+    },
+    {
+      "name": "Jaylen Clark",
+      "rank": 689,
+      "age": 25.2,
+      "team": "MIN",
+      "pos": "SG/SF",
+      "keeper_value": null
+    },
+    {
+      "name": "Colin Castleton",
+      "rank": 690,
+      "age": 26.6,
+      "team": "ORL",
+      "pos": "PF/C",
+      "keeper_value": 1013
+    },
+    {
+      "name": "Alex Fudge",
+      "rank": 691,
+      "age": 23.6,
+      "team": "DAL",
+      "pos": null,
+      "keeper_value": 1009
+    },
+    {
+      "name": "Jaylen Martin",
+      "rank": 692,
+      "age": 22.9,
+      "team": "WAS",
+      "pos": null,
+      "keeper_value": 1002
+    },
+    {
+      "name": "Jacob Toppin",
+      "rank": 693,
+      "age": 26.6,
+      "team": "ATL",
+      "pos": null,
+      "keeper_value": 1007
+    },
+    {
+      "name": "Drew Peterson",
+      "rank": 694,
+      "age": 27.1,
+      "team": "CHA",
+      "pos": null,
+      "keeper_value": 999
+    },
+    {
+      "name": "Jazian Gortman",
+      "rank": 695,
+      "age": 23.7,
+      "team": "DAL",
+      "pos": null,
+      "keeper_value": 1004
+    },
+    {
+      "name": "Adam Flagler",
+      "rank": 696,
+      "age": 27.1,
+      "team": "SAC",
+      "pos": null,
+      "keeper_value": 993
+    },
+    {
+      "name": "Oscar Tshiebwe",
+      "rank": 697,
+      "age": 27.1,
+      "team": "HOU",
+      "pos": "PF/C",
+      "keeper_value": 1004
+    },
+    {
+      "name": "Taevion Kinsey",
+      "rank": 698,
+      "age": 26.8,
+      "team": "UTA",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Leaky Black",
+      "rank": 699,
+      "age": 27.5,
+      "team": "SAC",
+      "pos": "SF/PF",
+      "keeper_value": 1002
+    },
+    {
+      "name": "Onuralp Bitim",
+      "rank": 700,
+      "age": 27.7,
+      "team": "CHI",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Jaylin Galloway",
+      "rank": 701,
+      "age": 24.0,
+      "team": "MIL",
+      "pos": null,
+      "keeper_value": 997
+    },
+    {
+      "name": "Justin Edwards",
+      "rank": 702,
+      "age": 23.0,
+      "team": "PHI",
+      "pos": "SF/PF",
+      "keeper_value": 1010
+    },
+    {
+      "name": "Antonio Reeves",
+      "rank": 703,
+      "age": 26.1,
+      "team": "CHA",
+      "pos": "SG/SF",
+      "keeper_value": 999
+    },
+    {
+      "name": "Harrison Ingram",
+      "rank": 704,
+      "age": 24.1,
+      "team": "UTA",
+      "pos": "SF",
+      "keeper_value": null
+    },
+    {
+      "name": "Melvin Ajinca",
+      "rank": 705,
+      "age": 22.5,
+      "team": "DAL",
+      "pos": "SF",
+      "keeper_value": 987
+    },
+    {
+      "name": "Anton Watson",
+      "rank": 706,
+      "age": 26.2,
+      "team": "NY",
+      "pos": null,
+      "keeper_value": 968
+    },
+    {
+      "name": "N'Faly Dante",
+      "rank": 707,
+      "age": 25.2,
+      "team": "ATL",
+      "pos": "C",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Isaiah Crawford",
+      "rank": 708,
+      "age": 25.2,
+      "team": "HOU",
+      "pos": null,
+      "keeper_value": 998
+    },
+    {
+      "name": "Armel Traore",
+      "rank": 709,
+      "age": 23.9,
+      "team": "LAL",
+      "pos": null,
+      "keeper_value": 935
+    },
+    {
+      "name": "Reece Beekman",
+      "rank": 710,
+      "age": 25.2,
+      "team": "WAS",
+      "pos": "PG",
+      "keeper_value": 992
+    },
+    {
+      "name": "Blake Hinson",
+      "rank": 711,
+      "age": 27.0,
+      "team": "UTA",
+      "pos": null,
+      "keeper_value": 1025
+    },
+    {
+      "name": "Isaac Jones",
+      "rank": 712,
+      "age": 26.5,
+      "team": "DET",
+      "pos": "PF/C",
+      "keeper_value": null
+    },
+    {
+      "name": "Trentyn Flowers",
+      "rank": 713,
+      "age": 21.8,
+      "team": "CHI",
+      "pos": null,
+      "keeper_value": 970
+    },
+    {
+      "name": "Branden Carlson",
+      "rank": 714,
+      "age": 27.5,
+      "team": "POR",
+      "pos": "C",
+      "keeper_value": 1007
+    },
+    {
+      "name": "Alex Ducas",
+      "rank": 715,
+      "age": 26.0,
+      "team": "OKC",
+      "pos": null,
+      "keeper_value": 1005
+    },
+    {
+      "name": "Jaylin Williams",
+      "rank": 716,
+      "age": 26.4,
+      "team": "DEN",
+      "pos": null,
+      "keeper_value": 1004
+    },
+    {
+      "name": "Xavier Johnson",
+      "rank": 717,
+      "age": 26.8,
+      "team": "DAL",
+      "pos": null,
+      "keeper_value": 993
+    },
+    {
+      "name": "Tyler Wahl",
+      "rank": 718,
+      "age": 25.8,
+      "team": "MIN",
+      "pos": null,
+      "keeper_value": 1004
+    },
+    {
+      "name": "Quincy Guerrier",
+      "rank": 719,
+      "age": 27.6,
+      "team": "TOR",
+      "pos": null,
+      "keeper_value": 977
+    },
+    {
+      "name": "Quincy Olivari",
+      "rank": 720,
+      "age": 25.6,
+      "team": "LAL",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Max Fiedler",
+      "rank": 721,
+      "age": 25.8,
+      "team": "PHI",
+      "pos": null,
+      "keeper_value": 993
+    },
+    {
+      "name": "KJ Jones II",
+      "rank": 722,
+      "age": 26.7,
+      "team": "BKN",
+      "pos": null,
+      "keeper_value": 952
+    },
+    {
+      "name": "Malevy Leons",
+      "rank": 723,
+      "age": 27.3,
+      "team": "GS",
+      "pos": "PF",
+      "keeper_value": 1005
+    },
+    {
+      "name": "Mark Armstrong",
+      "rank": 724,
+      "age": 22.9,
+      "team": "BKN",
+      "pos": null,
+      "keeper_value": 990
+    },
+    {
+      "name": "Josh Oduro",
+      "rank": 725,
+      "age": 26.2,
+      "team": "NO",
+      "pos": null,
+      "keeper_value": 975
+    },
+    {
+      "name": "Jamison Battle",
+      "rank": 726,
+      "age": 25.6,
+      "team": "TOR",
+      "pos": "SF/PF",
+      "keeper_value": 1011
+    },
+    {
+      "name": "Max Abmas",
+      "rank": 727,
+      "age": 25.7,
+      "team": "UTA",
+      "pos": null,
+      "keeper_value": 996
+    },
+    {
+      "name": "Boogie Ellis",
+      "rank": 728,
+      "age": 26.0,
+      "team": "SAC",
+      "pos": null,
+      "keeper_value": 778
+    },
+    {
+      "name": "Jacky Cui",
+      "rank": 729,
+      "age": 23.6,
+      "team": "BKN",
+      "pos": null,
+      "keeper_value": 888
+    },
+    {
+      "name": "Boo Buie",
+      "rank": 730,
+      "age": 27.1,
+      "team": "NY",
+      "pos": null,
+      "keeper_value": 984
+    },
+    {
+      "name": "Tyrese Samuel",
+      "rank": 731,
+      "age": 26.8,
+      "team": "PHO",
+      "pos": null,
+      "keeper_value": 974
+    },
+    {
+      "name": "Tristan Enaruna",
+      "rank": 732,
+      "age": 25.5,
+      "team": "CLE",
+      "pos": null,
+      "keeper_value": 1008
+    },
+    {
+      "name": "Armando Bacot",
+      "rank": 733,
+      "age": 26.8,
+      "team": "MEM",
+      "pos": null,
+      "keeper_value": 982
+    },
+    {
+      "name": "Marcus Domask",
+      "rank": 734,
+      "age": 26.6,
+      "team": "CHI",
+      "pos": null,
+      "keeper_value": 1000
+    },
+    {
+      "name": "Sean East II",
+      "rank": 735,
+      "age": 27.1,
+      "team": "LAL",
+      "pos": null,
+      "keeper_value": null
+    },
+    {
+      "name": "Jahmir Young",
+      "rank": 736,
+      "age": 26.4,
+      "team": "MIA",
+      "pos": null,
+      "keeper_value": 929
+    },
+    {
+      "name": "Gabe McGlothan",
+      "rank": 737,
+      "age": 27.8,
+      "team": "BOS",
+      "pos": null,
+      "keeper_value": 975
+    },
+    {
+      "name": "Josiah-Jordan James",
+      "rank": 738,
+      "age": 26.3,
+      "team": "IND",
+      "pos": null,
+      "keeper_value": 915
+    },
+    {
+      "name": "Isaiah Stevens",
+      "rank": 739,
+      "age": 26.2,
+      "team": "SAC",
+      "pos": "PG",
+      "keeper_value": 1020
+    },
+    {
+      "name": "Aaron Estrada",
+      "rank": 740,
+      "age": 25.9,
+      "team": "DET",
+      "pos": null,
+      "keeper_value": 966
+    },
+    {
+      "name": "Emanuel Miller",
+      "rank": 741,
+      "age": 26.5,
+      "team": "SA",
+      "pos": null,
+      "keeper_value": 990
+    },
+    {
+      "name": "Keisei Tominaga",
+      "rank": 742,
+      "age": 25.9,
+      "team": "IND",
+      "pos": null,
+      "keeper_value": 951
+    },
+    {
+      "name": "Samkelo Cele",
+      "rank": 743,
+      "age": 29.0,
+      "team": "NY",
+      "pos": null,
+      "keeper_value": 999
+    },
+    {
+      "name": "Thaddeus Young",
+      "rank": 744,
+      "age": 38.5,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 994
+    },
+    {
+      "name": "Mike Muscala",
+      "rank": 745,
+      "age": 35.5,
+      "team": "FA",
+      "pos": "PF/C",
+      "keeper_value": 609
+    },
+    {
+      "name": "Dylan Windler",
+      "rank": 746,
+      "age": 30.3,
+      "team": "FA",
+      "pos": "SF",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Moses Brown",
+      "rank": 747,
+      "age": 27.2,
+      "team": "DAL",
+      "pos": "C",
+      "keeper_value": null
+    },
+    {
+      "name": "Jae Crowder",
+      "rank": 748,
+      "age": 36.5,
+      "team": "SAC",
+      "pos": "SF/PF",
+      "keeper_value": 985
+    },
+    {
+      "name": "Danny Green",
+      "rank": 749,
+      "age": 39.5,
+      "team": "FA",
+      "pos": "SG",
+      "keeper_value": 955
+    },
+    {
+      "name": "Frank Ntilikina",
+      "rank": 750,
+      "age": 28.4,
+      "team": "FA",
+      "pos": "PG",
+      "keeper_value": 941
+    },
+    {
+      "name": "Garrett Temple",
+      "rank": 751,
+      "age": 40.6,
+      "team": "TOR",
+      "pos": "PG/SG",
+      "keeper_value": 881
+    },
+    {
+      "name": "Nate Hinton",
+      "rank": 752,
+      "age": 27.6,
+      "team": "HOU",
+      "pos": "SG/SF",
+      "keeper_value": 1001
+    },
+    {
+      "name": "Mamadi Diakite",
+      "rank": 753,
+      "age": 29.9,
+      "team": "PHO",
+      "pos": "PF",
+      "keeper_value": 945
+    },
+    {
+      "name": "Jason Preston",
+      "rank": 754,
+      "age": 27.4,
+      "team": "UTA",
+      "pos": "PG",
+      "keeper_value": 924
+    },
+    {
+      "name": "Eugene Omoruyi",
+      "rank": 755,
+      "age": 29.9,
+      "team": "MIN",
+      "pos": "SF/PF",
+      "keeper_value": 950
+    },
+    {
+      "name": "Daishen Nix",
+      "rank": 756,
+      "age": 24.9,
+      "team": "SAC",
+      "pos": "PG",
+      "keeper_value": 908
+    },
+    {
+      "name": "Lindy Waters III",
+      "rank": 757,
+      "age": 29.4,
+      "team": "SA",
+      "pos": "SG/SF",
+      "keeper_value": 997
+    },
+    {
+      "name": "Matt Ryan",
+      "rank": 758,
+      "age": 29.7,
+      "team": "NY",
+      "pos": "SF",
+      "keeper_value": 897
+    },
+    {
+      "name": "EJ Liddell",
+      "rank": 759,
+      "age": 26.0,
+      "team": "BKN",
+      "pos": "PF/C",
+      "keeper_value": 860
+    },
+    {
+      "name": "Kendall Brown",
+      "rank": 760,
+      "age": 23.6,
+      "team": "IND",
+      "pos": "SF",
+      "keeper_value": 969
+    },
+    {
+      "name": "Buddy Boeheim",
+      "rank": 761,
+      "age": 27.1,
+      "team": "OKC",
+      "pos": "SF",
+      "keeper_value": 854
+    },
+    {
+      "name": "Alondes Williams",
+      "rank": 762,
+      "age": 27.5,
+      "team": "WAS",
+      "pos": "SG/SF",
+      "keeper_value": 910
+    },
+    {
+      "name": "Cole Swider",
+      "rank": 763,
+      "age": 27.6,
+      "team": "DET",
+      "pos": "SF",
+      "keeper_value": 973
+    },
+    {
+      "name": "Stanley Umude",
+      "rank": 764,
+      "age": 27.7,
+      "team": "SA",
+      "pos": "SG",
+      "keeper_value": 989
+    },
+    {
+      "name": "Jamal Cain",
+      "rank": 765,
+      "age": 27.8,
+      "team": "ORL",
+      "pos": "SG/SF",
+      "keeper_value": 886
+    },
+    {
+      "name": "Nate Williams",
+      "rank": 766,
+      "age": 27.9,
+      "team": "GS",
+      "pos": "SF",
+      "keeper_value": 1006
+    },
+    {
+      "name": "Justin Minaya",
+      "rank": 767,
+      "age": 27.8,
+      "team": "POR",
+      "pos": "SG/SF",
+      "keeper_value": 1000
+    },
+    {
+      "name": "Julian Phillips",
+      "rank": 768,
+      "age": 23.1,
+      "team": "HOU",
+      "pos": "SF/PF",
+      "keeper_value": 996
+    },
+    {
+      "name": "Maxwell Lewis",
+      "rank": 769,
+      "age": 24.4,
+      "team": "BKN",
+      "pos": "SG/SF",
+      "keeper_value": 873
+    },
+    {
+      "name": "Seth Lundy",
+      "rank": 770,
+      "age": 26.7,
+      "team": "LAC",
+      "pos": "SF",
+      "keeper_value": 983
+    },
+    {
+      "name": "Chris Livingston",
+      "rank": 771,
+      "age": 23.2,
+      "team": "CLE",
+      "pos": "SF",
+      "keeper_value": 992
+    },
+    {
+      "name": "Adama Sanogo",
+      "rank": 772,
+      "age": 24.9,
+      "team": "CHI",
+      "pos": "C",
+      "keeper_value": 901
+    },
+    {
+      "name": "Tristan Thompson",
+      "rank": 773,
+      "age": 35.8,
+      "team": "CLE",
+      "pos": "C",
+      "keeper_value": 1006
+    },
+    {
+      "name": "James Johnson",
+      "rank": 775,
+      "age": 39.9,
+      "team": "IND",
+      "pos": "PF",
+      "keeper_value": 965
     }
   ]
 }
