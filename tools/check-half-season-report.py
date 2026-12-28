@@ -241,18 +241,45 @@ ok(set(no_over) == {"Peter", "Austin", "Logan"},
    "Peter, Austin and Logan are the three teams with no qualifying "
    "overperformer this week")
 
+wins = {r["name"]: r["wins"] for r in st["rows"]}
+
+# roster_score (win-now talent, tools/power.py) vs wins — this is now the
+# page's HEADLINE comparison in the Standings Check-In section.
+roster_score = {b["name"]: b["roster_score"] for b in pwr["board"]}
+teams = list(roster_score)
+xs = [roster_score[n] for n in teams]
+ys = [wins[n] for n in teams]
+mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+num = sum((a - mx) * (b - my) for a, b in zip(xs, ys))
+den = (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5
+rr = num / den
+print(f"   Pearson r(roster_score win-now talent, wins) = {rr:.4f}  "
+      "<-- the page's headline number")
+ok(abs(rr - 0.0397) < 0.001, "the page's headline r = +0.0397 (roster_score "
+                            "vs wins) is correct")
+ok(max(roster_score, key=roster_score.get) == "Christian/Mitch",
+   f"Christian/Mitch has the single best win-now roster_score "
+   f"({roster_score['Christian/Mitch']})")
+ok(min(roster_score, key=roster_score.get) == "CJ",
+   f"CJ has the single worst win-now roster_score ({roster_score['CJ']})")
+ok(roster_score["Peter"] == sorted(roster_score.values(), reverse=True)[5],
+   f"Peter's roster_score ({roster_score['Peter']}) is 6th in the league, "
+   "middle of the pack despite the league-best record share")
+
+# 2026 draft grade vs wins — this was last report's headline, now a
+# de-emphasized aside (see STANDINGS copy). Keep verifying the real number.
 GRADES = {"Christian/Mitch": 91.8, "Peter": 70.4, "Schommer": 70.3,
           "Austin": 68.8, "Schu": 66.0, "Nolan": 52.5, "Noah": 50.5,
           "Kaleb": 36.8, "CJ": 32.2, "Logan": 20.6}
-wins = {r["name"]: r["wins"] for r in st["rows"]}
 xs = [GRADES[n] for n in GRADES]
 ys = [wins[n] for n in GRADES]
 mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
 num = sum((a - mx) * (b - my) for a, b in zip(xs, ys))
 den = (sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)) ** 0.5
 rr = num / den
-print(f"   Pearson r(2026 draft grade score, wins) = {rr:.4f}")
-ok(abs(rr - (-0.0584)) < 0.001, "the page's r = -0.0584 is correct")
+print(f"   Pearson r(2026 draft grade score, wins) = {rr:.4f}  "
+      "<-- now the page's de-emphasized aside, not the headline")
+ok(abs(rr - (-0.0584)) < 0.001, "the page's aside r = -0.0584 is correct")
 
 # --------------------------------------------------------------------- 6
 head(6, "PAGE INTEGRITY")

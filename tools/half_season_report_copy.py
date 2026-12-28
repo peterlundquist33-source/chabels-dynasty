@@ -60,24 +60,43 @@ just closer to the surface than others.</p>
 """
 
 STANDINGS = """
-<p class="lead">We ran the correlation between 2026 draft grade and wins at
-the quarter mark and got <strong>r = &minus;0.002</strong> &mdash;
-statistically zero. Twenty games later it's <strong>r = &minus;0.0584</strong>.
-Still zero, and if anything it's drifted further from meaning anything at
-all.</p>
+<p class="lead">The headline comparison this time is win-now roster talent,
+not the rookie class. Our Lock-In power model's <strong>roster_score</strong>
+values every rostered player at his weekly ceiling and sums the best 16 on
+the roster &mdash; a read on the whole roster as it stands today, not this
+year's draft picks. Set against actual wins, it comes out to <strong>r =
++0.0397</strong> &mdash; essentially zero, and if anything a hair weaker than
+the correlation it replaces. <strong>Christian/Mitch</strong> owns the single
+best win-now roster in the league (<strong>80.6</strong>) and is
+<strong>9-11</strong>. <strong>CJ</strong>, who carried the league's
+second-worst draft grade, now owns the single worst win-now roster score in
+the league (<strong>33.7</strong>) &mdash; and is tied for the league's best
+record at <strong>14-6</strong>. Twenty games in, roster talent isn't
+explaining who's winning any better than the rookie class was.</p>
+
+<p style="font-size:0.8rem;color:var(--text-3);font-style:italic;">Aside, for
+the record: the 2026-draft-grade-to-wins correlation we led with at the
+quarter mark (r = &minus;0.002) has drifted to <strong>r =
+&minus;0.0584</strong>. Still statistically nothing &mdash; but that was never
+much of a finding to begin with. This is a dynasty league, so the 2026 grade
+measures only this year's incoming rookie class; as expected in a dynasty
+format, this year's rookie class isn't moving the needle on 2026 record,
+since the established vets already on the roster do most of the heavy
+lifting in their first season.</p>
 
 <p><strong>Christian/Mitch</strong>'s A+ (91.8) sits at <strong>9-11</strong>,
 up three wins since the quarter report (6-8 to 9-11), and still dead last in
-production-versus-projection (<strong>&minus;61.0</strong>).
-<strong>CJ</strong>'s C&minus; (32.2) &mdash; the second-worst grade in the
-league &mdash; is now tied for the league's best record, with Peter. The two
-teams that bookend the draft board are still the two teams that bookend this
-report.</p>
+production-versus-projection (<strong>&minus;61.0</strong>) despite the
+league's best roster on paper. The two teams that bookended the draft board
+at the quarter mark are still, by this report's more honest measure,
+bookending the league too.</p>
 
 <p><strong>Peter</strong> is outscoring the entire league:
 <strong>5050.5</strong> points for, the most of any roster, good for a share
-of the league's best record at <strong>14-6</strong> (tied with CJ). He also
-carries one of the league's deeper nets in the red, the fourth-worst
+of the league's best record at <strong>14-6</strong> (tied with CJ). His
+win-now roster score (<strong>62.7</strong>) is middle of the pack, sixth in
+the league, which makes that record even harder to explain by talent alone.
+He also carries one of the league's deeper nets in the red, the fourth-worst
 (<strong>&minus;50.6</strong>) and, same as the quarter report, not one
 qualifying overperformer. Alperen &#350;eng&uuml;n's +5.54 is still the best
 mark on the roster.</p>
