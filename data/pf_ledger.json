@@ -1,16 +1,16 @@
 {
-  "locked_through": 9,
+  "locked_through": 10,
   "cumulative": {
-    "Nolan": 4470.0,
-    "CJ": 4405.5,
-    "Peter": 4507.5,
-    "Noah": 4359.5,
-    "Schommer": 4347.5,
-    "Christian/Mitch": 4237.0,
-    "Austin": 4034.5,
-    "Kaleb": 4014.0,
-    "Logan": 3997.0,
-    "Schu": 3985.0
+    "Peter": 5050.5,
+    "CJ": 4943.5,
+    "Nolan": 4848.0,
+    "Noah": 4871.5,
+    "Schommer": 4839.0,
+    "Christian/Mitch": 4628.0,
+    "Logan": 4474.0,
+    "Austin": 4458.5,
+    "Kaleb": 4417.5,
+    "Schu": 4440.0
   },
   "weeks": {
     "1": {
@@ -120,6 +120,18 @@
       "Kaleb": 385.5,
       "Logan": 435.0,
       "Schu": 433.0
+    },
+    "10": {
+      "Peter": 543.0,
+      "CJ": 538.0,
+      "Nolan": 378.0,
+      "Noah": 512.0,
+      "Schommer": 491.5,
+      "Christian/Mitch": 391.0,
+      "Logan": 477.0,
+      "Austin": 424.0,
+      "Kaleb": 403.5,
+      "Schu": 455.0
     }
   }
 }

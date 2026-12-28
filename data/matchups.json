@@ -1,54 +1,54 @@
 {
-  "week": 10,
+  "week": 11,
   "games": [
     {
       "a": {
         "name": "Peter",
-        "pts": 451.0
+        "pts": 0
       },
       "b": {
+        "name": "Christian/Mitch",
+        "pts": 0
+      }
+    },
+    {
+      "a": {
         "name": "CJ",
-        "pts": 506.0
+        "pts": 0
+      },
+      "b": {
+        "name": "Nolan",
+        "pts": 0
       }
     },
     {
       "a": {
         "name": "Schommer",
-        "pts": 464.5
+        "pts": 0
       },
       "b": {
-        "name": "Noah",
-        "pts": 399.5
+        "name": "Kaleb",
+        "pts": 0
       }
     },
     {
       "a": {
         "name": "Schu",
-        "pts": 391.5
-      },
-      "b": {
-        "name": "Kaleb",
-        "pts": 325.0
-      }
-    },
-    {
-      "a": {
-        "name": "Nolan",
-        "pts": 413.5
+        "pts": 0
       },
       "b": {
         "name": "Austin",
-        "pts": 395.0
+        "pts": 0
       }
     },
     {
       "a": {
-        "name": "Logan",
-        "pts": 426.0
+        "name": "Noah",
+        "pts": 0
       },
       "b": {
-        "name": "Christian/Mitch",
-        "pts": 307.0
+        "name": "Logan",
+        "pts": 0
       }
     }
   ]
