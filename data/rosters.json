@@ -42,7 +42,7 @@
           "team": "OKC",
           "age": 32,
           "number": 9,
-          "injury": "DTD",
+          "injury": null,
           "id": "1801"
         },
         {
@@ -55,7 +55,7 @@
           "team": "GSW",
           "age": 28,
           "number": 8,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1972"
         },
         {
@@ -80,7 +80,7 @@
           "team": "CHA",
           "age": 27,
           "number": 0,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "2036"
         },
         {
@@ -225,7 +225,7 @@
           "team": "CHA",
           "age": 21,
           "number": 7,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "4740"
         },
         {
@@ -334,16 +334,16 @@
         }
       ],
       "starters": [
-        "1747",
-        "2422",
+        "2040",
         "2449",
-        "4880",
+        "4876",
+        "2568",
         "2036",
         "1380",
         "2308",
         "2718",
-        "4761",
-        "2258"
+        "1801",
+        "4881"
       ]
     },
     {
@@ -374,7 +374,7 @@
           "team": "PHI",
           "age": 32,
           "number": 21,
-          "injury": null,
+          "injury": "GTD",
           "id": "1511"
         },
         {
@@ -414,20 +414,6 @@
           "number": 9,
           "injury": null,
           "id": "1830"
-        },
-        {
-          "name": "Kenrich Williams",
-          "pos": "C",
-          "positions": [
-            "C",
-            "PF",
-            "SF"
-          ],
-          "team": "OKC",
-          "age": 32,
-          "number": 34,
-          "injury": null,
-          "id": "1946"
         },
         {
           "name": "Zion Williamson",
@@ -493,6 +479,18 @@
           "number": 88,
           "injury": null,
           "id": "2302"
+        },
+        {
+          "name": "Brandon Williams",
+          "pos": "PG",
+          "positions": [
+            "PG"
+          ],
+          "team": "GSW",
+          "age": 27,
+          "number": 12,
+          "injury": null,
+          "id": "2397"
         },
         {
           "name": "Peyton Watson",
@@ -694,15 +692,15 @@
       ],
       "starters": [
         "2157",
+        "2055",
         "1637",
-        "2564",
-        "2590",
-        "2054",
+        "2711",
         "4888",
+        "2590",
+        "1511",
         "2726",
-        "1830",
         "4748",
-        "2580"
+        "2722"
       ]
     },
     {
@@ -759,7 +757,7 @@
           "team": "LAC",
           "age": 29,
           "number": 7,
-          "injury": "DTD",
+          "injury": null,
           "id": "1698"
         },
         {
@@ -772,7 +770,7 @@
           "team": "DEN",
           "age": 29,
           "number": 24,
-          "injury": null,
+          "injury": "DTD",
           "id": "1736"
         },
         {
@@ -814,7 +812,7 @@
           "team": "DAL",
           "age": 28,
           "number": 25,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2029"
         },
         {
@@ -931,7 +929,7 @@
           "team": "POR",
           "age": 22,
           "number": 23,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "2728"
         },
         {
@@ -1039,7 +1037,7 @@
           "team": "DAL",
           "age": 34,
           "number": 11,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1054"
         },
         {
@@ -1067,7 +1065,7 @@
           "team": "PHI",
           "age": 41,
           "number": 23,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "1362"
         },
         {
@@ -1080,7 +1078,7 @@
           "team": "POR",
           "age": 36,
           "number": 0,
-          "injury": "Out",
+          "injury": "GTD",
           "id": "1444"
         },
         {
@@ -1094,7 +1092,7 @@
           "team": "IND",
           "age": 32,
           "number": 43,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "1716"
         },
         {
@@ -1172,7 +1170,7 @@
           "team": "ATL",
           "age": 25,
           "number": 1,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2284"
         },
         {
@@ -1640,7 +1638,7 @@
           "team": "MEM",
           "age": 19,
           "number": 35,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "4872"
         },
         {
@@ -1660,14 +1658,14 @@
       "starters": [
         "2313",
         "1648",
-        "4737",
-        "1845",
+        "2316",
         "1081",
-        "2714",
-        "4864",
-        "2091",
-        "1945",
-        "2001"
+        "1585",
+        "1883",
+        "1697",
+        "2159",
+        "2461",
+        "2753"
       ]
     },
     {
@@ -1723,7 +1721,7 @@
           "team": "DET",
           "age": 29,
           "number": 20,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1809"
         },
         {
@@ -1748,7 +1746,7 @@
           "team": "LAC",
           "age": 26,
           "number": 10,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "2007"
         },
         {
@@ -1787,7 +1785,7 @@
           "team": "DEN",
           "age": 28,
           "number": 8,
-          "injury": "GTD",
+          "injury": "DTD",
           "id": "2020"
         },
         {
@@ -1892,7 +1890,7 @@
           "team": "SAS",
           "age": 22,
           "number": 1,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "2577"
         },
         {
@@ -1970,7 +1968,7 @@
           "team": "LAL",
           "age": 22,
           "number": 43,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "4874"
         },
         {
@@ -2009,7 +2007,7 @@
           "team": "PHX",
           "age": 19,
           "number": 18,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "4887"
         }
       ],
@@ -2019,11 +2017,11 @@
         "2086",
         "2143",
         "2304",
-        "2020",
+        "2095",
         "2577",
-        "1787",
+        "2007",
         "1718",
-        "2720"
+        "2009"
       ]
     },
     {
@@ -2079,7 +2077,7 @@
           "team": "OKC",
           "age": 28,
           "number": 55,
-          "injury": "DTD",
+          "injury": null,
           "id": "1934"
         },
         {
@@ -2131,7 +2129,7 @@
           "team": "IND",
           "age": 27,
           "number": 23,
-          "injury": "DTD",
+          "injury": null,
           "id": "2144"
         },
         {
@@ -2185,7 +2183,7 @@
           "team": "MIN",
           "age": 26,
           "number": 8,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2303"
         },
         {
@@ -2252,7 +2250,7 @@
           "team": "IND",
           "age": 23,
           "number": 5,
-          "injury": null,
+          "injury": "GTD",
           "id": "2563"
         },
         {
@@ -2379,11 +2377,11 @@
         "2713",
         "1433",
         "4755",
-        "2128",
+        "2144",
         "1934",
         "1254",
-        "4758",
-        "2488"
+        "2835",
+        "2482"
       ]
     },
     {
@@ -2414,7 +2412,7 @@
           "team": "PHI",
           "age": 30,
           "number": 7,
-          "injury": null,
+          "injury": "DTD",
           "id": "1711"
         },
         {
@@ -2428,7 +2426,7 @@
           "team": "PHX",
           "age": 30,
           "number": 3,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1792"
         },
         {
@@ -2453,7 +2451,7 @@
           "team": "LAL",
           "age": 27,
           "number": 77,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "1970"
         },
         {
@@ -2616,7 +2614,7 @@
           "team": "DAL",
           "age": 22,
           "number": 2,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "2584"
         },
         {
@@ -2733,9 +2731,9 @@
         "2613",
         "2285",
         "1350",
-        "1997",
+        "2723",
         "1711",
-        "2494"
+        "2265"
       ]
     },
     {
@@ -2752,7 +2750,7 @@
           "team": "GSW",
           "age": 38,
           "number": 30,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "1085"
         },
         {
@@ -2790,7 +2788,7 @@
           "team": "ATL",
           "age": 35,
           "number": 3,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "1450"
         },
         {
@@ -2882,7 +2880,7 @@
           "team": "OKC",
           "age": 28,
           "number": 2,
-          "injury": "DTD",
+          "injury": null,
           "id": "1957"
         },
         {
@@ -2920,7 +2918,7 @@
           "team": "CHA",
           "age": 26,
           "number": 3,
-          "injury": "DTD",
+          "injury": "Out",
           "id": "1998"
         },
         {
@@ -2933,7 +2931,7 @@
           "team": "CHI",
           "age": 27,
           "number": 9,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "2032"
         },
         {
@@ -2999,7 +2997,7 @@
           "team": "CHA",
           "age": 24,
           "number": 14,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "2474"
         },
         {
@@ -3013,7 +3011,7 @@
           "team": "MIN",
           "age": 26,
           "number": 4,
-          "injury": "Out",
+          "injury": "DTD",
           "id": "2716"
         },
         {
@@ -3039,7 +3037,7 @@
           "team": "ORL",
           "age": 21,
           "number": 11,
-          "injury": "DTD",
+          "injury": "GTD",
           "id": "4765"
         },
         {
@@ -3085,12 +3083,12 @@
       "starters": [
         "1957",
         "1998",
-        "1085",
+        "1967",
         "2145",
         "1272",
         "1846",
         "4751",
-        "1967",
+        "4862",
         "2474",
         "1240"
       ]
@@ -3278,7 +3276,7 @@
           "team": "MIL",
           "age": 24,
           "number": 13,
-          "injury": null,
+          "injury": "Out",
           "id": "2463"
         },
         {
